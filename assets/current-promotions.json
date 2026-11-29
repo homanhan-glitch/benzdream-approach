@@ -270,7 +270,7 @@
       "nst": "21404712-KR7",
       "base": 8,
       "rate": 12,
-      "condition": "기본 8% + 대상 금융 추가 4% · 특별 저금리 신설(24개월 최대 선수금 무이자) · 지정 재고·전시 차량 최대 15%는 별도 조건",
+      "condition": "기본 8% + 대상 금융 추가 4% · 특별 저금리 신설(24개월 최대 선수금 무이자) · 위탁재고·전시차 최대 15%는 별도 조건",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-35",
       "display_label": "일반 12% · 대상 차량 최대 15%",
       "conditional_prices": [
@@ -280,7 +280,7 @@
           "price": 83420000
         },
         {
-          "condition": "지정 재고·전시 · 금융 · 14%",
+          "condition": "위탁재고·전시차 · 금융 · 14%",
           "rate": 14,
           "price": 81520000
         },
@@ -297,7 +297,7 @@
       "nst": "21404712-KR8",
       "base": 8,
       "rate": 12,
-      "condition": "기본 8% + 대상 금융 추가 4% · 특별 저금리 신설(24개월 최대 선수금 무이자) · 지정 재고·전시 차량 최대 15%는 별도 조건",
+      "condition": "기본 8% + 대상 금융 추가 4% · 특별 저금리 신설(24개월 최대 선수금 무이자) · 위탁재고·전시차 최대 15%는 별도 조건",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-36",
       "display_label": "일반 12% · 대상 차량 최대 15%",
       "conditional_prices": [
@@ -307,7 +307,7 @@
           "price": 88080000
         },
         {
-          "condition": "지정 재고·전시 · 금융 · 14%",
+          "condition": "위탁재고·전시차 · 금융 · 14%",
           "rate": 14,
           "price": 86080000
         },
@@ -444,7 +444,7 @@
       "nst": "22302412-KR1",
       "base": 0,
       "rate": 0,
-      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 지정 재고·전시 차량 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
+      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 위탁재고·전시차 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-49",
       "display_label": "재구매 2% · 대상 차량 추가 혜택",
       "conditional_prices": [
@@ -466,7 +466,7 @@
       "nst": "22306512-KR1",
       "base": 0,
       "rate": 0,
-      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 지정 재고·전시 차량 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
+      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 위탁재고·전시차 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-50",
       "display_label": "재구매 2% · 대상 차량 추가 혜택",
       "conditional_prices": [
@@ -488,7 +488,7 @@
       "nst": "22316512-KR1",
       "base": 0,
       "rate": 0,
-      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 지정 재고·전시 차량 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
+      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 위탁재고·전시차 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-51",
       "display_label": "재구매 2% · 대상 차량 추가 혜택",
       "conditional_prices": [
@@ -510,7 +510,7 @@
       "nst": "22316512-KR2",
       "base": 0,
       "rate": 0,
-      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 지정 재고·전시 차량 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
+      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 위탁재고·전시차 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-52",
       "display_label": "재구매 2% · 대상 차량 추가 혜택",
       "conditional_prices": [
@@ -532,7 +532,7 @@
       "nst": "22316412-KR1",
       "base": 0,
       "rate": 0,
-      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 지정 재고·전시 차량 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
+      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 위탁재고·전시차 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-53",
       "display_label": "재구매 2% · 대상 차량 추가 혜택",
       "conditional_prices": [
@@ -554,7 +554,7 @@
       "nst": "22317712-KR1",
       "base": 0,
       "rate": 0,
-      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 지정 재고·전시 차량 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
+      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 위탁재고·전시차 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-54",
       "display_label": "재구매 2% · 대상 차량 추가 혜택",
       "conditional_prices": [
@@ -576,7 +576,7 @@
       "nst": "22397712-KR1",
       "base": 0,
       "rate": 0,
-      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 지정 재고·전시 차량 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
+      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 위탁재고·전시차 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-55",
       "display_label": "재구매 2% · 대상 차량 추가 혜택",
       "conditional_prices": [
@@ -598,7 +598,7 @@
       "nst": "22397712-KR2",
       "base": 0,
       "rate": 0,
-      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 지정 재고·전시 차량 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
+      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 위탁재고·전시차 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-56",
       "display_label": "재구매 2% · 대상 차량 추가 혜택",
       "conditional_prices": [
@@ -620,7 +620,7 @@
       "nst": "22397912-KR1",
       "base": 0,
       "rate": 0,
-      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 지정 재고·전시 차량 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
+      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 위탁재고·전시차 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-57",
       "display_label": "재구매 2% · 대상 차량 추가 혜택",
       "conditional_prices": [
@@ -912,7 +912,7 @@
       "nst": "25464712-KR9",
       "base": 7,
       "rate": 8,
-      "condition": "기본 7% + 대상 금융 추가 1% · 지정 재고·전시 차량 최대 13%는 별도 조건 · 2027년 GLC 일렉트릭 우선배정 대상",
+      "condition": "기본 7% + 대상 금융 추가 1% · 위탁재고·전시차 최대 13%는 별도 조건 · 2027년 GLC 일렉트릭 우선배정 대상",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-94",
       "display_label": "일반 8% · 대상 차량 최대 13%",
       "conditional_prices": [
@@ -922,7 +922,7 @@
           "price": 75900000
         },
         {
-          "condition": "지정 재고·전시 · 금융 · 12%",
+          "condition": "위탁재고·전시차 · 금융 · 12%",
           "rate": 12,
           "price": 72600000
         },
@@ -939,7 +939,7 @@
       "nst": "25464712-KR1",
       "base": 7,
       "rate": 8,
-      "condition": "기본 7% + 대상 금융 추가 1% · 지정 재고·전시 차량 최대 13%는 별도 조건 · 2027년 GLC 일렉트릭 우선배정 대상",
+      "condition": "기본 7% + 대상 금융 추가 1% · 위탁재고·전시차 최대 13%는 별도 조건 · 2027년 GLC 일렉트릭 우선배정 대상",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-95",
       "display_label": "일반 8% · 대상 차량 최대 13%",
       "conditional_prices": [
@@ -949,7 +949,7 @@
           "price": 87860000
         },
         {
-          "condition": "지정 재고·전시 · 금융 · 12%",
+          "condition": "위탁재고·전시차 · 금융 · 12%",
           "rate": 12,
           "price": 84040000
         },
@@ -966,7 +966,7 @@
       "nst": "25434712-KR8",
       "base": 7,
       "rate": 8,
-      "condition": "기본 7% + 대상 금융 추가 1% · 지정 재고·전시 차량 최대 13%는 별도 조건 · 2027년 GLC 일렉트릭 우선배정 대상",
+      "condition": "기본 7% + 대상 금융 추가 1% · 위탁재고·전시차 최대 13%는 별도 조건 · 2027년 GLC 일렉트릭 우선배정 대상",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-96",
       "display_label": "일반 8% · 대상 차량 최대 13%",
       "conditional_prices": [
@@ -976,7 +976,7 @@
           "price": 79670000
         },
         {
-          "condition": "지정 재고·전시 · 금융 · 12%",
+          "condition": "위탁재고·전시차 · 금융 · 12%",
           "rate": 12,
           "price": 76200000
         },
@@ -993,7 +993,7 @@
       "nst": "25434712-KR1",
       "base": 7,
       "rate": 8,
-      "condition": "기본 7% + 대상 금융 추가 1% · 지정 재고·전시 차량 최대 13%는 별도 조건 · 2027년 GLC 일렉트릭 우선배정 대상",
+      "condition": "기본 7% + 대상 금융 추가 1% · 위탁재고·전시차 최대 13%는 별도 조건 · 2027년 GLC 일렉트릭 우선배정 대상",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-97",
       "display_label": "일반 8% · 대상 차량 최대 13%",
       "conditional_prices": [
@@ -1003,7 +1003,7 @@
           "price": 89140000
         },
         {
-          "condition": "지정 재고·전시 · 금융 · 12%",
+          "condition": "위탁재고·전시차 · 금융 · 12%",
           "rate": 12,
           "price": 85270000
         },
@@ -1020,7 +1020,7 @@
       "nst": "25464712-KR8",
       "base": 7,
       "rate": 8,
-      "condition": "기본 7% + 대상 금융 추가 1% · 지정 재고·전시 차량 최대 13%는 별도 조건 · 2027년 GLC 일렉트릭 우선배정 대상",
+      "condition": "기본 7% + 대상 금융 추가 1% · 위탁재고·전시차 최대 13%는 별도 조건 · 2027년 GLC 일렉트릭 우선배정 대상",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-98",
       "display_label": "일반 8% · 대상 차량 최대 13%",
       "conditional_prices": [
@@ -1030,7 +1030,7 @@
           "price": 70840000
         },
         {
-          "condition": "지정 재고·전시 · 금융 · 12%",
+          "condition": "위탁재고·전시차 · 금융 · 12%",
           "rate": 12,
           "price": 67760000
         },
@@ -1047,7 +1047,7 @@
       "nst": "25434712-KR7",
       "base": 7,
       "rate": 8,
-      "condition": "기본 7% + 대상 금융 추가 1% · 지정 재고·전시 차량 최대 13%는 별도 조건 · 2027년 GLC 일렉트릭 우선배정 대상",
+      "condition": "기본 7% + 대상 금융 추가 1% · 위탁재고·전시차 최대 13%는 별도 조건 · 2027년 GLC 일렉트릭 우선배정 대상",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-99",
       "display_label": "일반 8% · 대상 차량 최대 13%",
       "conditional_prices": [
@@ -1057,7 +1057,7 @@
           "price": 73600000
         },
         {
-          "condition": "지정 재고·전시 · 금융 · 12%",
+          "condition": "위탁재고·전시차 · 금융 · 12%",
           "rate": 12,
           "price": 70400000
         },
@@ -1074,7 +1074,7 @@
       "nst": "25434712-KR9",
       "base": 7,
       "rate": 8,
-      "condition": "기본 7% + 대상 금융 추가 1% · 지정 재고·전시 차량 최대 13%는 별도 조건 · 2027년 GLC 일렉트릭 우선배정 대상",
+      "condition": "기본 7% + 대상 금융 추가 1% · 위탁재고·전시차 최대 13%는 별도 조건 · 2027년 GLC 일렉트릭 우선배정 대상",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-100",
       "display_label": "일반 8% · 대상 차량 최대 13%",
       "conditional_prices": [
@@ -1084,7 +1084,7 @@
           "price": 90060000
         },
         {
-          "condition": "지정 재고·전시 · 금융 · 12%",
+          "condition": "위탁재고·전시차 · 금융 · 12%",
           "rate": 12,
           "price": 86150000
         },
@@ -1552,7 +1552,7 @@
       "nst": "25434712-KR1",
       "base": 7,
       "rate": 8,
-      "condition": "기본 7% + 대상 금융 추가 1% · 지정 재고·전시 차량 최대 13%는 별도 조건 · 2027년 GLC 일렉트릭 우선배정 대상",
+      "condition": "기본 7% + 대상 금융 추가 1% · 위탁재고·전시차 최대 13%는 별도 조건 · 2027년 GLC 일렉트릭 우선배정 대상",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-97",
       "display_label": "일반 8% · 대상 차량 최대 13%",
       "conditional_prices": [
@@ -1562,7 +1562,7 @@
           "price": 89140000
         },
         {
-          "condition": "지정 재고·전시 · 금융 · 12%",
+          "condition": "위탁재고·전시차 · 금융 · 12%",
           "rate": 12,
           "price": 85270000
         },
@@ -1579,7 +1579,7 @@
       "nst": "25434712-KR9",
       "base": 7,
       "rate": 8,
-      "condition": "기본 7% + 대상 금융 추가 1% · 지정 재고·전시 차량 최대 13%는 별도 조건 · 2027년 GLC 일렉트릭 우선배정 대상",
+      "condition": "기본 7% + 대상 금융 추가 1% · 위탁재고·전시차 최대 13%는 별도 조건 · 2027년 GLC 일렉트릭 우선배정 대상",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-100",
       "display_label": "일반 8% · 대상 차량 최대 13%",
       "conditional_prices": [
@@ -1589,7 +1589,7 @@
           "price": 90060000
         },
         {
-          "condition": "지정 재고·전시 · 금융 · 12%",
+          "condition": "위탁재고·전시차 · 금융 · 12%",
           "rate": 12,
           "price": 86150000
         },
@@ -1706,7 +1706,7 @@
       "nst": "22397712-KR1",
       "base": 0,
       "rate": 0,
-      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 지정 재고·전시 차량 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
+      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 위탁재고·전시차 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-55",
       "display_label": "재구매 2% · 대상 차량 추가 혜택",
       "conditional_prices": [
@@ -1728,7 +1728,7 @@
       "nst": "22397712-KR2",
       "base": 0,
       "rate": 0,
-      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 지정 재고·전시 차량 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
+      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 위탁재고·전시차 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-56",
       "display_label": "재구매 2% · 대상 차량 추가 혜택",
       "conditional_prices": [
@@ -1750,7 +1750,7 @@
       "nst": "22397912-KR1",
       "base": 0,
       "rate": 0,
-      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 지정 재고·전시 차량 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
+      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 위탁재고·전시차 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-57",
       "display_label": "재구매 2% · 대상 차량 추가 혜택",
       "conditional_prices": [
@@ -1811,7 +1811,7 @@
       "nst": "22306512-KR1",
       "base": 0,
       "rate": 0,
-      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 지정 재고·전시 차량 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
+      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 위탁재고·전시차 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-50",
       "display_label": "재구매 2% · 대상 차량 추가 혜택",
       "conditional_prices": [
@@ -1833,7 +1833,7 @@
       "nst": "22316512-KR1",
       "base": 0,
       "rate": 0,
-      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 지정 재고·전시 차량 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
+      "condition": "일반 재구매 2% 또는 대상 프리미엄 브랜드 보유 위탁재고·전시차 2% · 중복 불가. 기존 S클래스 재구매 대상 차량의 취득세 지원4%·특별 트레이드인3%는 자격 및 합산 조건 상담.",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-51",
       "display_label": "재구매 2% · 대상 차량 추가 혜택",
       "conditional_prices": [
