@@ -338,6 +338,14 @@ def build_web(store, last_cur):
     return web
 
 def main():
+    global STATE, DAILY, WEB
+    private = os.environ.get('BENZDREAM_PRIVATE_DATA_DIR')
+    if not private or os.path.commonpath([os.path.realpath(private), os.path.realpath(ROOT)]) == os.path.realpath(ROOT):
+        raise ValueError('Legacy processing requires BENZDREAM_PRIVATE_DATA_DIR outside public repository')
+    STATE = os.path.join(private, 'legacy', 'contracts_state.json.gz')
+    DAILY = os.path.join(private, 'legacy', 'contracts_daily.json')
+    WEB = os.path.join(private, 'web', 'contracts_web_legacy_20261022.json')
+
     args = sys.argv[1:]
     identity_sources = []
     while '--identity-source' in args:

@@ -1,0 +1,13 @@
+
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+contracts_web*.json
+inventory_history*.json
+pipeline/*daily.json
+pipeline/*state*.gz
+pipeline/snapshots/
+pipeline/v3_snapshots/
+private/

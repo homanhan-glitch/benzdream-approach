@@ -3,7 +3,7 @@
 python pipeline/update_nationwide.py --source-dir C:/Users/user/Downloads
     --state-dir <private directory OUTSIDE repository> --report <private QA json>
 
-Public output contains aggregate counts only. Commit/push only after review of QA.
+Public output is availability-only. Internal aggregates stay outside this repository. Commit/push only after review of QA.
 The first observed snapshot is a baseline, not a day of new contracts.
 """
 import argparse
@@ -19,6 +19,7 @@ from openpyxl import load_workbook
 from parse_contracts import categorize, clean_int_color, CAT_ORDER
 from vehicle_identity import commission_id
 from render_stock_snapshot import render_snapshot
+from public_stock import public_stock
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTRACT = {'가계약 체결', '계약 확정', '결제 완료'}
@@ -261,10 +262,14 @@ def write_json(path, data):
 def run(source_dir, state_dir, report_path):
     state_dir=Path(state_dir).resolve()
     if state_dir.is_relative_to(ROOT): raise ValueError('Commission state must be OUTSIDE public repository')
+    report_path=Path(report_path).resolve()
+    if report_path.is_relative_to(ROOT): raise ValueError('QA report must be OUTSIDE public repository')
     state_file=state_dir/'state.json'
-    daily_path=ROOT/'pipeline/nationwide_daily.json'
-    legacy_paths=[ROOT/'pipeline/contracts_daily.json',ROOT/'pipeline/contracts_state.json.gz']
-    legacy_hashes={str(p.relative_to(ROOT)):digest(p) for p in legacy_paths}
+    daily_path=state_dir/'nationwide_daily.json'
+    if not daily_path.exists() and (ROOT/'pipeline/nationwide_daily.json').exists():
+        raise ValueError('Migrate the existing ledger to the private state directory first; never reset history')
+    legacy_paths=[state_dir/'legacy/contracts_daily.json',state_dir/'legacy/contracts_state.json.gz']
+    legacy_hashes={str(p.relative_to(state_dir)):digest(p) for p in legacy_paths}
     state=json.loads(state_file.read_text(encoding='utf-8')) if state_file.exists() else None
     daily=json.loads(daily_path.read_text(encoding='utf-8')) if daily_path.exists() else {}
     if bool(state)!=bool(daily) or (state and state['date']!=max(daily)):
@@ -294,12 +299,10 @@ def run(source_dir, state_dir, report_path):
         meta['balance']=balance; metas.append(meta); previous=rows
     web=build_web(daily,stock,rows)
     assert sum(r['stock'] for r in web['rows'])==stock['sellable_total']
-    archive=ROOT/'contracts_web_legacy_20261022.json'
-    oldweb=ROOT/'contracts_web.json'
+    archive=state_dir/'web/contracts_web_legacy_20261022.json'
+    oldweb=state_dir/'web/contracts_web.json'
     if not archive.exists():
-        old=json.loads(oldweb.read_text(encoding='utf-8'))
-        if old.get('schema')=='hs_nationwide_v1': raise ValueError('Legacy archive missing')
-        archive.write_bytes(oldweb.read_bytes())
+        raise ValueError('Verified legacy archive required in private web directory')
     qa=dict(status='validated',sources=metas,latest=stock['date'],sellable=stock['sellable_total'],
             model_count=len(stock['models']),year_totals=dict(Counter({y:sum(sum(m['year_groups'].get(y,{}).get('colors',{}).values()) for m in stock['models'].values()) for y in sorted({y for m in stock['models'].values() for y in m['year_groups']})})),
             legacy_preserved=legacy_hashes,legacy_web_sha256=digest(archive),commission_missing=0,commission_duplicate=0,
@@ -309,11 +312,11 @@ def run(source_dir, state_dir, report_path):
     customer=customer_snapshot(rows,stock['date'])
     qa['customer_display_total']=customer['sellable_total']
     qa['customer_display_excluded']=customer['display_excluded_total']
-    write_json(daily_path,daily); write_json(ROOT/'latest_stock.json',customer); write_json(oldweb,web)
+    write_json(daily_path,daily); write_json(ROOT/'latest_stock.json',public_stock(customer)); write_json(oldweb,web)
     render_snapshot(ROOT/'latest_stock.json')
     write_json(state_file,dict(date=stock['date'],rows=rows,outstanding=outstanding))
     write_json(report_path,qa)
-    assert legacy_hashes=={str(p.relative_to(ROOT)):digest(p) for p in legacy_paths}
+    assert legacy_hashes=={str(p.relative_to(state_dir)):digest(p) for p in legacy_paths}
     print(json.dumps(qa,ensure_ascii=False))
 
 if __name__=='__main__':

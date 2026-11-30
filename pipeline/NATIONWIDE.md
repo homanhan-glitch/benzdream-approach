@@ -1,4 +1,23 @@
-# 효성 전국재고 운영 · 2026-11-10 전환
+# 현재 운영 · 2026-11-30 현재 재고 우선 갱신
+
+사용자 확정: 현재 재고를 우선 갱신하고, 11/11 이후 계약 누락 기간은 **미집계**로 둔다. 과거 실적을 0으로 만들거나 중복 원본을 임의로 정정하지 않는다. 아래 11/10 절차는 보관용이며 현재 실행 명령은 이 절을 따른다.
+
+```powershell
+python -B pipeline/update_current_inventory.py --source-file <검증할-최신-전국재고.xlsx> --state-dir C:/Users/user/.codex/benzdream-inventory/private/nationwide --report <비공개-QA-경로>
+python -B -m unittest discover -s pipeline -p "test_*.py"
+python -B pipeline/check_public_boundary.py
+```
+
+- 원본은 Downloads에서 사용자가 제공하며, 커미션 원문·보고서 Date·회사·모든 차종/연식/색상 조합·총합을 검증한다. 동일 SHA256은 재처리하지 않으며 동일 날짜 정정본은 명시 검토한다.
+- 이 모드의 처리 기록은 비공개 `current_inventory_updates.json`, 차량 상태는 `current_inventory_state.json`이다. 과거 계약용 `state.json`, `nationwide_daily.json`, 11/4 기준선과 legacy 이력은 변경하지 않는다.
+- 고객 JSON은 `customer_availability_v2` allowlist만, 내부 집계는 비공개 `web/contracts_web.json`에만 쓴다. 내부 JSON의 `inventory_date`와 `history_complete_through`, `unmeasured_period`를 구분한다. 현재 재고와 누락 계약을 같은 기준일 실적으로 표시하지 않는다.
+- 활성 MY26 E200 고객 안내 제외는 원본 갱신만으로 해제하지 않는다. 표시 제외를 계약으로 세지 않는다.
+- 처리 전 비공개 상태·현재 집계를 백업한다. 내부 사이트는 기존 owner-only 프로젝트 `appgprj_6aee8e4974d4819183d002794ca2e540`의 최신 소스를 공식 Sites workflow로 열고 `sync_private_site.py`로 집계를 복사한 뒤 테스트·빌드·기존 private 배포·운영 데이터 기준일을 확인한다. 복사는 배포가 아니다. 권한·인증·D1 자료는 유지한다.
+- 공개 소스와 패키지에 경계 검사를 모두 적용한다. staged 파일을 검토한 후 main을 배포하고 실제 Pages 기준일/바이트를 확인한다. 비공개 Sites와 Pages 배포 상태를 따로 기록한다. 일부 실패 시 마지막 정상 배포와 대응하는 백업을 보존한다.
+- 이전 내부 HTML 원본도 비공개에 해시 보관하며 공개 경로는 로그인 후 내부 사이트로 연결한다. Git 과거 이력과 캐시 삭제는 수행하지 않는다. Pages 설정 변경은 이 작업에 포함하지 않는다.
+- 계약 연속 집계 재개는 정정 원본·누락 구간 검증 및 사용자 결정 후 별도로 진행한다.
+
+# 과거 운영 문서 · 효성 전국재고 2026-11-10 전환
 
 고객 재고와 내부 분석은 `update_nationwide.py`로 함께 생성한다. 이전 `allocation` 파서에 새 파일을 넘기지 않는다. 최초 기준일은 2026-11-04이며 최초 계약 수는 0이다. 이전 `contracts_daily.json`·`contracts_state.json.gz`는 수정하지 않고, 이전 웹 집계는 `contracts_web_legacy_20261022.json`에 그대로 보관한다.
 
