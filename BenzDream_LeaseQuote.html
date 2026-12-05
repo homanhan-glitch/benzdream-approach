@@ -326,12 +326,8 @@ function render(){
   dom("residual").textContent=Number.isInteger(residual)?won(residual):"";
 }
 function changed(){
+  // Quote selections are not new page views. Existing inbound URLs still work.
   render();
-  try {
-    const url=new URL(location.href);
-    for(const [k,v] of Object.entries({model:selector.value,term:form.elements.term.value,km:form.elements.distance.value,deposit:form.elements.deposit.value,prepay:form.elements.advance.value})) url.searchParams.set(k,v);
-    history.replaceState(null,"",url);
-  } catch { /* File previews may restrict history URL changes. */ }
 }
 for(const img of document.querySelectorAll(".model-card img")){
   img.addEventListener("error",()=>{img.hidden=true},{once:true});
