@@ -2,6 +2,32 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<script>
+(function(){
+  const excluded = ["59.7.219.188"];
+  let started = false;
+  function startPageViews(){
+    if(started)return;
+    started=true;
+    window.dataLayer=window.dataLayer||[];
+    function gtag(){window.dataLayer.push(arguments);}
+    gtag("js",new Date());
+    gtag("config","G-7T2ECBWN0K",{
+      content_group:"고잔가 리스 견적",
+      allow_google_signals:false,
+      allow_ad_personalization_signals:false
+    });
+    const script=document.createElement("script");
+    script.async=true;
+    script.src="https://www.googletagmanager.com/gtag/js?id=G-7T2ECBWN0K";
+    document.head.appendChild(script);
+  }
+  fetch("https://api.ipify.org?format=json")
+    .then(r=>r.ok?r.json():Promise.reject())
+    .then(data=>{if(!excluded.includes(data.ip))startPageViews();})
+    .catch(startPageViews);
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>벤츠 고잔가 리스 견적 | BenzDream</title>
