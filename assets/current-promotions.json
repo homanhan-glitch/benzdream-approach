@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-01",
-  "source_date": "2026-11-30",
+  "updated": "2026-12-05",
+  "source_date": "2026-12-05",
   "url": "BenzDream_PriceAndPromotion_2026.html#price-models",
   "offers": [
     {
@@ -11,7 +11,8 @@
       "base": 10,
       "rate": 10,
       "condition": "기본 10%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-1"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-1",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "A 220 Sedan",
@@ -20,7 +21,8 @@
       "base": 5,
       "rate": 5,
       "condition": "기본 5%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-2"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-2",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG A 45 S 4MATIC+",
@@ -29,7 +31,8 @@
       "base": 7,
       "rate": 11,
       "condition": "기본 7% + 벤츠파이낸셜 추가 4%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-3"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-3",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "CLA 250 4MATIC AMG Line",
@@ -38,7 +41,8 @@
       "base": 7,
       "rate": 7,
       "condition": "기본 7%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-6"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-6",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG CLA 45 S 4MATIC+",
@@ -47,7 +51,8 @@
       "base": 5,
       "rate": 5,
       "condition": "기본 5%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-7"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-7",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "CLA 200 electric Essential",
@@ -57,7 +62,8 @@
       "rate": 0,
       "condition": "MY27 electric 특별지원 100만원 · 대상 차량 확인",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-9",
-      "display_label": "특별지원 100만원"
+      "display_label": "특별지원 100만원",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "CLA 200 electric Advanced",
@@ -67,7 +73,8 @@
       "rate": 0,
       "condition": "MY27 electric 특별지원 100만원 · 대상 차량 확인",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-10",
-      "display_label": "특별지원 100만원"
+      "display_label": "특별지원 100만원",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "CLA 200 electric AMG Line",
@@ -77,7 +84,8 @@
       "rate": 0,
       "condition": "MY27 electric 특별지원 100만원 · 대상 차량 확인",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-11",
-      "display_label": "특별지원 100만원"
+      "display_label": "특별지원 100만원",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "CLA 250+ electric",
@@ -87,7 +95,8 @@
       "rate": 0,
       "condition": "MY27 electric 특별지원 100만원 · 대상 차량 확인",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-12",
-      "display_label": "특별지원 100만원"
+      "display_label": "특별지원 100만원",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "CLA 250+ electric AMG Line",
@@ -97,7 +106,8 @@
       "rate": 0,
       "condition": "MY27 electric 특별지원 100만원 · 대상 차량 확인",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-13",
-      "display_label": "특별지원 100만원"
+      "display_label": "특별지원 100만원",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLA 250 4MATIC AMG Line",
@@ -106,7 +116,8 @@
       "base": 9,
       "rate": 13,
       "condition": "기본 9% + 벤츠파이낸셜 추가 4%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-14"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-14",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLB 250 4MATIC",
@@ -128,7 +139,8 @@
           "rate": 13,
           "price": 62640000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG GLB 35 4MATIC",
@@ -137,7 +149,8 @@
       "base": 9,
       "rate": 13,
       "condition": "기본 9% + 벤츠파이낸셜 추가 4% · 24·36·48개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-17"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-17",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLA 250 4MATIC AMG Line",
@@ -146,7 +159,8 @@
       "base": 9,
       "rate": 13,
       "condition": "기본 9% + 벤츠파이낸셜 추가 4%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-18"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-18",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLB 250+ electric",
@@ -158,7 +172,8 @@
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-19",
       "display_label": "총 할인 110만원",
       "purchase_price_krw": 68800000,
-      "discount_amount_krw": 1100000
+      "discount_amount_krw": 1100000,
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "C 200 AVANTGARDE",
@@ -180,7 +195,8 @@
           "rate": 10,
           "price": 58590000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "C 200 AMG Line",
@@ -202,7 +218,8 @@
           "rate": 10,
           "price": 61470000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "C 200 Final Edition",
@@ -224,7 +241,8 @@
           "rate": 10,
           "price": 59670000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "E 200 AVANTGARDE",
@@ -233,7 +251,8 @@
       "base": 16,
       "rate": 16,
       "condition": "기본 16%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-23"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-23",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "E 200 EXCLUSIVE",
@@ -242,7 +261,8 @@
       "base": 15,
       "rate": 20,
       "condition": "기본 15% + 벤츠파이낸셜 추가 5% · 24개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-24"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-24",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "E 200 AMG Line",
@@ -251,7 +271,8 @@
       "base": 15,
       "rate": 19,
       "condition": "기본 15% + 벤츠파이낸셜 추가 4% · 24개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-25"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-25",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "E 220 d 4MATIC EXCLUSIVE",
@@ -260,7 +281,8 @@
       "base": 12,
       "rate": 12,
       "condition": "기본 12%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-27"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-27",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "E 300 4MATIC EXCLUSIVE",
@@ -269,7 +291,8 @@
       "base": 10,
       "rate": 14,
       "condition": "기본 10% + 벤츠파이낸셜 추가 4% · 24개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-28"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-28",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "E 300 4MATIC AMG Line",
@@ -278,7 +301,8 @@
       "base": 10,
       "rate": 14,
       "condition": "기본 10% + 벤츠파이낸셜 추가 4% · 24개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-29"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-29",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "E 350 e 4MATIC EXCLUSIVE",
@@ -287,7 +311,8 @@
       "base": 14,
       "rate": 14,
       "condition": "기본 14%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-31"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-31",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "E 450 4MATIC AMG Line",
@@ -296,7 +321,8 @@
       "base": 11,
       "rate": 11,
       "condition": "기본 11%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-32"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-32",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "E 450 4MATIC EXCLUSIVE",
@@ -305,7 +331,8 @@
       "base": 11,
       "rate": 11,
       "condition": "기본 11%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-33"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-33",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG E 53 HYBRID 4MATIC+",
@@ -314,7 +341,8 @@
       "base": 10,
       "rate": 10,
       "condition": "기본 10% · 24·36·48개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-34"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-34",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "E 300 4MATIC EXCLUSIVE",
@@ -336,7 +364,8 @@
           "rate": 10,
           "price": 85320000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "E 300 4MATIC AMG Line",
@@ -358,7 +387,8 @@
           "rate": 10,
           "price": 90090000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "E 450 4MATIC EXCLUSIVE",
@@ -367,7 +397,8 @@
       "base": 10,
       "rate": 10,
       "condition": "기본 10%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-37"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-37",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "E 450 4MATIC AMG Line",
@@ -376,7 +407,8 @@
       "base": 10,
       "rate": 10,
       "condition": "기본 10%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-38"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-38",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "E 200 EXCLUSIVE",
@@ -385,7 +417,8 @@
       "base": 14,
       "rate": 18,
       "condition": "기본 14% + 벤츠파이낸셜 추가 4% · 24개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-39"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-39",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "E 200 AMG Line",
@@ -394,7 +427,8 @@
       "base": 14,
       "rate": 17,
       "condition": "기본 14% + 벤츠파이낸셜 추가 3% · 24개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-40"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-40",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 350 d 4MATIC",
@@ -403,7 +437,8 @@
       "base": 10,
       "rate": 10,
       "condition": "기본 10%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-41"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-41",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 450 4MATIC Sedan (SWB)",
@@ -412,7 +447,8 @@
       "base": 7,
       "rate": 11,
       "condition": "기본 7% + 벤츠파이낸셜 추가 4% · 24개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-42"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-42",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 450 4MATIC Long",
@@ -421,7 +457,8 @@
       "base": 10,
       "rate": 10,
       "condition": "기본 10%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-43"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-43",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 500 4MATIC Long",
@@ -430,7 +467,8 @@
       "base": 10,
       "rate": 10,
       "condition": "기본 10%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-44"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-44",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 580 4MATIC Long",
@@ -439,7 +477,8 @@
       "base": 10,
       "rate": 10,
       "condition": "기본 10%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-45"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-45",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG S 63 E Performance",
@@ -448,7 +487,8 @@
       "base": 10,
       "rate": 10,
       "condition": "기본 10% · 24·36·48개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-46"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-46",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Maybach S 580 4MATIC",
@@ -457,7 +497,8 @@
       "base": 9,
       "rate": 11,
       "condition": "기본 9% + 벤츠파이낸셜 추가 2%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-47"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-47",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Maybach S 680 4MATIC",
@@ -478,7 +519,8 @@
           "rate": 18,
           "price": 330460000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 350 d 4MATIC",
@@ -505,7 +547,8 @@
           "rate": 2,
           "price": 150920000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 450 4MATIC Sedan (SWB)",
@@ -532,7 +575,8 @@
           "rate": 2,
           "price": 159150000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 450 4MATIC Long EXCLUSIVE",
@@ -559,7 +603,8 @@
           "rate": 2,
           "price": 171890000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 450 4MATIC Long AMG Line",
@@ -586,7 +631,8 @@
           "rate": 2,
           "price": 191490000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 500 4MATIC Long",
@@ -613,7 +659,8 @@
           "rate": 2,
           "price": 215600000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 580 4MATIC Long",
@@ -640,7 +687,8 @@
           "rate": 2,
           "price": 264600000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Maybach S 580 4MATIC",
@@ -667,7 +715,8 @@
           "rate": 2,
           "price": 310660000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Maybach S 580 MANUFAKTUR",
@@ -694,7 +743,8 @@
           "rate": 2,
           "price": 329280000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Maybach S 680 4MATIC",
@@ -721,7 +771,8 @@
           "rate": 2,
           "price": 398860000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "CLE 200 Coupé AMG Line",
@@ -730,7 +781,8 @@
       "base": 5,
       "rate": 5,
       "condition": "기본 5%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-58"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-58",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "CLE 200 Cabriolet AMG Line",
@@ -739,7 +791,8 @@
       "base": 4,
       "rate": 4,
       "condition": "기본 4%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-60"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-60",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "CLE 450 4MATIC Coupé AMG Line",
@@ -748,7 +801,8 @@
       "base": 9,
       "rate": 9,
       "condition": "기본 9%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-62"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-62",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "CLE 450 4MATIC Cabriolet AMG Line",
@@ -757,7 +811,8 @@
       "base": 6,
       "rate": 6,
       "condition": "기본 6%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-63"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-63",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG CLE 53 4MATIC+ Coupé",
@@ -766,7 +821,8 @@
       "base": 3,
       "rate": 3,
       "condition": "기본 3%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-64"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-64",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG CLE 53 4MATIC+ Cabriolet",
@@ -775,7 +831,8 @@
       "base": 3,
       "rate": 3,
       "condition": "기본 3%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-65"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-65",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG SL 43",
@@ -784,7 +841,8 @@
       "base": 9,
       "rate": 9,
       "condition": "기본 9%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#sec_SL"
+      "url": "BenzDream_PriceAndPromotion_2026.html#sec_SL",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG GT 43",
@@ -793,7 +851,8 @@
       "base": 9,
       "rate": 9,
       "condition": "기본 9%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#sec_AMG_GT"
+      "url": "BenzDream_PriceAndPromotion_2026.html#sec_AMG_GT",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG GT 43 4MATIC+",
@@ -802,7 +861,8 @@
       "base": 9,
       "rate": 9,
       "condition": "기본 9%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-68"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-68",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG GT 55 4MATIC+ Coupe",
@@ -811,7 +871,8 @@
       "base": 3,
       "rate": 3,
       "condition": "기본 3%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-69"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-69",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG GT 63 S E Performance",
@@ -820,7 +881,8 @@
       "base": 4,
       "rate": 4,
       "condition": "기본 4%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-70"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-70",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Maybach SL 680",
@@ -829,7 +891,8 @@
       "base": 2,
       "rate": 2,
       "condition": "기본 2%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-71"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-71",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "CLE 200 Coupé",
@@ -838,7 +901,8 @@
       "base": 2,
       "rate": 2,
       "condition": "기본 2%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-72"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-72",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "CLE 450 4MATIC Coupé",
@@ -847,7 +911,8 @@
       "base": 2,
       "rate": 2,
       "condition": "기본 2%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-73"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-73",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG CLE 53 4MATIC+ Coupé",
@@ -856,7 +921,8 @@
       "base": 2,
       "rate": 2,
       "condition": "기본 2%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-74"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-74",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "CLE 200 Cabriolet",
@@ -865,7 +931,8 @@
       "base": 2,
       "rate": 2,
       "condition": "기본 2%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-75"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-75",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "CLE 450 4MATIC Cabriolet",
@@ -874,7 +941,8 @@
       "base": 2,
       "rate": 2,
       "condition": "기본 2%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-76"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-76",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG CLE 53 4MATIC+ Cabriolet",
@@ -883,7 +951,8 @@
       "base": 2,
       "rate": 2,
       "condition": "기본 2%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-77"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-77",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG GT 43",
@@ -892,7 +961,8 @@
       "base": 8,
       "rate": 8,
       "condition": "기본 8%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-78"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-78",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG GT 55 4MATIC+",
@@ -901,7 +971,8 @@
       "base": 2,
       "rate": 2,
       "condition": "기본 2%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-79"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-79",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG SL 43",
@@ -910,7 +981,8 @@
       "base": 8,
       "rate": 8,
       "condition": "기본 8%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-80"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-80",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLC 220 d 4MATIC",
@@ -919,7 +991,8 @@
       "base": 10,
       "rate": 10,
       "condition": "기본 10%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-81"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-81",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLC 300 4MATIC AVANTGARDE",
@@ -928,7 +1001,8 @@
       "base": 7,
       "rate": 11,
       "condition": "기본 7% + 벤츠파이낸셜 추가 4% · 24개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-82"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-82",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLC 300 4MATIC AMG Line",
@@ -937,7 +1011,8 @@
       "base": 12,
       "rate": 16,
       "condition": "기본 12% + 벤츠파이낸셜 추가 4% · 24개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-83"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-83",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLC 300 4MATIC Coupé AVANTGARDE",
@@ -946,7 +1021,8 @@
       "base": 7,
       "rate": 11,
       "condition": "기본 7% + 벤츠파이낸셜 추가 4% · 24개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-86"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-86",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLC 300 4MATIC Coupé AMG Line",
@@ -955,7 +1031,8 @@
       "base": 9,
       "rate": 13,
       "condition": "기본 9% + 벤츠파이낸셜 추가 4% · 24개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-87"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-87",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG GLC 43 4MATIC",
@@ -964,7 +1041,8 @@
       "base": 7,
       "rate": 7,
       "condition": "기본 7%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-90"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-90",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG GLC 43 4MATIC Coupé",
@@ -973,7 +1051,8 @@
       "base": 3,
       "rate": 3,
       "condition": "기본 3%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-91"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-91",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLC 300 4MATIC AMG Line electric",
@@ -982,7 +1061,8 @@
       "base": 0,
       "rate": 0,
       "condition": "현금 구매는 권장가 기준",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-92"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-92",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLC 300 4MATIC AMG Line+ electric",
@@ -991,7 +1071,8 @@
       "base": 0,
       "rate": 0,
       "condition": "현금 구매는 권장가 기준",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-93"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-93",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLC 300 4MATIC AVANTGARDE",
@@ -1013,7 +1094,8 @@
           "rate": 11,
           "price": 73420000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLC 300 4MATIC AMG Line",
@@ -1035,7 +1117,8 @@
           "rate": 11,
           "price": 84990000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLC 300 4MATIC Coupé AVANTGARDE",
@@ -1057,7 +1140,8 @@
           "rate": 11,
           "price": 77070000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLC 300 4MATIC Coupé AMG Line",
@@ -1079,7 +1163,8 @@
           "rate": 11,
           "price": 86240000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLC 300 4MATIC",
@@ -1101,7 +1186,8 @@
           "rate": 11,
           "price": 68530000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLC 300 4MATIC Coupé",
@@ -1123,7 +1209,8 @@
           "rate": 11,
           "price": 71200000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLC 300 4MATIC Coupé AMG Line",
@@ -1145,16 +1232,27 @@
           "rate": 11,
           "price": 87130000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLE 350 4MATIC",
       "year": "MY26",
       "nst": "16714512-KR2",
-      "base": 10,
-      "rate": 10,
-      "condition": "기본 10% · 24·36·48개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-101"
+      "base": 14,
+      "rate": 14,
+      "condition": "MY26 기본 할인 14%로 확대 · 현금·벤츠파이낸셜 구매 동일. 무이자·저금리는 차종별 상품 확인.",
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-101",
+      "display_label": "12/5 확대 · 기본 14%",
+      "conditional_prices": [
+        {
+          "condition": "현금·벤츠파이낸셜 구매 · 14%",
+          "rate": 14,
+          "price": 101480000
+        }
+      ],
+      "updated": "2026-12-05",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLE 300 d 4MATIC",
@@ -1163,7 +1261,8 @@
       "base": 8,
       "rate": 8,
       "condition": "기본 8%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-102"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-102",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLE 450 4MATIC",
@@ -1185,7 +1284,8 @@
           "rate": 12,
           "price": 113520000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLE 450 4MATIC AMG Line",
@@ -1207,16 +1307,27 @@
           "rate": 12,
           "price": 122320000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLE 450 d 4MATIC Coupé AMG Line",
       "year": "MY26",
       "nst": "16733312-KR4",
-      "base": 12,
-      "rate": 12,
-      "condition": "기본 12% · 24·36·48개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-106"
+      "base": 19,
+      "rate": 19,
+      "condition": "MY26 기본 할인 19%로 확대 · 현금·벤츠파이낸셜 구매 동일. 무이자·저금리는 차종별 상품 확인.",
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-106",
+      "display_label": "12/5 확대 · 기본 19%",
+      "conditional_prices": [
+        {
+          "condition": "현금·벤츠파이낸셜 구매 · 19%",
+          "rate": 19,
+          "price": 108540000
+        }
+      ],
+      "updated": "2026-12-05",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLE 450 4MATIC Coupé AMG Line",
@@ -1225,34 +1336,65 @@
       "base": 15,
       "rate": 19,
       "condition": "기본 15% + 벤츠파이낸셜 추가 4% · 24·36·48개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-107"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-107",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG GLE 53 4MATIC+",
       "year": "MY26",
       "nst": "16716112-KR8",
-      "base": 8,
-      "rate": 8,
-      "condition": "기본 8% · 24·36·48개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-110"
+      "base": 14,
+      "rate": 14,
+      "condition": "MY26 기본 할인 14%로 확대 · 현금·벤츠파이낸셜 구매 동일. 무이자·저금리는 차종별 상품 확인.",
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-110",
+      "display_label": "12/5 확대 · 기본 14%",
+      "conditional_prices": [
+        {
+          "condition": "현금·벤츠파이낸셜 구매 · 14%",
+          "rate": 14,
+          "price": 142760000
+        }
+      ],
+      "updated": "2026-12-05",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG GLE 53 4MATIC+ Coupé",
       "year": "MY26",
       "nst": "16736112-KR8",
-      "base": 5,
-      "rate": 5,
-      "condition": "기본 5% · 24·36·48개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-111"
+      "base": 14,
+      "rate": 14,
+      "condition": "MY26 기본 할인 14%로 확대 · 현금·벤츠파이낸셜 구매 동일. 무이자·저금리는 차종별 상품 확인.",
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-111",
+      "display_label": "12/5 확대 · 기본 14%",
+      "conditional_prices": [
+        {
+          "condition": "현금·벤츠파이낸셜 구매 · 14%",
+          "rate": 14,
+          "price": 146200000
+        }
+      ],
+      "updated": "2026-12-05",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLS 450 4MATIC AMG Line",
       "year": "MY26",
       "nst": "16795912-KR2",
-      "base": 8,
-      "rate": 8,
-      "condition": "기본 8%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-112"
+      "base": 12,
+      "rate": 12,
+      "condition": "MY26 기본 할인 12%로 확대 · 현금·벤츠파이낸셜 구매 동일. 무이자·저금리는 차종별 상품 확인.",
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-112",
+      "display_label": "12/5 확대 · 기본 12%",
+      "conditional_prices": [
+        {
+          "condition": "현금·벤츠파이낸셜 구매 · 12%",
+          "rate": 12,
+          "price": 135520000
+        }
+      ],
+      "updated": "2026-12-05",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLS 450 d 4MATIC AMG Line",
@@ -1261,67 +1403,94 @@
       "base": 2,
       "rate": 2,
       "condition": "기본 2%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-113"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-113",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLS 580 4MATIC AMG Line",
       "year": "MY26",
       "nst": "16798512-KR3",
-      "base": 9,
-      "rate": 9,
-      "condition": "기본 9%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-114"
+      "base": 13,
+      "rate": 13,
+      "condition": "MY26 기본 할인 13%로 확대 · 현금·벤츠파이낸셜 구매 동일. 무이자·저금리는 차종별 상품 확인.",
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-114",
+      "display_label": "12/5 확대 · 기본 13%",
+      "conditional_prices": [
+        {
+          "condition": "현금·벤츠파이낸셜 구매 · 13%",
+          "rate": 13,
+          "price": 168250000
+        }
+      ],
+      "updated": "2026-12-05",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG GLS 63 4MATIC+",
       "year": "MY26",
       "nst": "16798912-KR1",
-      "base": 1,
-      "rate": 1,
-      "condition": "기본 1% · 24·36·48개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-116"
+      "base": 5,
+      "rate": 5,
+      "condition": "MY26 기본 할인 5%로 확대 · 현금·벤츠파이낸셜 구매 동일. 무이자·저금리는 차종별 상품 확인.",
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-116",
+      "display_label": "12/5 확대 · 기본 5%",
+      "conditional_prices": [
+        {
+          "condition": "현금·벤츠파이낸셜 구매 · 5%",
+          "rate": 5,
+          "price": 199500000
+        }
+      ],
+      "updated": "2026-12-05",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Maybach GLS 600",
       "year": "MY26",
       "nst": "16798712-KR1",
-      "base": 5,
-      "rate": 5,
-      "condition": "기본 5% · 24·36·48개월 무이자 상품, 선수금 확인",
+      "base": 9,
+      "rate": 9,
+      "condition": "MY26 기본9% + 재구매9%=18% 또는 타브랜드보유7%=16%. 고객자격별 선택 적용·중복 불가.",
       "url": "BenzDream_PriceAndPromotion_2026.html#maybach-gls600-my26",
       "conditional_prices": [
         {
-          "condition": "재구매 · 총 14%",
-          "rate": 14,
-          "price": 253700000
+          "condition": "재구매 고객 · 18%",
+          "rate": 18,
+          "price": 241900000
         },
         {
-          "condition": "타브랜드 · 총 12%",
-          "rate": 12,
-          "price": 259600000
+          "condition": "타브랜드 보유 고객 · 16%",
+          "rate": 16,
+          "price": 247800000
         }
-      ]
+      ],
+      "display_label": "12/5 확대 · 재구매18% / 타브랜드16%",
+      "updated": "2026-12-05",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Maybach GLS 600 MANUFAKTUR",
       "year": "MY26",
       "nst": "16798712-KR2",
-      "base": 5,
-      "rate": 5,
-      "condition": "기본 5% · 24·36·48개월 무이자 상품, 선수금 확인",
+      "base": 9,
+      "rate": 9,
+      "condition": "MY26 기본9% + 재구매9%=18% 또는 타브랜드보유7%=16%. 고객자격별 선택 적용·중복 불가.",
       "url": "BenzDream_PriceAndPromotion_2026.html#maybach-gls600-manufaktur-my26",
       "conditional_prices": [
         {
-          "condition": "재구매 · 총 14%",
-          "rate": 14,
-          "price": 289820000
+          "condition": "재구매 고객 · 18%",
+          "rate": 18,
+          "price": 276340000
         },
         {
-          "condition": "타브랜드 · 총 12%",
-          "rate": 12,
-          "price": 296560000
+          "condition": "타브랜드 보유 고객 · 16%",
+          "rate": 16,
+          "price": 283080000
         }
-      ]
+      ],
+      "display_label": "12/5 확대 · 재구매18% / 타브랜드16%",
+      "updated": "2026-12-05",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "G 450 d",
@@ -1330,7 +1499,8 @@
       "base": 0,
       "rate": 0,
       "condition": "현금 구매는 권장가 기준",
-      "url": "BenzDream_PriceAndPromotion_2026.html#sec_G"
+      "url": "BenzDream_PriceAndPromotion_2026.html#sec_G",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "G 450 d MANUFAKTUR",
@@ -1339,7 +1509,8 @@
       "base": 0,
       "rate": 0,
       "condition": "현금 구매는 권장가 기준",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-120"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-120",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG G 63",
@@ -1348,7 +1519,8 @@
       "base": 0,
       "rate": 0,
       "condition": "현금 구매는 권장가 기준 · 24·36·48개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-121"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-121",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG G 63 MANUFAKTUR",
@@ -1357,7 +1529,8 @@
       "base": 0,
       "rate": 0,
       "condition": "현금 구매는 권장가 기준 · 24·36·48개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-122"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-122",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "G 450 d",
@@ -1366,7 +1539,8 @@
       "base": 0,
       "rate": 0,
       "condition": "현금 구매는 권장가 기준",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-123"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-123",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "G 450 d MANUFAKTUR",
@@ -1375,7 +1549,8 @@
       "base": 0,
       "rate": 0,
       "condition": "현금 구매는 권장가 기준",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-124"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-124",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG G 63",
@@ -1384,7 +1559,8 @@
       "base": 0,
       "rate": 0,
       "condition": "현금 구매는 권장가 기준 · 24·36·48개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-125"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-125",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG G 63 MANUFAKTUR",
@@ -1393,7 +1569,8 @@
       "base": 0,
       "rate": 0,
       "condition": "현금 구매는 권장가 기준 · 24·36·48개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-126"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-126",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "EQA 250 Progressive",
@@ -1402,7 +1579,8 @@
       "base": 0,
       "rate": 0,
       "condition": "기존 현금 10%·금융 추가 4%·특별 조인트 상품 종료 · 현재 벤츠파이낸셜 조건 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-127"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-127",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "EQA 250 AMG Line",
@@ -1411,7 +1589,8 @@
       "base": 0,
       "rate": 0,
       "condition": "기존 현금 10%·금융 추가 4%·특별 조인트 상품 종료 · 현재 벤츠파이낸셜 조건 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-128"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-128",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "EQB 300 4MATIC Progressive",
@@ -1420,7 +1599,8 @@
       "base": 0,
       "rate": 0,
       "condition": "기존 현금 10%·금융 추가 4%·특별 조인트 상품 종료 · 현재 벤츠파이낸셜 조건 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-129"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-129",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "EQB 300 4MATIC AMG Line",
@@ -1429,7 +1609,8 @@
       "base": 0,
       "rate": 0,
       "condition": "기존 현금 10%·금융 추가 4%·특별 조인트 상품 종료 · 현재 벤츠파이낸셜 조건 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-130"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-130",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "EQE 350+ SUV",
@@ -1451,7 +1632,8 @@
           "rate": 10,
           "price": 95400000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "EQE 350+",
@@ -1473,7 +1655,8 @@
           "rate": 10,
           "price": 99000000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "EQE 500 4MATIC SUV",
@@ -1495,7 +1678,8 @@
           "rate": 10,
           "price": 126900000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "EQS 450 4MATIC SUV",
@@ -1517,7 +1701,8 @@
           "rate": 10,
           "price": 149400000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "EQS 580 4MATIC SUV",
@@ -1539,7 +1724,8 @@
           "rate": 10,
           "price": 172800000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "G 580 with EQ Technology",
@@ -1548,7 +1734,8 @@
       "base": 0,
       "rate": 0,
       "condition": "현금 구매는 권장가 기준",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-136"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-136",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Maybach EQS 680 SUV",
@@ -1570,7 +1757,8 @@
           "rate": 7,
           "price": 218550000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "EQA 250 Progressive",
@@ -1579,7 +1767,8 @@
       "base": 0,
       "rate": 0,
       "condition": "기존 현금 10%·금융 추가 4%·특별 조인트 상품 종료 · 현재 벤츠파이낸셜 조건 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-138"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-138",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "EQA 250 AMG Line",
@@ -1588,7 +1777,8 @@
       "base": 0,
       "rate": 0,
       "condition": "기존 현금 10%·금융 추가 4%·특별 조인트 상품 종료 · 현재 벤츠파이낸셜 조건 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-139"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-139",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "CLA 220",
@@ -1597,7 +1787,8 @@
       "base": 0,
       "rate": 0,
       "condition": "현금 구매는 권장가 기준",
-      "url": "BenzDream_PriceAndPromotion_2026.html#price-my27-17834612-kr1"
+      "url": "BenzDream_PriceAndPromotion_2026.html#price-my27-17834612-kr1",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "E 450 4MATIC AMG Line",
@@ -1606,7 +1797,8 @@
       "base": 10,
       "rate": 10,
       "condition": "기본 10%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#price-my27-21406112-kr9"
+      "url": "BenzDream_PriceAndPromotion_2026.html#price-my27-21406112-kr9",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "G 580 with EQ Technology",
@@ -1615,7 +1807,8 @@
       "base": 0,
       "rate": 0,
       "condition": "현금 구매는 권장가 기준",
-      "url": "BenzDream_PriceAndPromotion_2026.html#price-my27-46560112-kr1"
+      "url": "BenzDream_PriceAndPromotion_2026.html#price-my27-46560112-kr1",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "G 580 with EQ Technology MANUFAKTUR",
@@ -1624,7 +1817,8 @@
       "base": 0,
       "rate": 0,
       "condition": "현금 구매는 권장가 기준",
-      "url": "BenzDream_PriceAndPromotion_2026.html#price-my27-46560112-kr2"
+      "url": "BenzDream_PriceAndPromotion_2026.html#price-my27-46560112-kr2",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG E 53 HYBRID 4MATIC+",
@@ -1633,7 +1827,8 @@
       "base": 10,
       "rate": 10,
       "condition": "기본 10% · 24·36·48개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#price-my26-21406312-kr4"
+      "url": "BenzDream_PriceAndPromotion_2026.html#price-my26-21406312-kr4",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 350 d 4MATIC (CY25/2)",
@@ -1642,7 +1837,8 @@
       "base": 10,
       "rate": 10,
       "condition": "기본 10%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#price-my26-22302112-kr3"
+      "url": "BenzDream_PriceAndPromotion_2026.html#price-my26-22302112-kr3",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 450 4MATIC",
@@ -1651,7 +1847,8 @@
       "base": 7,
       "rate": 11,
       "condition": "기본 7% + 벤츠파이낸셜 추가 4% · 24개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#price-my26-22306112-kr1"
+      "url": "BenzDream_PriceAndPromotion_2026.html#price-my26-22306112-kr1",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 450 4MATIC Long (CY25/2)",
@@ -1660,7 +1857,8 @@
       "base": 10,
       "rate": 10,
       "condition": "기본 10%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#price-my26-22316112-kr6"
+      "url": "BenzDream_PriceAndPromotion_2026.html#price-my26-22316112-kr6",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "A 220",
@@ -1669,7 +1867,8 @@
       "base": 10,
       "rate": 10,
       "condition": "기본 10%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-1"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-1",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "CLE 200 Coupe AMG Line",
@@ -1678,7 +1877,8 @@
       "base": 5,
       "rate": 5,
       "condition": "기본 5%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-58"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-58",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "CLE 450 4MATIC Coupe AMG Line",
@@ -1687,7 +1887,8 @@
       "base": 9,
       "rate": 9,
       "condition": "기본 9%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-62"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-62",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLC 300 4MATIC Coupé AMG Line (MY27 초기 생산분)",
@@ -1709,7 +1910,8 @@
           "rate": 11,
           "price": 86240000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLC 300 4MATIC Coupe AMG Line",
@@ -1731,7 +1933,8 @@
           "rate": 11,
           "price": 87130000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLC 300 4MATIC AMG Line electric (Launch Edition)",
@@ -1740,7 +1943,8 @@
       "base": 0,
       "rate": 0,
       "condition": "현금 구매는 권장가 기준",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-92"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-92",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLC 300 4MATIC AMG Line+ electric (Launch Edition)",
@@ -1749,7 +1953,8 @@
       "base": 0,
       "rate": 0,
       "condition": "현금 구매는 권장가 기준",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-93"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-93",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG CLE 53 4MATIC+ Coupe",
@@ -1758,7 +1963,8 @@
       "base": 3,
       "rate": 3,
       "condition": "기본 3%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-64"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-64",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG GT 55 4MATIC+",
@@ -1767,7 +1973,8 @@
       "base": 3,
       "rate": 3,
       "condition": "기본 3%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-69"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-69",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-Maybach EQS 680 SUV",
@@ -1789,49 +1996,56 @@
           "rate": 7,
           "price": 218550000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-Maybach GLS 600",
       "year": "MY26",
       "nst": "16798712-KR1",
-      "base": 5,
-      "rate": 5,
-      "condition": "기본 5% · 24·36·48개월 무이자 상품, 선수금 확인",
+      "base": 9,
+      "rate": 9,
+      "condition": "MY26 기본9% + 재구매9%=18% 또는 타브랜드보유7%=16%. 고객자격별 선택 적용·중복 불가.",
       "url": "BenzDream_PriceAndPromotion_2026.html#maybach-gls600-my26",
       "conditional_prices": [
         {
-          "condition": "재구매 · 총 14%",
-          "rate": 14,
-          "price": 253700000
+          "condition": "재구매 고객 · 18%",
+          "rate": 18,
+          "price": 241900000
         },
         {
-          "condition": "타브랜드 · 총 12%",
-          "rate": 12,
-          "price": 259600000
+          "condition": "타브랜드 보유 고객 · 16%",
+          "rate": 16,
+          "price": 247800000
         }
-      ]
+      ],
+      "display_label": "12/5 확대 · 재구매18% / 타브랜드16%",
+      "updated": "2026-12-05",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-Maybach GLS 600 MANUFKATUR",
       "year": "MY26",
       "nst": "16798712-KR2",
-      "base": 5,
-      "rate": 5,
-      "condition": "기본 5% · 24·36·48개월 무이자 상품, 선수금 확인",
+      "base": 9,
+      "rate": 9,
+      "condition": "MY26 기본9% + 재구매9%=18% 또는 타브랜드보유7%=16%. 고객자격별 선택 적용·중복 불가.",
       "url": "BenzDream_PriceAndPromotion_2026.html#maybach-gls600-manufaktur-my26",
       "conditional_prices": [
         {
-          "condition": "재구매 · 총 14%",
-          "rate": 14,
-          "price": 289820000
+          "condition": "재구매 고객 · 18%",
+          "rate": 18,
+          "price": 276340000
         },
         {
-          "condition": "타브랜드 · 총 12%",
-          "rate": 12,
-          "price": 296560000
+          "condition": "타브랜드 보유 고객 · 16%",
+          "rate": 16,
+          "price": 283080000
         }
-      ]
+      ],
+      "display_label": "12/5 확대 · 재구매18% / 타브랜드16%",
+      "updated": "2026-12-05",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-Maybach S 580",
@@ -1858,7 +2072,8 @@
           "rate": 2,
           "price": 310660000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-Maybach S 580 MANUFAKTUR",
@@ -1885,7 +2100,8 @@
           "rate": 2,
           "price": 329280000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-Maybach S 680",
@@ -1912,7 +2128,8 @@
           "rate": 2,
           "price": 398860000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-Maybach S 580",
@@ -1921,7 +2138,8 @@
       "base": 9,
       "rate": 11,
       "condition": "기본 9% + 벤츠파이낸셜 추가 2%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-47"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-47",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-Maybach S 680",
@@ -1942,7 +2160,8 @@
           "rate": 18,
           "price": 330460000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-Maybach SL 680",
@@ -1951,7 +2170,8 @@
       "base": 2,
       "rate": 2,
       "condition": "기본 2%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-71"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-71",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 450 4MATIC",
@@ -1978,7 +2198,8 @@
           "rate": 2,
           "price": 159150000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 450 4MATIC Long Exclusive",
@@ -2005,7 +2226,8 @@
           "rate": 2,
           "price": 171890000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 450 4MATIC (CY25/2)",
@@ -2014,7 +2236,8 @@
       "base": 7,
       "rate": 11,
       "condition": "기본 7% + 벤츠파이낸셜 추가 4% · 24개월 무이자 상품, 선수금 확인",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-42"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-42",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 450 4MATIC",
@@ -2023,7 +2246,8 @@
       "base": 10,
       "rate": 10,
       "condition": "기본 10%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-43"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-43",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 450 4MATIC (CY25/2)",
@@ -2032,7 +2256,8 @@
       "base": 10,
       "rate": 10,
       "condition": "기본 10%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#price-my26-22316112-kr6"
+      "url": "BenzDream_PriceAndPromotion_2026.html#price-my26-22316112-kr6",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 500 4MATIC",
@@ -2041,7 +2266,8 @@
       "base": 10,
       "rate": 10,
       "condition": "기본 10%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-44"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-44",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "S 580 4MATIC",
@@ -2050,7 +2276,8 @@
       "base": 10,
       "rate": 10,
       "condition": "기본 10%",
-      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-45"
+      "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-45",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLE 450 4MATIC AMG Line",
@@ -2058,7 +2285,8 @@
       "base": 5,
       "rate": 5,
       "condition": "기본 5% · SUV 기준 · 쿠페 제외",
-      "url": "BenzDream_PriceAndPromotion_2026.html#gle-450-my27"
+      "url": "BenzDream_PriceAndPromotion_2026.html#gle-450-my27",
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLE 450 4MATIC AMG Line",
@@ -2079,7 +2307,8 @@
           "rate": 12,
           "price": 124430000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "V 300 d 4MATIC EXCLUSIVE",
@@ -2095,7 +2324,8 @@
           "rate": 2,
           "price": 121520000
         }
-      ]
+      ],
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     }
   ],
   "price_date": "2026-10-27",
