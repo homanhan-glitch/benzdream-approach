@@ -253,33 +253,6 @@
       "condition": "기본 16%",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-23",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용",
-            "rate": 23.0,
-            "price": 59670000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 25.0,
-            "price": 58120000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 27.0,
-            "price": 56570000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 29.0,
-            "price": 55020000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -291,33 +264,6 @@
       "condition": "기본 15% + 벤츠파이낸셜 추가 5% · 24개월 무이자 상품, 선수금 확인",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-24",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 27.0,
-            "price": 56570000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 29.0,
-            "price": 55020000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 31.0,
-            "price": 53470000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 33.0,
-            "price": 51920000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -329,33 +275,6 @@
       "condition": "기본 15% + 벤츠파이낸셜 추가 4% · 24개월 무이자 상품, 선수금 확인",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-25",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 26.0,
-            "price": 59940000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 28.0,
-            "price": 58320000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 30.0,
-            "price": 56700000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 32.0,
-            "price": 55080000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -367,33 +286,6 @@
       "condition": "기본 12%",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-27",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용",
-            "rate": 19.0,
-            "price": 70630000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 21.0,
-            "price": 68880000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 23.0,
-            "price": 67140000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 25.0,
-            "price": 65400000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -405,33 +297,6 @@
       "condition": "기본 10% + 벤츠파이낸셜 추가 4% · 24개월 무이자 상품, 선수금 확인",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-28",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 21.0,
-            "price": 74890000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 23.0,
-            "price": 72990000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 25.0,
-            "price": 71100000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 27.0,
-            "price": 69200000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -443,33 +308,6 @@
       "condition": "기본 10% + 벤츠파이낸셜 추가 4% · 24개월 무이자 상품, 선수금 확인",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-29",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 21.0,
-            "price": 78210000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 23.0,
-            "price": 76230000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 25.0,
-            "price": 74250000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 27.0,
-            "price": 72270000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -481,33 +319,6 @@
       "condition": "기본 14%",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-31",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용",
-            "rate": 21.0,
-            "price": 79000000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 23.0,
-            "price": 77000000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 25.0,
-            "price": 75000000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 27.0,
-            "price": 73000000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -519,33 +330,6 @@
       "condition": "기본 11%",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-32",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용",
-            "rate": 18.0,
-            "price": 95120000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 20.0,
-            "price": 92800000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 22.0,
-            "price": 90480000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 24.0,
-            "price": 88160000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -557,33 +341,6 @@
       "condition": "기본 11%",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-33",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용",
-            "rate": 18.0,
-            "price": 106270000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 20.0,
-            "price": 103680000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 22.0,
-            "price": 101080000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 24.0,
-            "price": 98490000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -595,33 +352,6 @@
       "condition": "기본 10% · 24·36·48개월 무이자 상품, 선수금 확인",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-34",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용",
-            "rate": 17.0,
-            "price": 118690000
-          },
-          {
-            "condition": "MOU + 재구매 2% + 인증중고차 매각 1%",
-            "rate": 20.0,
-            "price": 114400000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 22.0,
-            "price": 111540000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 24.0,
-            "price": 108680000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -646,33 +376,6 @@
         }
       ],
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 21.0,
-            "price": 74890000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 23.0,
-            "price": 72990000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 25.0,
-            "price": 71100000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 27.0,
-            "price": 69200000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -697,33 +400,6 @@
         }
       ],
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 21.0,
-            "price": 79070000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 23.0,
-            "price": 77070000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 25.0,
-            "price": 75070000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 27.0,
-            "price": 73070000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -735,33 +411,6 @@
       "condition": "기본 10%",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-37",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용",
-            "rate": 17.0,
-            "price": 107480000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 19.0,
-            "price": 104890000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 21.0,
-            "price": 102300000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 23.0,
-            "price": 99710000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -773,33 +422,6 @@
       "condition": "기본 10%",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-38",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용",
-            "rate": 17.0,
-            "price": 97270000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 19.0,
-            "price": 94930000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 21.0,
-            "price": 92580000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 23.0,
-            "price": 90240000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -811,33 +433,6 @@
       "condition": "기본 14% + 벤츠파이낸셜 추가 4% · 24개월 무이자 상품, 선수금 확인",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-39",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 25.0,
-            "price": 58120000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 27.0,
-            "price": 56570000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 29.0,
-            "price": 55020000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 31.0,
-            "price": 53470000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -849,33 +444,6 @@
       "condition": "기본 14% + 벤츠파이낸셜 추가 3% · 24개월 무이자 상품, 선수금 확인",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-40",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 24.0,
-            "price": 61560000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 26.0,
-            "price": 59940000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 28.0,
-            "price": 58320000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 30.0,
-            "price": 56700000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -1441,33 +1009,6 @@
       "condition": "기본 10%",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-81",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용",
-            "rate": 17.0,
-            "price": 68220000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 19.0,
-            "price": 66580000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 21.0,
-            "price": 64930000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 23.0,
-            "price": 63290000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -1479,33 +1020,6 @@
       "condition": "기본 7% + 벤츠파이낸셜 추가 4% · 24개월 무이자 상품, 선수금 확인",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-82",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 18.0,
-            "price": 67650000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 20.0,
-            "price": 66000000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 22.0,
-            "price": 64350000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 24.0,
-            "price": 62700000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -1517,33 +1031,6 @@
       "condition": "기본 12% + 벤츠파이낸셜 추가 4% · 24개월 무이자 상품, 선수금 확인",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-83",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 23.0,
-            "price": 71220000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 25.0,
-            "price": 69370000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 27.0,
-            "price": 67520000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 29.0,
-            "price": 65670000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -1555,33 +1042,6 @@
       "condition": "기본 7% + 벤츠파이낸셜 추가 4% · 24개월 무이자 상품, 선수금 확인",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-86",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 18.0,
-            "price": 71010000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 20.0,
-            "price": 69280000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 22.0,
-            "price": 67540000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 24.0,
-            "price": 65810000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -1593,33 +1053,6 @@
       "condition": "기본 9% + 벤츠파이낸셜 추가 4% · 24개월 무이자 상품, 선수금 확인",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-87",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 20.0,
-            "price": 77520000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 22.0,
-            "price": 75580000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 24.0,
-            "price": 73640000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 26.0,
-            "price": 71700000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -1631,33 +1064,6 @@
       "condition": "기본 7%",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-90",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용",
-            "rate": 14.0,
-            "price": 89090000
-          },
-          {
-            "condition": "MOU + 재구매 2% + 인증중고차 매각 1%",
-            "rate": 17.0,
-            "price": 85980000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 19.0,
-            "price": 83910000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 21.0,
-            "price": 81840000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -1669,33 +1075,6 @@
       "condition": "기본 3%",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-91",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용",
-            "rate": 10.0,
-            "price": 97470000
-          },
-          {
-            "condition": "MOU + 재구매 2% + 인증중고차 매각 1%",
-            "rate": 13.0,
-            "price": 94220000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 15.0,
-            "price": 92050000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 17.0,
-            "price": 89880000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -1740,33 +1119,6 @@
         }
       ],
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 19.0,
-            "price": 66820000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 21.0,
-            "price": 65170000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 23.0,
-            "price": 63520000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 25.0,
-            "price": 61870000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -1791,33 +1143,6 @@
         }
       ],
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 19.0,
-            "price": 77350000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 21.0,
-            "price": 75440000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 23.0,
-            "price": 73530000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 25.0,
-            "price": 71620000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -1842,33 +1167,6 @@
         }
       ],
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 19.0,
-            "price": 70140000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 21.0,
-            "price": 68410000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 23.0,
-            "price": 66680000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 25.0,
-            "price": 64950000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -1893,33 +1191,6 @@
         }
       ],
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 19.0,
-            "price": 78480000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 21.0,
-            "price": 76550000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 23.0,
-            "price": 74610000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 25.0,
-            "price": 72670000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -1944,33 +1215,6 @@
         }
       ],
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 19.0,
-            "price": 62370000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 21.0,
-            "price": 60830000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 23.0,
-            "price": 59290000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 25.0,
-            "price": 57750000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -1995,33 +1239,6 @@
         }
       ],
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 19.0,
-            "price": 64800000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 21.0,
-            "price": 63200000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 23.0,
-            "price": 61600000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 25.0,
-            "price": 60000000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -2046,33 +1263,6 @@
         }
       ],
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 19.0,
-            "price": 79290000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 21.0,
-            "price": 77340000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 23.0,
-            "price": 75380000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 25.0,
-            "price": 73420000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -2092,34 +1282,7 @@
         }
       ],
       "updated": "2026-12-07",
-      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용",
-            "rate": 21.0,
-            "price": 93220000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 23.0,
-            "price": 90860000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 25.0,
-            "price": 88500000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 27.0,
-            "price": 86140000
-          }
-        ],
-        "fixed_discount": 0
-      }
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLE 300 d 4MATIC",
@@ -2130,33 +1293,6 @@
       "condition": "기본 8%",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-102",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용",
-            "rate": 15.0,
-            "price": 101320000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 17.0,
-            "price": 98930000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 19.0,
-            "price": 96550000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 21.0,
-            "price": 94160000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -2181,33 +1317,6 @@
         }
       ],
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 24.0,
-            "price": 98040000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 26.0,
-            "price": 95460000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 28.0,
-            "price": 92880000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 30.0,
-            "price": 90300000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -2232,33 +1341,6 @@
         }
       ],
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 24.0,
-            "price": 105640000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 26.0,
-            "price": 102860000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 28.0,
-            "price": 100080000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 30.0,
-            "price": 97300000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -2278,34 +1360,7 @@
         }
       ],
       "updated": "2026-12-07",
-      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용",
-            "rate": 26.0,
-            "price": 99160000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 28.0,
-            "price": 96480000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 30.0,
-            "price": 93800000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 32.0,
-            "price": 91120000
-          }
-        ],
-        "fixed_discount": 0
-      }
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLE 450 4MATIC Coupé AMG Line",
@@ -2316,33 +1371,6 @@
       "condition": "기본 15% + 벤츠파이낸셜 추가 4% · 24·36·48개월 무이자 상품, 선수금 확인",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-107",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 26.0,
-            "price": 105450000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 28.0,
-            "price": 102600000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 30.0,
-            "price": 99750000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 32.0,
-            "price": 96900000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -2362,34 +1390,7 @@
         }
       ],
       "updated": "2026-12-07",
-      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용",
-            "rate": 21.0,
-            "price": 131140000
-          },
-          {
-            "condition": "MOU + 재구매 2% + 인증중고차 매각 1%",
-            "rate": 24.0,
-            "price": 126160000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 26.0,
-            "price": 122840000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 28.0,
-            "price": 119520000
-          }
-        ],
-        "fixed_discount": 0
-      }
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "Mercedes-AMG GLE 53 4MATIC+ Coupé",
@@ -2408,34 +1409,7 @@
         }
       ],
       "updated": "2026-12-07",
-      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용",
-            "rate": 21.0,
-            "price": 134300000
-          },
-          {
-            "condition": "MOU + 재구매 2% + 인증중고차 매각 1%",
-            "rate": 24.0,
-            "price": 129200000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 26.0,
-            "price": 125800000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 28.0,
-            "price": 122400000
-          }
-        ],
-        "fixed_discount": 0
-      }
+      "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담."
     },
     {
       "name": "GLS 450 4MATIC AMG Line",
@@ -2859,33 +1833,6 @@
       "condition": "기본 10%",
       "url": "BenzDream_PriceAndPromotion_2026.html#price-my27-21406112-kr9",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용",
-            "rate": 17.0,
-            "price": 93120000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 19.0,
-            "price": 90880000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 21.0,
-            "price": 88630000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 23.0,
-            "price": 86390000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -2917,33 +1864,6 @@
       "condition": "기본 10% · 24·36·48개월 무이자 상품, 선수금 확인",
       "url": "BenzDream_PriceAndPromotion_2026.html#price-my26-21406312-kr4",
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용",
-            "rate": 17.0,
-            "price": 123170000
-          },
-          {
-            "condition": "MOU + 재구매 2% + 인증중고차 매각 1%",
-            "rate": 20.0,
-            "price": 118720000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 22.0,
-            "price": 115750000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 24.0,
-            "price": 112780000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -3028,33 +1948,6 @@
         }
       ],
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 19.0,
-            "price": 78480000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 21.0,
-            "price": 76550000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 23.0,
-            "price": 74610000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 25.0,
-            "price": 72670000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -3079,33 +1972,6 @@
         }
       ],
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 19.0,
-            "price": 79290000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 21.0,
-            "price": 77340000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 23.0,
-            "price": 75380000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 25.0,
-            "price": 73420000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -3481,33 +2347,6 @@
         }
       ],
       "aged_stock_note": "12/5~31 장기 재고 추가혜택: 8/1(포함) 이전 전시장 도착 대상 위탁차+2%, 전시차+3%(기존 전시차1%와 중복 시 전시차 혜택 총4%). 차량별 적용 여부 상담.",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC는 전기차 제외, GLE는 MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 24.0,
-            "price": 107460000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 26.0,
-            "price": 104630000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 28.0,
-            "price": 101800000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 30.0,
-            "price": 98980000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "updated": "2026-12-07"
     },
     {
@@ -3536,12 +2375,6 @@
       "condition": "차량별 기본 구매 조건을 확인해 주세요.",
       "url": "BenzDream_PriceAndPromotion_2026.html#price-my27-21400512-kr4",
       "updated": "2026-12-07",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC 전기차 제외, GLE MY26 한정.",
-        "prices": [],
-        "fixed_discount": 0
-      },
       "display_label": "기본 구매 조건 상담 · MOU 대상 고객 추가 7%"
     },
     {
@@ -3553,12 +2386,6 @@
       "condition": "차량별 기본 구매 조건을 확인해 주세요.",
       "url": "BenzDream_PriceAndPromotion_2026.html#price-my27-21405612-kr3",
       "updated": "2026-12-07",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC 전기차 제외, GLE MY26 한정.",
-        "prices": [],
-        "fixed_discount": 0
-      },
       "display_label": "기본 구매 조건 상담 · MOU 대상 고객 추가 7%"
     },
     {
@@ -3570,12 +2397,6 @@
       "condition": "차량별 기본 구매 조건을 확인해 주세요.",
       "url": "BenzDream_PriceAndPromotion_2026.html#price-my27-21406312-kr5",
       "updated": "2026-12-07",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC 전기차 제외, GLE MY26 한정.",
-        "prices": [],
-        "fixed_discount": 0
-      },
       "display_label": "기본 구매 조건 상담 · MOU 대상 고객 추가 7%"
     },
     {
@@ -3587,33 +2408,6 @@
       "condition": "벤츠파이낸셜 이용 시",
       "url": "BenzDream_PriceAndPromotion_2026.html#e200-rof-my26",
       "updated": "2026-12-07",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC 전기차 제외, GLE MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 26.0,
-            "price": 60400000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 28.0,
-            "price": 58760000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 30.0,
-            "price": 57130000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 32.0,
-            "price": 55490000
-          }
-        ],
-        "fixed_discount": 220000
-      },
       "conditional_prices": [
         {
           "condition": "벤츠파이낸셜 이용 시",
@@ -3631,33 +2425,6 @@
       "condition": "벤츠파이낸셜 이용 시",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-30",
       "updated": "2026-12-07",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC 전기차 제외, GLE MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 21.0,
-            "price": 82710000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 23.0,
-            "price": 80610000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 25.0,
-            "price": 78520000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 27.0,
-            "price": 76430000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "conditional_prices": [
         {
           "condition": "벤츠파이낸셜 이용 시",
@@ -3675,12 +2442,6 @@
       "condition": "차량별 기본 구매 조건을 확인해 주세요.",
       "url": "BenzDream_PriceAndPromotion_2026.html#price-my27-25460512-kr5",
       "updated": "2026-12-07",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC 전기차 제외, GLE MY26 한정.",
-        "prices": [],
-        "fixed_discount": 0
-      },
       "display_label": "기본 구매 조건 상담 · MOU 대상 고객 추가 7%"
     },
     {
@@ -3692,12 +2453,6 @@
       "condition": "차량별 기본 구매 조건을 확인해 주세요.",
       "url": "BenzDream_PriceAndPromotion_2026.html#price-my27-25467412-kr1",
       "updated": "2026-12-07",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC 전기차 제외, GLE MY26 한정.",
-        "prices": [],
-        "fixed_discount": 0
-      },
       "display_label": "기본 구매 조건 상담 · MOU 대상 고객 추가 7%"
     },
     {
@@ -3709,12 +2464,6 @@
       "condition": "차량별 기본 구매 조건을 확인해 주세요.",
       "url": "BenzDream_PriceAndPromotion_2026.html#price-my27-25437412-kr1",
       "updated": "2026-12-07",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC 전기차 제외, GLE MY26 한정.",
-        "prices": [],
-        "fixed_discount": 0
-      },
       "display_label": "기본 구매 조건 상담 · MOU 대상 고객 추가 7%"
     },
     {
@@ -3726,33 +2475,6 @@
       "condition": "벤츠파이낸셜 이용 시",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-84",
       "updated": "2026-12-07",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC 전기차 제외, GLE MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 23.0,
-            "price": 72190000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 25.0,
-            "price": 70320000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 27.0,
-            "price": 68440000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 29.0,
-            "price": 66560000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "conditional_prices": [
         {
           "condition": "벤츠파이낸셜 이용 시",
@@ -3770,33 +2492,6 @@
       "condition": "벤츠파이낸셜 이용 시",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-85",
       "updated": "2026-12-07",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC 전기차 제외, GLE MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 23.0,
-            "price": 75380000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 25.0,
-            "price": 73420000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 27.0,
-            "price": 71460000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 29.0,
-            "price": 69500000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "conditional_prices": [
         {
           "condition": "벤츠파이낸셜 이용 시",
@@ -3814,33 +2509,6 @@
       "condition": "벤츠파이낸셜 이용 시",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-88",
       "updated": "2026-12-07",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC 전기차 제외, GLE MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 20.0,
-            "price": 78520000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 22.0,
-            "price": 76560000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 24.0,
-            "price": 74600000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 26.0,
-            "price": 72630000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "conditional_prices": [
         {
           "condition": "벤츠파이낸셜 이용 시",
@@ -3858,33 +2526,6 @@
       "condition": "벤츠파이낸셜 이용 시",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-89",
       "updated": "2026-12-07",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC 전기차 제외, GLE MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 20.0,
-            "price": 82880000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 22.0,
-            "price": 80800000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 24.0,
-            "price": 78730000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 26.0,
-            "price": 76660000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "conditional_prices": [
         {
           "condition": "벤츠파이낸셜 이용 시",
@@ -3902,33 +2543,6 @@
       "condition": "벤츠파이낸셜 이용 시",
       "url": "BenzDream_PriceAndPromotion_2026.html#gle-coupe-edition-ii",
       "updated": "2026-12-07",
-      "mou_special": {
-        "rate": 7,
-        "note": "삼성·LG·롯데·SK·KT·CJ 중 MOU 계약된 해당 계열사 임직원·대표자만 적용. GLC 전기차 제외, GLE MY26 한정.",
-        "prices": [
-          {
-            "condition": "MOU 7% 적용 · 벤츠파이낸셜 이용",
-            "rate": 26.0,
-            "price": 107590000
-          },
-          {
-            "condition": "MOU + 재구매 1% + 인증중고차 매각 1%",
-            "rate": 28.0,
-            "price": 104680000
-          },
-          {
-            "condition": "위 조건 + 장기 위탁차 2% 해당 시",
-            "rate": 30.0,
-            "price": 101780000
-          },
-          {
-            "condition": "위 재구매·매각 조건 + 장기 전시차 혜택 총 4% 해당 시",
-            "rate": 32.0,
-            "price": 98870000
-          }
-        ],
-        "fixed_discount": 0
-      },
       "conditional_prices": [
         {
           "condition": "벤츠파이낸셜 이용 시",
@@ -5804,6 +4418,5 @@
       "date": "2026-10-27",
       "source_page": 8
     }
-  ],
-  "special_update_date": "2026-12-07"
+  ]
 }
