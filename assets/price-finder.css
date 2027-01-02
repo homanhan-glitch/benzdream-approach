@@ -1,4 +1,4 @@
-﻿#bd-finder{color:#162431;background:#fff;padding:clamp(22px,4vw,56px) clamp(18px,4vw,56px);max-width:1180px;margin:auto}
+#bd-finder{color:#162431;background:#fff;padding:clamp(22px,4vw,56px) clamp(18px,4vw,56px);max-width:1180px;margin:auto}
 #bd-finder h1{font-size:clamp(31px,5vw,58px);line-height:1.18;letter-spacing:-.056em;margin:10px 0 22px;font-weight:750;color:#101c24}
 #bd-finder label,#bd-finder p,#bd-finder small{display:block;font-size:15px;color:#475867;line-height:1.6}
 #bd-finder input{width:100%;background:#f3f6f8;border:0;border-bottom:2px solid #142632;padding:16px;font-size:20px;color:#111;box-sizing:border-box}
@@ -17,3 +17,97 @@ body.bd-price .price-layout>details.bd-december{margin:12px auto;padding:16px;ma
 #bd-hits small{font-size:14px;word-break:keep-all}
 #bd-hits strong+small{margin-top:5px}
 @media(max-width:560px){#bd-finder{padding:22px 14px}#bd-finder button{padding-right:4px;font-size:15px}#bd-finder nav{gap:0 8px}#bd-hits a{grid-template-columns:1fr 1.1fr}#bd-hits small{font-size:13px}}
+
+/* January price and purchase comparison */
+#bd-finder [hidden]{display:none!important}
+#bd-finder #bd-expand{border:1px solid #9fbcb6;border-radius:6px;color:#07604f;padding:8px 13px;margin:0 0 8px;line-height:1.45;font-size:15px}
+#bd-finder #bd-expand:hover{background:#edf7f4}
+#bd-scope{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:15px 20px;margin:0 0 24px;border-left:3px solid #13725e;background:#eff6f4;color:#344e4a;font-size:16px;line-height:1.65;word-break:keep-all}
+#bd-scope a{color:#006050;font-weight:700;white-space:nowrap;text-decoration:underline;text-underline-offset:4px}
+#price-models{--ink:#122735;--muted:#4c606c;--rule:#d9e3e5;--teal:#006555}
+#price-models .bd-reserve{border-top:1px solid var(--rule);padding:0;background:white;color:var(--ink);margin:0}
+#price-models .bd-reserve summary{cursor:pointer;display:flex;align-items:center;gap:9px;list-style:none;padding:17px 24px;font-weight:650;line-height:1.5;font-size:16px;color:#39505a}
+#price-models .bd-reserve summary::-webkit-details-marker{display:none}
+#price-models .bd-reserve summary span{font-size:14px;font-weight:500;color:var(--muted)}
+#price-models .bd-reserve summary:after{content:"";margin-left:auto;width:8px;height:8px;border-right:1.8px solid;border-bottom:1.8px solid;transform:rotate(45deg) translate(-2px,-2px)}
+#price-models .bd-reserve[open] summary:after{transform:rotate(225deg)}
+#price-models .bd-reserve[open] summary,#price-models .bd-reserve summary:hover{color:var(--teal);background:#f3f8f7}
+#price-models .bd-reserve>p{padding:14px 24px;background:#faf7ef;font-size:15px;line-height:1.55;color:#674d24;word-break:keep-all;margin:0}
+#price-models .bd-compare-wrap{padding:0;margin:0;width:100%}
+#price-models .bd-compare{border:0;margin:0;padding:0;width:100%;border-collapse:collapse;table-layout:fixed;color:var(--ink);background:#fff;text-align:left;font-family:Pretendard,"Malgun Gothic",sans-serif;letter-spacing:-.03em;line-height:1.45;font-variant-numeric:tabular-nums}
+#price-models .bd-compare *{box-sizing:border-box;min-width:0}
+#price-models .bd-compare caption{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#price-models .bd-compare tr{background:white;scroll-margin-top:140px}
+#price-models .bd-compare tr+tr{border-top:1px solid var(--rule)}
+#price-models .bd-compare tr:target{box-shadow:inset 4px 0 #008673;background:#ecf7f4}
+#price-models .bd-compare tr:target td{background:transparent!important}
+#price-models .bd-compare th,#price-models .bd-compare td{padding:18px 24px;text-align:left;background:transparent;vertical-align:middle;border:0;overflow-wrap:anywhere;word-break:keep-all}
+#price-models .bd-compare th{width:39%;font-weight:500;padding-right:10px}
+#price-models .bd-compare a{display:inline-block;color:#065e79;font-weight:650;text-decoration:underline;text-decoration-color:#a0bbc4;text-underline-offset:4px;font-size:15px;line-height:1.5}
+#price-models .bd-model{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px}
+#price-models .bd-model .m-main,#price-models .bd-model .m-main a{font-size:clamp(18px,1.5vw,22px);line-height:1.3;color:var(--ink);letter-spacing:-.035em;font-weight:750}
+#price-models .bd-my{font-size:14px;font-weight:700;white-space:nowrap;color:var(--teal)}
+#price-models [data-model-year=MY26] .bd-my,#price-models [data-model-year=MY25] .bd-my{color:var(--muted)}
+#price-models .bd-msrp,#price-models .bd-sub,#price-models .bd-status-note{display:block;font-size:15px;font-weight:500;line-height:1.45;color:var(--muted);margin:4px 0 0}
+#price-models .bd-msrp strong,#price-models .bd-msrp small{font-size:inherit;font-weight:600;color:inherit}
+#price-models .bd-status-note{color:#77562b;font-size:14px}
+#price-models .bd-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 0}
+#price-models .bd-three{grid-template-columns:repeat(3,minmax(0,1fr))}
+#price-models .bd-option,#price-models .bd-inquiry{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:12px 16px}
+#price-models .bd-option:nth-child(n+2),#price-models .bd-inquiry{border-left:1px solid var(--rule)}
+#price-models .bd-option.bd-financed{background:#edf7f4;border:0;color:var(--teal);border-radius:6px}
+#price-models .bd-method{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 7px;font-size:15px;font-weight:600}
+#price-models .bd-method b{font-size:16px;line-height:1.3;font-weight:760}
+#price-models .bd-option strong{font-size:clamp(24px,2.3vw,31px);font-weight:760;letter-spacing:-.04em;line-height:1.35;white-space:nowrap;margin:2px 0}
+#price-models .bd-option strong small{font-size:.6em;font-weight:650;letter-spacing:-.035em;margin-left:3px}
+#price-models .bd-save,#price-models .bd-inquiry span{font-size:15px;color:var(--muted);line-height:1.45;font-weight:500}
+#price-models .bd-financed .bd-save{color:#35675e}
+#price-models .bd-inquiry a{margin-top:5px}
+#price-models .bd-notes,#price-models .bd-only{display:flex;flex-wrap:wrap;gap:6px 18px;margin:6px 0 0;padding-left:16px;font-size:15px;color:#465963;line-height:1.5}
+#price-models .bd-only{font-weight:650;color:var(--teal);margin:0}
+#price-models .bd-quote{display:flex;flex-wrap:wrap;align-items:center;gap:5px 12px;padding-left:16px;font-size:15px;color:var(--muted)}
+#price-models .bd-quote b{font-size:17px;color:var(--ink)}
+@media(max-width:980px){
+ #price-models .bd-compare th,#price-models .bd-compare td{padding:14px}
+ #price-models .bd-compare th{width:36%}
+ #price-models .bd-method,#price-models .bd-save{font-size:14px}
+ #price-models .bd-option,#price-models .bd-inquiry{padding:10px}
+ #price-models .bd-three{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #price-models .bd-three .bd-option:last-child{grid-column:span 2;border-left:0;border-top:1px solid var(--rule)}
+}
+@media(max-width:700px){
+ #bd-scope{display:block;margin:0 0 16px;padding:12px 14px;font-size:14px}
+ #bd-scope a{display:block;margin-top:5px}
+ #price-models .bd-compare,#price-models .bd-compare tbody,#price-models .bd-compare tr,#price-models .bd-compare th,#price-models .bd-compare td{display:block;width:100%}
+ #price-models .bd-compare th{padding:18px 16px 0}
+ #price-models .bd-compare td{padding:10px 8px 16px}
+ #price-models .bd-compare tr+tr{border-top:1px solid #c9d7d9}
+ #price-models .bd-model{gap:3px 9px}
+ #price-models .bd-model .m-main{font-size:19px}
+ #price-models .bd-msrp,#price-models .bd-sub{font-size:14px}
+ #price-models .bd-option,#price-models .bd-inquiry{padding:10px 8px;justify-content:flex-start}
+ #price-models .bd-option strong{font-size:clamp(20px,6vw,26px)}
+ #price-models .bd-notes,#price-models .bd-only,#price-models .bd-quote{padding-left:8px;font-size:14px}
+ #price-models .bd-method b,#price-models .bd-compare a{font-size:14px}
+ #price-models .bd-method{gap:2px 4px}
+ #price-models .bd-reserve summary,#price-models .bd-reserve>p{padding:14px 16px}
+ #price-models .bd-reserve summary{font-size:15px}
+}
+@media(max-width:359px){
+ #price-models .bd-option,#price-models .bd-inquiry{padding:9px 6px}
+ #price-models .bd-method,#price-models .bd-method b,#price-models .bd-save{font-size:13px}
+ #price-models .bd-model .m-main{font-size:17px}
+ #price-models .bd-compare td{padding-inline:6px}
+}
+#price-models .bd-compare col:first-child{width:39%}
+#price-models .bd-compare tr:target .bd-financed{background:#def2eb}
+#price-models .bd-notes .buy-condition{font-size:inherit;color:inherit;line-height:inherit}
+#price-models .bd-three .bd-option{justify-content:flex-start}
+@media(max-width:700px){
+ #price-models .bd-compare colgroup{display:none}
+ #price-models .bd-three{display:flex;flex-direction:column;gap:0}
+ #price-models .bd-three .bd-option{display:grid;grid-template-columns:1fr 1fr;align-items:center;column-gap:8px;padding:9px 8px;border-left:0}
+ #price-models .bd-three .bd-option+.bd-option{border-top:1px solid var(--rule)}
+ #price-models .bd-three .bd-method{grid-row:1/3;align-content:center}
+ #price-models .bd-three strong,#price-models .bd-three .bd-save{text-align:right}
+}
