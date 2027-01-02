@@ -10,18 +10,18 @@
       "year": "MY27",
       "base": 0,
       "rate": 0,
-      "display_label": "100만원 할인",
-      "condition": "현금 구매 시 100만원 할인 · 정부 보조금과 등록비는 별도",
+      "display_label": "110만원 할인",
+      "condition": "현금 구매 시 110만원 할인(부가세 포함) · 정부 보조금과 등록비는 별도",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-9",
       "conditional_prices": [
         {
-          "condition": "현금 · 100만원 할인",
+          "condition": "현금 · 110만원 할인",
           "rate": 0,
-          "price": 51900000
+          "price": 51800000
         }
       ],
-      "discount_amount_krw": 1000000,
-      "purchase_price_krw": 51900000
+      "discount_amount_krw": 1100000,
+      "purchase_price_krw": 51800000
     },
     {
       "name": "CLA 200 electric Advanced",
@@ -29,18 +29,18 @@
       "year": "MY27",
       "base": 0,
       "rate": 0,
-      "display_label": "100만원 할인",
-      "condition": "현금 구매 시 100만원 할인 · 정부 보조금과 등록비는 별도",
+      "display_label": "110만원 할인",
+      "condition": "현금 구매 시 110만원 할인(부가세 포함) · 정부 보조금과 등록비는 별도",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-10",
       "conditional_prices": [
         {
-          "condition": "현금 · 100만원 할인",
+          "condition": "현금 · 110만원 할인",
           "rate": 0,
-          "price": 54800000
+          "price": 54700000
         }
       ],
-      "discount_amount_krw": 1000000,
-      "purchase_price_krw": 54800000
+      "discount_amount_krw": 1100000,
+      "purchase_price_krw": 54700000
     },
     {
       "name": "CLA 200 electric AMG Line",
@@ -48,18 +48,18 @@
       "year": "MY27",
       "base": 0,
       "rate": 0,
-      "display_label": "100만원 할인",
-      "condition": "현금 구매 시 100만원 할인 · 정부 보조금과 등록비는 별도",
+      "display_label": "110만원 할인",
+      "condition": "현금 구매 시 110만원 할인(부가세 포함) · 정부 보조금과 등록비는 별도",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-11",
       "conditional_prices": [
         {
-          "condition": "현금 · 100만원 할인",
+          "condition": "현금 · 110만원 할인",
           "rate": 0,
-          "price": 57900000
+          "price": 57800000
         }
       ],
-      "discount_amount_krw": 1000000,
-      "purchase_price_krw": 57900000
+      "discount_amount_krw": 1100000,
+      "purchase_price_krw": 57800000
     },
     {
       "name": "CLA 250+ electric",
@@ -67,18 +67,18 @@
       "year": "MY27",
       "base": 0,
       "rate": 0,
-      "display_label": "100만원 할인",
-      "condition": "현금 구매 시 100만원 할인 · 정부 보조금과 등록비는 별도",
+      "display_label": "110만원 할인",
+      "condition": "현금 구매 시 110만원 할인(부가세 포함) · 정부 보조금과 등록비는 별도",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-12",
       "conditional_prices": [
         {
-          "condition": "현금 · 100만원 할인",
+          "condition": "현금 · 110만원 할인",
           "rate": 0,
-          "price": 62700000
+          "price": 62600000
         }
       ],
-      "discount_amount_krw": 1000000,
-      "purchase_price_krw": 62700000
+      "discount_amount_krw": 1100000,
+      "purchase_price_krw": 62600000
     },
     {
       "name": "CLA 250+ electric AMG Line",
@@ -86,18 +86,18 @@
       "year": "MY27",
       "base": 0,
       "rate": 0,
-      "display_label": "100만원 할인",
-      "condition": "현금 구매 시 100만원 할인 · 정부 보조금과 등록비는 별도",
+      "display_label": "110만원 할인",
+      "condition": "현금 구매 시 110만원 할인(부가세 포함) · 정부 보조금과 등록비는 별도",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-13",
       "conditional_prices": [
         {
-          "condition": "현금 · 100만원 할인",
+          "condition": "현금 · 110만원 할인",
           "rate": 0,
-          "price": 66700000
+          "price": 66600000
         }
       ],
-      "discount_amount_krw": 1000000,
-      "purchase_price_krw": 66700000
+      "discount_amount_krw": 1100000,
+      "purchase_price_krw": 66600000
     },
     {
       "name": "CLA 220",
@@ -156,18 +156,18 @@
       "year": "MY27",
       "base": 0,
       "rate": 0,
-      "display_label": "100만원 할인",
-      "condition": "현금 구매 시 100만원 할인 · 정부 보조금과 등록비는 별도",
+      "display_label": "110만원 할인",
+      "condition": "현금 구매 시 110만원 할인(부가세 포함) · 정부 보조금과 등록비는 별도",
       "url": "BenzDream_PriceAndPromotion_2026.html#nov-model-19",
       "conditional_prices": [
         {
-          "condition": "현금 · 100만원 할인",
+          "condition": "현금 · 110만원 할인",
           "rate": 0,
-          "price": 68900000
+          "price": 68800000
         }
       ],
-      "discount_amount_krw": 1000000,
-      "purchase_price_krw": 68900000
+      "discount_amount_krw": 1100000,
+      "purchase_price_krw": 68800000
     },
     {
       "name": "GLA 250 4MATIC AMG Line",

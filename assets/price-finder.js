@@ -102,10 +102,135 @@
    table.prepend(caption,columns);
    items.forEach(renderRow);
  }
+// Every overview number and its eligibility text come from one actual trim.
+ const fast=document.getElementById('bd-fast'),panel=document.getElementById('bd-panel');
+ if(fast&&panel&&typeof panel.showModal==='function'){
+   const byId=new Map(rows.filter(r=>!r.extra).map(r=>[r.tr.id,r]));
+   const families=[...fast.querySelectorAll('.bd-choice')].map(button=>({
+     button,title:button.textContent,items:button.dataset.trims.split(' ').map(id=>byId.get(id)).filter(Boolean)
+   }));
+   const years=panel.querySelector('#bd-years'), detail=panel.querySelector('#bd-detail');
+   const money=n=>man(n)+'만원';
+   let cash=false;
+   const regular=offer=>!offer.label.includes('재구매')&&!offer.label.includes('타 브랜드');
+   const bestOffer=items=>{
+     const options=items.flatMap(row=>row.offers.filter(o=>regular(o)&&(!cash||o.label==='현금')).map(offer=>({row,offer})));
+     const byBenefit=(a,b)=>b.offer.discount/b.row.msrp-a.offer.discount/a.row.msrp||
+       b.row.year.localeCompare(a.row.year)||a.offer.price-b.offer.price;
+     if(options.length)return options.sort(byBenefit)[0];
+     return {row:[...items].sort((a,b)=>a.msrp-b.msrp)[0],offer:null};
+   };
+   const interestFree=new Set(['17','28','35','36','46','101','106','107','110','111','112','114','116','121','125','126'].map(n=>'nov-model-'+n).concat('maybach-gls600-my26'));
+   function renderBoard(){
+     fast.querySelector('#bd-explain').textContent=cash?
+       '현금 할인율이 가장 높은 트림 기준입니다. 차종을 눌러 금융 조건과 비교하세요.':
+       '기본·금융 할인율이 가장 높은 트림 기준입니다. 재구매 등 고객별 혜택은 별도입니다.';
+     for(const f of families){
+       const {button,title,items}=f;
+       if(!items.length){button.hidden=true;continue}
+       const {row,offer}=bestOffer(items);
+       const saved=offer?.discount>0;
+       const special=!offer&&items.some(r=>r.offers.some(o=>o.label==='대상 재구매'));
+       const method=saved?offer.label:!offer&&!special?'개별 견적':special?'재구매 혜택 확인':'할인 별도 확인';
+       const benefit=saved?(offer.rate?offer.rate+'% 할인':money(offer.discount)+' 할인'):'권장가';
+       const price=saved?offer.price:row.msrp;
+       const lead=node('span','','bd-choice-info');
+       lead.append(node('b',title),node('small',row.year.slice(-2)+'년식 · '+method));
+       if(interestFree.has(row.tr.id)&&!cash)lead.append(node('em','무이자 조건 확인','bd-perk'));
+       if(row.tr.id==='nov-model-19'||row.tr.id==='nov-model-9')lead.append(node('em','보조금 별도','bd-perk'));
+       const value=node('span','','bd-choice-value');
+       value.append(node('b',benefit,saved?'bd-discount':''),node('strong',money(price)));
+       button.replaceChildren(lead,value);
+       button.dataset.pick=row.tr.id;
+       button.dataset.vehiclePrice=price;
+       button.dataset.benefit=offer?.discount||0;
+       button.title=row.name+' · '+method;
+       button.onclick=()=>openFamily(f,row);
+     }
+   }
+   function openFamily({items,title},featured){
+     panel.querySelector('h2').textContent=title;
+     const ordered=[featured,...items.filter(r=>r!==featured)];
+     const tabs=[...new Set(items.map(r=>r.year))].sort().reverse();
+     years.replaceChildren();years.hidden=tabs.length===1;
+     const selectYear=year=>{
+       years.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.year===year)));
+       const list=ordered.filter(r=>!year||r.year===year);
+       const intro=panel.querySelector('.bd-panel-intro');
+       intro.textContent=list.length+'개 구성'+(list.some(r=>r.year==='MY26')?' · 26년식은 12월 31일 재고 기준':'')+' · 이자와 등록비 별도';
+       detail.replaceChildren();
+       for(const r of list){
+         const part=node('section','','bd-trim-card');
+         part.dataset.source=r.tr.id;
+         const label=node('div','','bd-label');
+         label.append(node('span',r.year.slice(-2)+'년식'));
+         if(r===featured)label.append(node('b','대표 트림'));
+         const title=node('h3',r.name);
+         part.append(label,title);
+         if(r.model)part.append(node('p',r.model,'bd-variant'));
+         part.append(node('p','권장가 '+money(r.msrp),'bd-full-price'));
+         if(!r.offers.length)part.append(node('p','할인 조건은 개별 견적에서 확인해 주세요.','bd-variant'));
+         if(r.offers.some(o=>!regular(o)))part.append(node('p','고객별 자격에 따라 한 가지 조건만 적용합니다.','bd-variant'));
+         for(const o of r.offers){
+           if(o.label==='권장가 기준')continue;
+           const offer=node('div','','bd-figures'), method=node('div','');
+           method.append(node('b',o.label),node('small',(o.rate?o.rate+'% · ':'')+money(o.discount)+' 할인'));
+           offer.append(method,amount(o.price));part.append(offer);
+         }
+         const more=node('div','','bd-see');
+         const anchor=node('a','가격표에서 보기');anchor.href='#'+r.tr.id;more.append(anchor);
+         const seen=new Set();
+         for(const a of r.tr.querySelectorAll('a[href]')){
+           if(seen.has(a.hash||a.href))continue;
+           seen.add(a.hash||a.href);
+           const extra=node('a',a.hash==='#nov-warranty'?'재구매 자격·금융 조건':a.hash==='#nov-rates'?'금리·조건':text(a));
+           extra.href=a.getAttribute('href');more.append(extra);
+         }
+         if(interestFree.has(r.tr.id)){
+           const link=node('a','무이자 할부 조건 ↗');link.href='#nov-finance';more.append(link);
+           part.append(node('p','무이자 할부는 선수금과 할인 중복 적용 여부를 따로 확인해 주세요.','bd-variant'));
+         }
+         part.append(more);detail.append(part);
+       }
+       panel.querySelector('.bd-panel-scroll').scrollTop=0;
+     };
+     for(const y of ['',...tabs]){
+       const b=node('button',y?y.slice(-2)+'년식':'전체 연식');
+       b.type='button';b.dataset.year=y;b.onclick=()=>selectYear(y);years.append(b);
+     }
+     selectYear('');
+     panel.showModal();
+     panel.querySelector('.bd-close').focus({preventScroll:true});
+   }
+   panel.querySelector('.bd-close').onclick=()=>panel.close();
+   panel.addEventListener('click',e=>{
+     if(e.target.closest('a'))panel.close();
+     else if(e.target===panel){
+       const rect=panel.getBoundingClientRect();
+       if(e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom)panel.close();
+     }
+   });
+   for(const b of fast.querySelectorAll('.bd-controls button')){
+     b.onclick=()=>{
+       for(const peer of b.parentElement.children)peer.setAttribute('aria-pressed',String(peer===b));
+       if(b.dataset.kind){
+         fast.querySelector('#bd-groups').classList.toggle('bd-one',b.dataset.kind!=='all');
+         fast.querySelectorAll('.bd-group').forEach(g=>g.hidden=b.dataset.kind!=='all'&&g.dataset.category!==b.dataset.kind);
+       }else{cash=b.dataset.mode==='cash';renderBoard()}
+     };
+   }
+   renderBoard();fast.hidden=false;
+   if('IntersectionObserver' in window){
+     const obs=new IntersectionObserver(([e])=>document.body.classList.toggle('bd-intro-active',e.isIntersecting));
+     obs.observe(document.getElementById('bd-main'));
+   }
+ }
+
  function show(){
    const term=box.value.trim();
    const parts=term.replace(/([a-zA-Z])\s+(?=\d{2,3})/g,'$1').replace(/(2[567])\s+년/g,'$1년')
      .split(/\s+/).map(compact).filter(Boolean);
+   document.body.classList.toggle('bd-searching',!!term);
    out.replaceChildren();status.textContent='';expand.hidden=true;
    if(!term)return;
    const matches=rows.filter(r=>parts.every(part=>{
