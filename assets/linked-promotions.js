@@ -6,9 +6,9 @@
  const money=v=>(Math.floor(v/10000)).toLocaleString('ko-KR')+'만원';
  const url=o=>/^BenzDream_PriceAndPromotion_2026\.html(?:#[\w-]+)?$/.test(o?.url||'')?o.url:'BenzDream_PriceAndPromotion_2026.html#price-models';
  function match(offers,t){
-  const list=offers.filter(o=>o.year===t.year);
+  const list=offers.filter(o=>o.year===t.year&&(!t.nst||o.nst===t.nst));
   const exact=list.find(o=>o.nst===t.nst&&norm(o.name)===norm(t.name));if(exact)return exact;
-  if(t.nst){const byCode=list.filter(o=>o.nst===t.nst);if(byCode.length&&new Set(byCode.map(url)).size===1)return byCode[0];}
+  if(t.nst)return list.length&&new Set(list.map(url)).size===1?list[0]:null;
   const byName=list.filter(o=>norm(o.name)===norm(t.name));return byName.length&&new Set(byName.map(url)).size===1?byName[0]:null;
  }
  function render(el,t,o,m){
