@@ -5,7 +5,7 @@ const endpoint='https://script.google.com/macros/s/AKfycbwAzETA4AJ3M7w33LgpfaMEK
 if(!/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(endpoint))return;
 const form=document.getElementById('request'),button=document.getElementById('submit'),status=document.getElementById('status');
 let pending=false,requestId='',timer,lastPayload='';
-button.disabled=false;button.textContent='사전예약 상담 신청하기';
+button.disabled=false;button.textContent='구매 상담 신청하기';
 form.addEventListener('submit',async e=>{e.preventDefault();e.stopImmediatePropagation();if(pending||!form.reportValidity())return;
 const phone=document.getElementById('phone').value.replace(/\D/g,'');if(!/^0\d{8,10}$/.test(phone)){status.textContent='연락처를 확인해 주세요.';return;}
 const fingerprint=JSON.stringify(['model','exterior','interior','name'].map(id=>document.getElementById(id).value).concat(phone));

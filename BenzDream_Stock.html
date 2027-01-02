@@ -157,9 +157,27 @@ body{background:var(--bg);color:var(--text);font-family:'Noto Sans KR','Inter',-
 <link href="assets/landing-v2/brand/benzdream-brand.css" rel="stylesheet"/>
 <link href="assets/phase1/site-shell.css?v=1" rel="stylesheet"/>
 <link href="assets/phase1/mobile-polish.css?v=8" rel="stylesheet"/>
-<script defer="" src="assets/content-origin-guard.js?v=20260927"></script><link href="assets/branding/current-affiliation.css?v=20261102" rel="stylesheet"/><meta content="#101419" name="theme-color"/><link href="assets/salon/site.css?v=1" rel="stylesheet"/></head>
+<script defer="" src="assets/content-origin-guard.js?v=20260927"></script><link href="assets/branding/current-affiliation.css?v=20261102" rel="stylesheet"/><meta content="#101419" name="theme-color"/><link href="assets/salon/site.css?v=1" rel="stylesheet"/><style>
+ body .wrap>.hero{padding:8px 0 12px;margin:0}
+ body .wrap>.hero .updated{margin-top:10px}
+ body .wrap>.hero .z-stockpick{margin:0}
+ body .model-card.open{border-color:#00645c}
+ body .model-card.open .model-head{background:#eff9f7}
+ #stock-picks[hidden],.z-stockpick[hidden]{display:none!important}
+ .bd-shortcuts{display:flex;gap:7px;flex-wrap:wrap;margin:4px 0 9px}
+ .bd-shortcuts button{font:inherit;font-weight:650;font-size:14px;border:1px solid #ccd5da;border-radius:8px;background:#fff;color:#102939;padding:9px 14px;cursor:pointer}
+ .bd-shortcuts button[aria-pressed=true],.bd-shortcuts button:hover{background:#113247;color:white;border-color:#113247}
+ #stock-hint{font-size:13px;color:#445c67;line-height:1.55;margin:7px 0 16px;word-break:keep-all}
+ .model-card .int-tag{max-width:100%;white-space:normal;line-height:1.42;flex-wrap:wrap;font-size:13px}
+ .model-card .int-tag small{font:inherit;color:#00645c;font-size:12px;font-weight:650}
+ .model-card .pdd-badge.bd-apply{color:#815011;background:#fff2dc}
+ .model-card .pdd-badge.bd-open{color:#00645c;background:#e5f6f2}
+ .model-card .model-name{white-space:normal;overflow-wrap:anywhere}
+ .model-card .model-head{scroll-margin-top:110px}
+ @media(max-width:540px){.bd-shortcuts{gap:5px}.bd-shortcuts button{padding:8px 9px;font-size:13px}.model-card .model-head{flex-wrap:wrap;gap:6px}.model-card .model-name{flex:1 1 140px}.model-card .model-meta{max-width:100%;margin-left:auto}.model-card .int-tags{padding-left:0}.hero .z-stockpick{max-width:100%;flex-wrap:wrap}.hero #z-scope{max-width:100%}}
+ </style></head>
 <body class="bd-phase1 bd-stock" data-car="" data-view="stock"><div class="z-top" id="z-top"><div class="z-w"><a aria-label="벤츠드림 홈" class="z-logo" href="index.html"><img alt="BenzDream" height="323" src="assets/guides/benzdream-wordmark.png" width="1740"/></a><nav aria-label="주요 메뉴"><a href="BenzDream_Models.html">차종별 가이드</a><a href="BenzDream_PriceAndPromotion_2026.html">가격·프로모션</a><a aria-current="page" href="BenzDream_Stock.html">전국 재고</a><a href="index.html#reviews">실차 영상</a><a href="BenzDream_About.html">한호만 차장</a></nav><div class="z-tools"><a class="z-ask z-context" href="BenzDream_Consult.html">상담 신청</a><button aria-controls="z-menu" aria-expanded="false" aria-label="전체 메뉴" class="z-burger" type="button"><i></i><i></i></button></div></div>
-<div class="z-more" hidden="" id="z-menu"><div class="z-w"><div><a href="BenzDream_Models.html">차종별 가이드</a><a href="BenzDream_PriceAndPromotion_2026.html">가격·프로모션</a><a href="BenzDream_Stock.html">전국 재고</a><a href="index.html#reviews">실차 영상</a><a href="BenzDream_About.html">한호만 차장</a><a href="BenzDream_Consult.html">상담 신청</a></div><div><a href="index.html#launches">신차 소식</a><a href="BenzDream_LeaseQuote.html">리스 계산기</a><a href="BenzDream_MOU_List.html">제휴사 조회</a><a href="BenzDream_ShinhanCards.html">카드 혜택</a><a href="BenzDream_MonthlyReport_latest.html">지난 구매 리포트</a><a href="index.html#faq">자주 묻는 질문</a><a href="BenzDream_Consult.html?purpose=drive">시승 문의</a></div><div><a href="tel:01021823479">010-2182-3479</a><a href="https://pf.kakao.com/_UqxiIX/chat">카카오톡 상담</a><a href="https://mbk-sfdc.yyg.co.kr/s/1/c/c6544148-d0c6-46b6-88d9-70e1561ad4a8?i=cht">벤츠코리아 공식 신청</a><a href="https://youtube.com/@benzdream">유튜브</a><a href="https://blog.naver.com/benz_dream/">네이버 블로그</a></div></div></div></div><div class="z-w z-title"><h1>전국 재고</h1><p>차종과 색상별 판매 가능 물량입니다. 27년식 E 200과 전기 GLC, CLA는 계약 후 배정을 신청합니다. 실제 배정과 인도 일정은 별도로 확인하세요.</p></div>
+<div class="z-more" hidden="" id="z-menu"><div class="z-w"><div><a href="BenzDream_Models.html">차종별 가이드</a><a href="BenzDream_PriceAndPromotion_2026.html">가격·프로모션</a><a href="BenzDream_Stock.html">전국 재고</a><a href="index.html#reviews">실차 영상</a><a href="BenzDream_About.html">한호만 차장</a><a href="BenzDream_Consult.html">상담 신청</a></div><div><a href="index.html#launches">신차 소식</a><a href="BenzDream_LeaseQuote.html">리스 계산기</a><a href="BenzDream_MOU_List.html">제휴사 조회</a><a href="BenzDream_ShinhanCards.html">카드 혜택</a><a href="index.html#faq">자주 묻는 질문</a><a href="BenzDream_Consult.html?purpose=drive">시승 문의</a></div><div><a href="tel:01021823479">010-2182-3479</a><a href="https://pf.kakao.com/_UqxiIX/chat">카카오톡 상담</a><a href="https://mbk-sfdc.yyg.co.kr/s/1/c/c6544148-d0c6-46b6-88d9-70e1561ad4a8?i=cht">벤츠코리아 공식 신청</a><a href="https://youtube.com/@benzdream">유튜브</a><a href="https://blog.naver.com/benz_dream/">네이버 블로그</a></div></div></div></div><div class="z-w z-title"><h1>전국 재고</h1><p>차종과 색상별 판매 가능 물량입니다. 27년식 E 200과 전기 GLC, CLA는 계약 후 배정을 신청합니다. 실제 배정과 인도 일정은 별도로 확인하세요.</p></div>
 
 
 <main class="bd-page-shell" id="bd-main"></main>
@@ -169,11 +187,14 @@ body{background:var(--bg);color:var(--text);font-family:'Noto Sans KR','Inter',-
 
 
 
-<label class="z-stockpick" hidden>조회 범위 <select id="z-scope"><option value="jan">1월 출고 가능일 · 예정 포함</option><option value="all">전국 재고 · 12월 31일 전체</option></select></label><div aria-live="polite" class="updated" id="updatedBadge">재고 기준일 2026-12-31</div>
+<label class="z-stockpick" hidden>조회 범위 <select id="z-scope"><option value="jan">1월 출고 가능일 · 예정 포함</option><option value="all">이전 전국 재고</option></select></label><div aria-live="polite" class="updated" id="updatedBadge">재고 확인 중</div>
 </div>
+<section id="stock-picks" hidden aria-label="1월 주요 차종">
+ <div class="bd-shortcuts"><button type="button" data-model="E 200">E 200</button><button type="button" data-model="GLC 300">GLC 300</button><button type="button" data-model="CLA">전기 CLA</button><button type="button" data-model="GLE">GLE</button><button type="button" data-model="">전체 보기</button></div>
+ <p id="stock-hint">색상별 시기는 출고가 가능해지는 예정 시점입니다. 실제 인도일은 배정 후 확인해 주세요.</p></section>
 <div class="search-box">
 <svg class="search-icon" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
-<input id="searchInput" placeholder="모델명 또는 색상 검색 (예: E 300, 블랙)" type="text"/>
+<input id="searchInput" placeholder="차종·트림·색상 검색 (예: E 200, 쿠페, 베이지)" type="text"/>
 </div>
 <div class="cats" id="cats"></div>
 <div id="listing"></div>
@@ -191,31 +212,46 @@ let CATEGORIES = {};
 let UPDATED = "";
 const CAT_ORDER = ['Maybach','S클래스','G클래스','E클래스','CLE','C클래스','CLA','A클래스','GLS','GLE','GLC','GLA·GLB','전동화 EQ','AMG GT·SL','기타'];
 
+const stockWinter={"date":"2027-01-02","cats":{"CLA 200 electric Advanced":"CLA","CLA 200 electric Essential":"CLA","CLA 250+ electric":"CLA","CLA 250+ electric AMG Line":"전동화 EQ","E 200 AMG Line":"E클래스","E 200 EXCLUSIVE":"E클래스","E 300 4MATIC EXCLUSIVE":"E클래스","EQS 450 4MATIC SUV":"전동화 EQ","EQS 580 4MATIC SUV":"전동화 EQ","G 580 with EQ Technology":"G클래스","GLB 250+ electric":"GLA·GLB","GLC 300 4MATIC":"GLC","GLC 300 4MATIC AMG Line AIRMATIC®":"GLC","GLC 300 4MATIC AVANTGARDE":"GLC","GLC 300 4MATIC Coupé AVANTGARDE":"GLC","GLE 450 4MATIC AMG Line":"GLE","GLE 450 d 4MATIC Coupé AMG Line":"GLE","GLS 580 4MATIC AMG Line":"GLS","Mercedes-Maybach EQS 680 SUV":"전동화 EQ","Mercedes-Maybach S 580":"Maybach","Mercedes-Maybach S 580 4MATIC":"Maybach","Mercedes-Maybach S 680":"Maybach","S 350 d 4MATIC":"S클래스","S 450 4MATIC Long AMG Line":"S클래스","V 300 d 4MATIC EXCLUSIVE":"기타"},"rows":[["CLA 200 electric Advanced","2027",null,"아쿠아 민트","ARTICO 가죽, 블랙/블랙"],["CLA 200 electric Advanced","2027",null,"제트 블랙","ARTICO 가죽, 블랙/블랙"],["CLA 200 electric Essential","2027",null,"아쿠아 민트","ARTICO 가죽, 블랙/블랙"],["CLA 200 electric Essential","2027",null,"제트 블랙","ARTICO 가죽, 블랙/블랙"],["CLA 200 electric Essential","2027",null,"제트 블랙","ARTICO 가죽, 아이보리 베이지/블랙"],["CLA 200 electric Essential","2027",null,"폴라 화이트","ARTICO 가죽, 블랙/블랙"],["CLA 200 electric Essential","2027",null,"폴라 화이트","ARTICO 가죽, 아이보리 베이지/블랙"],["CLA 250+ electric","2027",null,"아쿠아 민트","ARTICO 가죽, 블랙/블랙"],["CLA 250+ electric","2027",null,"제트 블랙","ARTICO 가죽, 블랙/블랙"],["CLA 250+ electric","2027",null,"제트 블랙","ARTICO 가죽, 아이보리 베이지/블랙"],["CLA 250+ electric","2027",null,"폴라 화이트","ARTICO 가죽, 블랙/블랙"],["CLA 250+ electric AMG Line","2027",null,"시어 블루","아티코 가죽, 마이크로컷 투톤 마이크로파이버 블랙 / 클린 화이트"],["E 200 AMG Line","2027",null,"MANUFAKTUR 알파인 그레이","아티코 가죽, 마키아토 베이지/블랙"],["E 200 AMG Line","2027",null,"MANUFAKTUR 알파인 그레이","아티코 가죽, 블랙"],["E 200 AMG Line","2027",null,"MANUFAKTUR 알파인 그레이","아티코 가죽, 통카 브라운/블랙"],["E 200 AMG Line","2027",null,"그라파이트 그레이 메탈릭","아티코 가죽, 마키아토 베이지/블랙"],["E 200 AMG Line","2027",null,"그라파이트 그레이 메탈릭","아티코 가죽, 통카 브라운/블랙"],["E 200 AMG Line","2027",null,"노틱 블루","아티코 가죽, 마키아토 베이지/블랙"],["E 200 AMG Line","2027",null,"노틱 블루","아티코 가죽, 블랙"],["E 200 AMG Line","2027",null,"노틱 블루","아티코 가죽, 통카 브라운/블랙"],["E 200 AMG Line","2027",null,"베르데 실버","아티코 가죽, 통카 브라운/블랙"],["E 200 AMG Line","2027",null,"벨벳 브라운","아티코 가죽, 마키아토 베이지/블랙"],["E 200 AMG Line","2027",null,"벨벳 브라운","아티코 가죽, 통카 브라운/블랙"],["E 200 AMG Line","2027",null,"옵시디안 블랙","아티코 가죽, 마키아토 베이지/블랙"],["E 200 AMG Line","2027",null,"옵시디안 블랙","아티코 가죽, 블랙"],["E 200 AMG Line","2027",null,"옵시디안 블랙","아티코 가죽, 통카 브라운/블랙"],["E 200 AMG Line","2027",null,"폴라 화이트","아티코 가죽, 마키아토 베이지/블랙"],["E 200 AMG Line","2027",null,"폴라 화이트","아티코 가죽, 블랙"],["E 200 AMG Line","2027",null,"폴라 화이트","아티코 가죽, 통카 브라운/블랙"],["E 200 AMG Line","2027",null,"하이 테크 실버","아티코 가죽, 마키아토 베이지/블랙"],["E 200 AMG Line","2027",null,"하이 테크 실버","아티코 가죽, 블랙"],["E 200 AMG Line","2027",null,"하이 테크 실버","아티코 가죽, 통카 브라운/블랙"],["E 200 EXCLUSIVE","2027",null,"MANUFAKTUR 알파인 그레이","아티코 가죽, 마키아토 베이지"],["E 200 EXCLUSIVE","2027",null,"MANUFAKTUR 알파인 그레이","아티코 가죽, 블랙"],["E 200 EXCLUSIVE","2027",null,"MANUFAKTUR 알파인 그레이","아티코 가죽, 통카 브라운"],["E 200 EXCLUSIVE","2027",null,"그라파이트 그레이 메탈릭","아티코 가죽, 마키아토 베이지"],["E 200 EXCLUSIVE","2027",null,"그라파이트 그레이 메탈릭","아티코 가죽, 블랙"],["E 200 EXCLUSIVE","2027",null,"그라파이트 그레이 메탈릭","아티코 가죽, 통카 브라운"],["E 200 EXCLUSIVE","2027",null,"노틱 블루","아티코 가죽, 마키아토 베이지"],["E 200 EXCLUSIVE","2027",null,"노틱 블루","아티코 가죽, 블랙"],["E 200 EXCLUSIVE","2027",null,"노틱 블루","아티코 가죽, 통카 브라운"],["E 200 EXCLUSIVE","2027",null,"베르데 실버","아티코 가죽, 블랙"],["E 200 EXCLUSIVE","2027",null,"베르데 실버","아티코 가죽, 통카 브라운"],["E 200 EXCLUSIVE","2027",null,"옵시디안 블랙","아티코 가죽, 마키아토 베이지"],["E 200 EXCLUSIVE","2027",null,"옵시디안 블랙","아티코 가죽, 블랙"],["E 200 EXCLUSIVE","2027",null,"옵시디안 블랙","아티코 가죽, 통카 브라운"],["E 200 EXCLUSIVE","2027",null,"폴라 화이트","아티코 가죽, 마키아토 베이지"],["E 200 EXCLUSIVE","2027",null,"폴라 화이트","아티코 가죽, 블랙"],["E 200 EXCLUSIVE","2027",null,"폴라 화이트","아티코 가죽, 통카 브라운"],["E 200 EXCLUSIVE","2027",null,"하이 테크 실버","아티코 가죽, 블랙"],["E 200 EXCLUSIVE","2027",null,"하이 테크 실버","아티코 가죽, 통카 브라운"],["E 300 4MATIC EXCLUSIVE","2027",null,"옵시디안 블랙","가죽, 통카 브라운"],["EQS 450 4MATIC SUV","2027",null,"MANUFAKTUR 알파일 그레이 솔리드","가죽, 네바 그레이/발라오 브라운"],["EQS 450 4MATIC SUV","2027",null,"옵시디안 블랙","가죽, 네바 그레이/발라오 브라운"],["EQS 450 4MATIC SUV","2027",null,"옵시디안 블랙","가죽, 마키아토 베이지/스페이스 그레이"],["EQS 450 4MATIC SUV","2027",null,"옵시디안 블랙","가죽, 블랙/스페이스 그레이"],["EQS 450 4MATIC SUV","2027",null,"폴라 화이트","가죽, 네바 그레이/발라오 브라운"],["EQS 450 4MATIC SUV","2027",null,"폴라 화이트","가죽, 마키아토 베이지/스페이스 그레이"],["EQS 450 4MATIC SUV","2027",null,"폴라 화이트","가죽, 블랙/스페이스 그레이"],["EQS 450 4MATIC SUV","2027",null,"하이테크 실버","가죽, 블랙/스페이스 그레이"],["EQS 580 4MATIC SUV","2027",null,"옵시디안 블랙","나파 가죽, 마키아토 베이지/스페이스 그레이"],["EQS 580 4MATIC SUV","2027",null,"옵시디안 블랙","나파 가죽, 블랙/발라오 브라운"],["EQS 580 4MATIC SUV","2027",null,"옵시디안 블랙","나파 가죽, 블랙/스페이스 그레이"],["G 580 with EQ Technology","2027",null,"옵시디안 블랙","나파 가죽 블랙"],["G 580 with EQ Technology","2027",null,"옵시디안 블랙","나파 가죽, 트러플 브라운/블랙"],["G 580 with EQ Technology","2027",null,"이리디움 실버","나파 가죽, 트러플 브라운/블랙"],["GLB 250+ electric","2027",null,"아쿠아 민트","ARTICO 가죽, 아이보리 베이지/블랙"],["GLB 250+ electric","2027",null,"제트 블랙","ARTICO 가죽, 아이보리 베이지/블랙"],["GLB 250+ electric","2027",null,"폴라 화이트","ARTICO 가죽, 아이보리 베이지/블랙"],["GLC 300 4MATIC","2027",null,"MANUFAKTUR 알파인 그레이 솔리드","아티코 인조 가죽, 마키아토 베이지/블랙"],["GLC 300 4MATIC","2027",null,"MANUFAKTUR 알파인 그레이 솔리드","아티코 인조 가죽, 블랙"],["GLC 300 4MATIC","2027",null,"그라파이트 그레이 메탈릭","아티코 인조 가죽, 마키아토 베이지/블랙"],["GLC 300 4MATIC","2027",null,"그라파이트 그레이 메탈릭","아티코 인조 가죽, 시에나 브라운/블랙"],["GLC 300 4MATIC","2027",null,"옵시디안 블랙","아티코 인조 가죽, 마키아토 베이지/블랙"],["GLC 300 4MATIC","2027",null,"옵시디안 블랙","아티코 인조 가죽, 블랙"],["GLC 300 4MATIC","2027",null,"옵시디안 블랙","아티코 인조 가죽, 시에나 브라운/블랙"],["GLC 300 4MATIC","2027",null,"폴라 화이트","아티코 인조 가죽, 마키아토 베이지/블랙"],["GLC 300 4MATIC","2027",null,"폴라 화이트","아티코 인조 가죽, 블랙"],["GLC 300 4MATIC","2027",null,"폴라 화이트","아티코 인조 가죽, 시에나 브라운/블랙"],["GLC 300 4MATIC","2027",null,"하이 테크 실버","아티코 인조 가죽, 마키아토 베이지/블랙"],["GLC 300 4MATIC","2027",null,"하이 테크 실버","아티코 인조 가죽, 블랙"],["GLC 300 4MATIC","2027",null,"하이 테크 실버","아티코 인조 가죽, 시에나 브라운/블랙"],["GLC 300 4MATIC AMG Line AIRMATIC®","2027",null,"MANUFAKTUR 알파인 그레이 솔리드","아티코 인조 가죽, 네바 그레이/블랙"],["GLC 300 4MATIC AMG Line AIRMATIC®","2027",null,"MANUFAKTUR 알파인 그레이 솔리드","아티코 투톤 인조 가죽, 시에나 브라운/블랙"],["GLC 300 4MATIC AMG Line AIRMATIC®","2027",null,"그라파이트 그레이 메탈릭","아티코 인조 가죽, 블랙"],["GLC 300 4MATIC AMG Line AIRMATIC®","2027",null,"그라파이트 그레이 메탈릭","아티코 투톤 인조 가죽, 시에나 브라운/블랙"],["GLC 300 4MATIC AMG Line AIRMATIC®","2027",null,"옵시디안 블랙","아티코 인조 가죽, 네바 그레이/블랙"],["GLC 300 4MATIC AMG Line AIRMATIC®","2027",null,"옵시디안 블랙","아티코 인조 가죽, 블랙"],["GLC 300 4MATIC AMG Line AIRMATIC®","2027",null,"옵시디안 블랙","아티코 투톤 인조 가죽, 시에나 브라운/블랙"],["GLC 300 4MATIC AMG Line AIRMATIC®","2027",null,"폴라 화이트","아티코 인조 가죽, 네바 그레이/블랙"],["GLC 300 4MATIC AMG Line AIRMATIC®","2027",null,"폴라 화이트","아티코 인조 가죽, 블랙"],["GLC 300 4MATIC AMG Line AIRMATIC®","2027",null,"폴라 화이트","아티코 투톤 인조 가죽, 시에나 브라운/블랙"],["GLC 300 4MATIC AMG Line AIRMATIC®","2027",null,"하이 테크 실버","아티코 인조 가죽, 네바 그레이/블랙"],["GLC 300 4MATIC AMG Line AIRMATIC®","2027",null,"하이 테크 실버","아티코 인조 가죽, 블랙"],["GLC 300 4MATIC AMG Line AIRMATIC®","2027",null,"하이 테크 실버","아티코 투톤 인조 가죽, 시에나 브라운/블랙"],["GLC 300 4MATIC AVANTGARDE","2027",null,"MANUFAKTUR 알파인 그레이 솔리드","아티코 인조 가죽, 시에나 브라운/블랙"],["GLC 300 4MATIC AVANTGARDE","2027",null,"그라파이트 그레이 메탈릭","아티코 인조 가죽, 마키아토 베이지/블랙"],["GLC 300 4MATIC AVANTGARDE","2027",null,"그라파이트 그레이 메탈릭","아티코 인조 가죽, 블랙"],["GLC 300 4MATIC AVANTGARDE","2027",null,"그라파이트 그레이 메탈릭","아티코 인조 가죽, 시에나 브라운/블랙"],["GLC 300 4MATIC AVANTGARDE","2027",null,"옵시디안 블랙","아티코 인조 가죽, 마키아토 베이지/블랙"],["GLC 300 4MATIC AVANTGARDE","2027",null,"옵시디안 블랙","아티코 인조 가죽, 블랙"],["GLC 300 4MATIC AVANTGARDE","2027",null,"옵시디안 블랙","아티코 인조 가죽, 시에나 브라운/블랙"],["GLC 300 4MATIC AVANTGARDE","2027",null,"폴라 화이트","아티코 인조 가죽, 마키아토 베이지/블랙"],["GLC 300 4MATIC AVANTGARDE","2027",null,"폴라 화이트","아티코 인조 가죽, 블랙"],["GLC 300 4MATIC AVANTGARDE","2027",null,"폴라 화이트","아티코 인조 가죽, 시에나 브라운/블랙"],["GLC 300 4MATIC AVANTGARDE","2027",null,"하이 테크 실버","아티코 인조 가죽, 마키아토 베이지/블랙"],["GLC 300 4MATIC AVANTGARDE","2027",null,"하이 테크 실버","아티코 인조 가죽, 블랙"],["GLC 300 4MATIC AVANTGARDE","2027",null,"하이 테크 실버","아티코 인조 가죽, 시에나 브라운/블랙"],["GLC 300 4MATIC Coupé AVANTGARDE","2027",null,"MANUFAKTUR 알파인 그레이 솔리드","아티코 인조 가죽, 시에나 브라운/블랙"],["GLC 300 4MATIC Coupé AVANTGARDE","2027",null,"그라파이트 그레이 메탈릭","아티코 인조 가죽, 마키아토 베이지/블랙"],["GLC 300 4MATIC Coupé AVANTGARDE","2027",null,"그라파이트 그레이 메탈릭","아티코 인조 가죽, 블랙"],["GLC 300 4MATIC Coupé AVANTGARDE","2027",null,"그라파이트 그레이 메탈릭","아티코 인조 가죽, 시에나 브라운/블랙"],["GLC 300 4MATIC Coupé AVANTGARDE","2027",null,"옵시디안 블랙","아티코 인조 가죽, 마키아토 베이지/블랙"],["GLC 300 4MATIC Coupé AVANTGARDE","2027",null,"옵시디안 블랙","아티코 인조 가죽, 블랙"],["GLC 300 4MATIC Coupé AVANTGARDE","2027",null,"옵시디안 블랙","아티코 인조 가죽, 시에나 브라운/블랙"],["GLC 300 4MATIC Coupé AVANTGARDE","2027",null,"폴라 화이트","아티코 인조 가죽, 마키아토 베이지/블랙"],["GLC 300 4MATIC Coupé AVANTGARDE","2027",null,"폴라 화이트","아티코 인조 가죽, 블랙"],["GLC 300 4MATIC Coupé AVANTGARDE","2027",null,"폴라 화이트","아티코 인조 가죽, 시에나 브라운/블랙"],["GLC 300 4MATIC Coupé AVANTGARDE","2027",null,"하이 테크 실버","아티코 인조 가죽, 블랙"],["GLE 450 4MATIC AMG Line","2027",null,"옵시디안 블랙","Leather black"],["GLE 450 4MATIC AMG Line","2027",null,"폴라 화이트","Leather black"],["GLE 450 4MATIC AMG Line","2027",null,"폴라 화이트","leather saddle brown / black"],["GLE 450 d 4MATIC Coupé AMG Line","2026",null,"옵시디안 블랙","black ARTICO man-made leather"],["GLS 580 4MATIC AMG Line","2026",null,"MANUFAKTUR 알파인 그레이 솔리드","나파 가죽, 블랙"],["Mercedes-Maybach EQS 680 SUV","2026",null,"옵시디안 블랙","익스클루시브 나파 가죽, 자바"],["Mercedes-Maybach S 580","2027",null,"MANUFAKTUR 오팔라이트 화이트 브라이트","마이바흐 익스클루시브 나파 레더, 블랙"],["Mercedes-Maybach S 580","2027",null,"노틱 블루","마이바흐 익스클루시브 나파 레더, 브라운"],["Mercedes-Maybach S 580","2027",null,"웜 그레이","마이바흐 익스클루시브 나파 레더, 브라운"],["Mercedes-Maybach S 580","2027",null,"웜 그레이","마이바흐 익스클루시브 나파 레더, 블랙"],["Mercedes-Maybach S 580","2027",null,"하이 테크 실버","마이바흐 익스클루시브 나파 레더, 블랙"],["Mercedes-Maybach S 580 4MATIC","2026",null,"옵시디안 블랙","MAYBACH 익스클루시브 나파 가죽, 마키아토 베이지/브론즈 브라운 펄"],["Mercedes-Maybach S 680","2027",null,"MANUFAKTUR 오팔라이트 화이트 브라이트","마이바흐 익스클루시브 나파 레더, 브라운"],["S 350 d 4MATIC","2027",null,"옵시디안 블랙","가죽, 블랙"],["S 450 4MATIC Long AMG Line","2027",null,"MANUFAKTUR 오팔라이트 화이트 브라이트","나파 가죽, AMG 라인 플러스, 블랙"],["V 300 d 4MATIC EXCLUSIVE","2027",null,"하이 테크 실버(메탈릭)","VY9 나파 가죽 실크 베이지"]]};
+const deliveryWindow={"GLC 300 4MATIC Coupé AVANTGARDE,2027,MANUFAKTUR 알파인 그레이 솔리드,아티코 인조 가죽, 시에나 브라운/블랙":"중순","E 300 4MATIC EXCLUSIVE,2027,옵시디안 블랙,가죽, 통카 브라운":"초순","GLC 300 4MATIC AMG Line AIRMATIC®,2027,하이 테크 실버,아티코 인조 가죽, 블랙":"하순","GLC 300 4MATIC AMG Line AIRMATIC®,2027,그라파이트 그레이 메탈릭,아티코 인조 가죽, 블랙":"하순","GLC 300 4MATIC AMG Line AIRMATIC®,2027,폴라 화이트,아티코 인조 가죽, 블랙":"중순·하순","GLC 300 4MATIC AMG Line AIRMATIC®,2027,옵시디안 블랙,아티코 인조 가죽, 블랙":"중순·하순","GLC 300 4MATIC AMG Line AIRMATIC®,2027,그라파이트 그레이 메탈릭,아티코 투톤 인조 가죽, 시에나 브라운/블랙":"중순·하순","GLC 300 4MATIC AMG Line AIRMATIC®,2027,폴라 화이트,아티코 투톤 인조 가죽, 시에나 브라운/블랙":"중순·하순","GLC 300 4MATIC AMG Line AIRMATIC®,2027,하이 테크 실버,아티코 인조 가죽, 네바 그레이/블랙":"하순","GLC 300 4MATIC AMG Line AIRMATIC®,2027,폴라 화이트,아티코 인조 가죽, 네바 그레이/블랙":"하순","GLC 300 4MATIC AMG Line AIRMATIC®,2027,옵시디안 블랙,아티코 인조 가죽, 네바 그레이/블랙":"중순·하순","GLC 300 4MATIC AMG Line AIRMATIC®,2027,하이 테크 실버,아티코 투톤 인조 가죽, 시에나 브라운/블랙":"하순","GLC 300 4MATIC AMG Line AIRMATIC®,2027,옵시디안 블랙,아티코 투톤 인조 가죽, 시에나 브라운/블랙":"중순·하순","GLC 300 4MATIC AMG Line AIRMATIC®,2027,MANUFAKTUR 알파인 그레이 솔리드,아티코 인조 가죽, 네바 그레이/블랙":"하순","GLC 300 4MATIC AMG Line AIRMATIC®,2027,MANUFAKTUR 알파인 그레이 솔리드,아티코 투톤 인조 가죽, 시에나 브라운/블랙":"중순·하순","V 300 d 4MATIC EXCLUSIVE,2027,하이 테크 실버(메탈릭),VY9 나파 가죽 실크 베이지":"초순","GLE 450 d 4MATIC Coupé AMG Line,2026,옵시디안 블랙,black ARTICO man-made leather":"초순","GLE 450 4MATIC AMG Line,2027,폴라 화이트,Leather black":"초순","GLE 450 4MATIC AMG Line,2027,옵시디안 블랙,Leather black":"초순","GLE 450 4MATIC AMG Line,2027,폴라 화이트,leather saddle brown / black":"초순","S 350 d 4MATIC,2027,옵시디안 블랙,가죽, 블랙":"초순","EQS 450 4MATIC SUV,2027,옵시디안 블랙,가죽, 블랙/스페이스 그레이":"초순","EQS 450 4MATIC SUV,2027,하이테크 실버,가죽, 블랙/스페이스 그레이":"초순","EQS 450 4MATIC SUV,2027,폴라 화이트,가죽, 블랙/스페이스 그레이":"초순","EQS 450 4MATIC SUV,2027,폴라 화이트,가죽, 네바 그레이/발라오 브라운":"초순","EQS 450 4MATIC SUV,2027,폴라 화이트,가죽, 마키아토 베이지/스페이스 그레이":"초순","EQS 450 4MATIC SUV,2027,옵시디안 블랙,가죽, 마키아토 베이지/스페이스 그레이":"초순","EQS 450 4MATIC SUV,2027,옵시디안 블랙,가죽, 네바 그레이/발라오 브라운":"초순","EQS 450 4MATIC SUV,2027,MANUFAKTUR 알파일 그레이 솔리드,가죽, 네바 그레이/발라오 브라운":"초순","EQS 580 4MATIC SUV,2027,옵시디안 블랙,나파 가죽, 블랙/스페이스 그레이":"초순","EQS 580 4MATIC SUV,2027,옵시디안 블랙,나파 가죽, 마키아토 베이지/스페이스 그레이":"초순","EQS 580 4MATIC SUV,2027,옵시디안 블랙,나파 가죽, 블랙/발라오 브라운":"초순","GLS 580 4MATIC AMG Line,2026,MANUFAKTUR 알파인 그레이 솔리드,나파 가죽, 블랙":"초순","S 450 4MATIC Long AMG Line,2027,MANUFAKTUR 오팔라이트 화이트 브라이트,나파 가죽, AMG 라인 플러스, 블랙":"초순","G 580 with EQ Technology,2027,이리디움 실버,나파 가죽, 트러플 브라운/블랙":"초순","G 580 with EQ Technology,2027,옵시디안 블랙,나파 가죽 블랙":"초순","G 580 with EQ Technology,2027,옵시디안 블랙,나파 가죽, 트러플 브라운/블랙":"초순","Mercedes-Maybach EQS 680 SUV,2026,옵시디안 블랙,익스클루시브 나파 가죽, 자바":"초순","Mercedes-Maybach S 580,2027,노틱 블루,마이바흐 익스클루시브 나파 레더, 브라운":"중순","Mercedes-Maybach S 580,2027,웜 그레이,마이바흐 익스클루시브 나파 레더, 블랙":"중순","Mercedes-Maybach S 580 4MATIC,2026,옵시디안 블랙,MAYBACH 익스클루시브 나파 가죽, 마키아토 베이지/브론즈 브라운 펄":"초순","Mercedes-Maybach S 580,2027,하이 테크 실버,마이바흐 익스클루시브 나파 레더, 블랙":"중순","Mercedes-Maybach S 580,2027,웜 그레이,마이바흐 익스클루시브 나파 레더, 브라운":"중순","Mercedes-Maybach S 580,2027,MANUFAKTUR 오팔라이트 화이트 브라이트,마이바흐 익스클루시브 나파 레더, 블랙":"중순","Mercedes-Maybach S 680,2027,MANUFAKTUR 오팔라이트 화이트 브라이트,마이바흐 익스클루시브 나파 레더, 브라운":"중순","GLB 250+ electric,2027,제트 블랙,ARTICO 가죽, 아이보리 베이지/블랙":"초순","GLB 250+ electric,2027,폴라 화이트,ARTICO 가죽, 아이보리 베이지/블랙":"초순","GLB 250+ electric,2027,아쿠아 민트,ARTICO 가죽, 아이보리 베이지/블랙":"초순","GLC 300 4MATIC,2027,하이 테크 실버,아티코 인조 가죽, 블랙":"하순","GLC 300 4MATIC,2027,옵시디안 블랙,아티코 인조 가죽, 블랙":"중순·하순","GLC 300 4MATIC,2027,폴라 화이트,아티코 인조 가죽, 블랙":"중순·하순","GLC 300 4MATIC,2027,그라파이트 그레이 메탈릭,아티코 인조 가죽, 시에나 브라운/블랙":"중순·하순","GLC 300 4MATIC,2027,옵시디안 블랙,아티코 인조 가죽, 마키아토 베이지/블랙":"중순·하순","GLC 300 4MATIC,2027,폴라 화이트,아티코 인조 가죽, 시에나 브라운/블랙":"중순·하순","GLC 300 4MATIC,2027,그라파이트 그레이 메탈릭,아티코 인조 가죽, 마키아토 베이지/블랙":"하순","GLC 300 4MATIC,2027,하이 테크 실버,아티코 인조 가죽, 시에나 브라운/블랙":"중순·하순","GLC 300 4MATIC,2027,폴라 화이트,아티코 인조 가죽, 마키아토 베이지/블랙":"하순","GLC 300 4MATIC,2027,하이 테크 실버,아티코 인조 가죽, 마키아토 베이지/블랙":"하순","GLC 300 4MATIC,2027,옵시디안 블랙,아티코 인조 가죽, 시에나 브라운/블랙":"중순·하순","GLC 300 4MATIC,2027,MANUFAKTUR 알파인 그레이 솔리드,아티코 인조 가죽, 블랙":"중순·하순","GLC 300 4MATIC,2027,MANUFAKTUR 알파인 그레이 솔리드,아티코 인조 가죽, 마키아토 베이지/블랙":"중순·하순","GLC 300 4MATIC AVANTGARDE,2027,그라파이트 그레이 메탈릭,아티코 인조 가죽, 블랙":"하순","GLC 300 4MATIC AVANTGARDE,2027,폴라 화이트,아티코 인조 가죽, 블랙":"하순","GLC 300 4MATIC AVANTGARDE,2027,하이 테크 실버,아티코 인조 가죽, 블랙":"중순","GLC 300 4MATIC AVANTGARDE,2027,옵시디안 블랙,아티코 인조 가죽, 블랙":"중순·하순","GLC 300 4MATIC AVANTGARDE,2027,하이 테크 실버,아티코 인조 가죽, 마키아토 베이지/블랙":"중순","GLC 300 4MATIC AVANTGARDE,2027,옵시디안 블랙,아티코 인조 가죽, 마키아토 베이지/블랙":"중순·하순","GLC 300 4MATIC AVANTGARDE,2027,옵시디안 블랙,아티코 인조 가죽, 시에나 브라운/블랙":"중순·하순","GLC 300 4MATIC AVANTGARDE,2027,폴라 화이트,아티코 인조 가죽, 시에나 브라운/블랙":"중순·하순","GLC 300 4MATIC AVANTGARDE,2027,그라파이트 그레이 메탈릭,아티코 인조 가죽, 마키아토 베이지/블랙":"하순","GLC 300 4MATIC AVANTGARDE,2027,그라파이트 그레이 메탈릭,아티코 인조 가죽, 시에나 브라운/블랙":"중순·하순","GLC 300 4MATIC AVANTGARDE,2027,하이 테크 실버,아티코 인조 가죽, 시에나 브라운/블랙":"하순","GLC 300 4MATIC AVANTGARDE,2027,폴라 화이트,아티코 인조 가죽, 마키아토 베이지/블랙":"중순·하순","GLC 300 4MATIC AVANTGARDE,2027,MANUFAKTUR 알파인 그레이 솔리드,아티코 인조 가죽, 시에나 브라운/블랙":"하순","GLC 300 4MATIC Coupé AVANTGARDE,2027,옵시디안 블랙,아티코 인조 가죽, 블랙":"중순","GLC 300 4MATIC Coupé AVANTGARDE,2027,하이 테크 실버,아티코 인조 가죽, 블랙":"중순","GLC 300 4MATIC Coupé AVANTGARDE,2027,폴라 화이트,아티코 인조 가죽, 블랙":"중순·하순","GLC 300 4MATIC Coupé AVANTGARDE,2027,그라파이트 그레이 메탈릭,아티코 인조 가죽, 블랙":"중순","GLC 300 4MATIC Coupé AVANTGARDE,2027,옵시디안 블랙,아티코 인조 가죽, 시에나 브라운/블랙":"중순·하순","GLC 300 4MATIC Coupé AVANTGARDE,2027,폴라 화이트,아티코 인조 가죽, 시에나 브라운/블랙":"중순·하순","GLC 300 4MATIC Coupé AVANTGARDE,2027,옵시디안 블랙,아티코 인조 가죽, 마키아토 베이지/블랙":"중순·하순","GLC 300 4MATIC Coupé AVANTGARDE,2027,그라파이트 그레이 메탈릭,아티코 인조 가죽, 시에나 브라운/블랙":"중순","GLC 300 4MATIC Coupé AVANTGARDE,2027,그라파이트 그레이 메탈릭,아티코 인조 가죽, 마키아토 베이지/블랙":"중순·하순","GLC 300 4MATIC Coupé AVANTGARDE,2027,폴라 화이트,아티코 인조 가죽, 마키아토 베이지/블랙":"중순·하순"};
+let showMonth=false,requestSeq=0;
+const needsApply=(model,y)=> (model.startsWith('E 200 ')&&y==='2027')||model.startsWith('CLA ')||(/GLC/i.test(model)&&/electric/i.test(model));
 async function loadStock(){
+  const seq=++requestSeq;
   try{
-    const r = await fetch('latest_stock.json?v='+Date.now());
-    if(!r.ok) throw new Error('Stock request failed');
-    const j = await r.json();
-    if(j.schema !== 'customer_availability_v2' || !/^\d{4}-\d{2}-\d{2}$/.test(j.date || '') || !j.models || typeof j.models !== 'object' || Array.isArray(j.models)) throw new Error('Invalid stock data');
-    const scope=document.getElementById('z-scope'),jan=window.BDDelivery;
-    const useJan=jan&&j.date<jan.date&&scope.value==='jan';
-    scope.parentElement.hidden=!jan||j.date>=jan.date;
-    if(useJan){
-      j.models={};j.date=jan.date;
-      for(const [n,y,price,x,i]of jan.rows){
+    const scope=document.getElementById('z-scope'),jan=stockWinter;
+    let j=null;
+    try{
+      const r=await fetch('latest_stock.json?v='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(6500)});
+      if(r.ok){
+        const data=await r.json();
+        if(data.schema==='customer_availability_v2' && /^\d{4}-\d{2}-\d{2}$/.test(data.date||'') && data.models && typeof data.models==='object' && !Array.isArray(data.models))j=data;
+      }
+    }catch(_){}
+    if(seq!==requestSeq)return;
+    const janCurrent=new Date(Date.now()+9*3600000).toISOString().slice(0,7)===jan.date.slice(0,7);
+    showMonth=janCurrent&&(!j||j.date<jan.date)&&scope.value==='jan';
+    scope.parentElement.hidden=!j||!janCurrent||j.date>=jan.date;
+    document.getElementById('stock-picks').hidden=!showMonth;
+    if(j)scope.options[1].textContent='이전 전국 재고 · '+j.date;
+    if(showMonth){
+      j={models:{},date:jan.date};
+      for(const [n,y,,x,i]of jan.rows){
         const m=j.models[n]??={cat:jan.cats[n],colors:{},year_groups:{},pdd_months:['2027-01']};
         const key=x+'|'+i;
-        m.colors[key]={available:true};
-        (m.year_groups[y]??={colors:{}}).colors[key]={available:true};
+        const when=deliveryWindow[[n,y,x,i].join(',')];
+        m.colors[key]={available:true,when};
+        (m.year_groups[y]??={colors:{}}).colors[key]={available:true,when};
       }
     }
+    if(!j)throw Error('Unavailable');
     UPDATED = j.date;
     const byCat = {};
     DATA = [];
     Object.entries(j.models).forEach(([name, d])=>{
       const parseCombos = colors => Object.entries(colors || {}).filter(([,v])=>v?.available === true).map(([k,v])=>{
         const [en,inn] = k.split('|');
-        return {en: en||'-', inn: inn||'-'};
+        return {en: en||'-', inn: inn||'-',when:v.when||''};
       });
       const combos = parseCombos(d.colors);
       const year_groups = Object.fromEntries(Object.entries(d.year_groups || {}).map(([year, group])=>[year, parseCombos(group.colors)]).filter(([, group])=>group.length));
@@ -233,9 +269,10 @@ async function loadStock(){
     CATEGORIES = {};
     CAT_ORDER.forEach(c=>{ if(byCat[c]) CATEGORIES[c] = byCat[c].sort((a,b)=>a.localeCompare(b,'ko')); });
     Object.keys(byCat).forEach(c=>{ if(!CATEGORIES[c]) CATEGORIES[c] = byCat[c].sort((a,b)=>a.localeCompare(b,'ko')); });
-    document.getElementById('updatedBadge').textContent = '재고 기준일 ' + UPDATED;
+    document.getElementById('updatedBadge').textContent = (showMonth?'1월 출고 예정 포함 · ':'전국 재고 · ') + UPDATED + ' 기준';
     renderCats();
     render();
+    if(searchTerm)document.querySelector('#listing .model-card')?.classList.add('open');
     document.getElementById('stockSnapshot').hidden = true;
   }catch(e){
     const snapshot = document.getElementById('stockSnapshot');
@@ -304,10 +341,9 @@ function renderCats(){
 
 function matches(m){
   if(!searchTerm) return true;
-  const normal = value => String(value).toLowerCase().replace(/\s+/g, '');
-  const s = normal(searchTerm);
-  if(normal(m.model).includes(s)) return true;
-  return m.combos.some(c=>normal(c.en+' '+c.inn).includes(s));
+  const normal = value => String(value).toLowerCase().replace(/\s+/g, '').replaceAll('é','e').replaceAll('아방가르드','avantgarde').replaceAll('익스클루시브','exclusive').replaceAll('쿠페','coupe').replaceAll('에어매틱','airmatic').replaceAll('라인','line').replaceAll('전기','electric');
+  const terms=searchTerm.toLowerCase().replace(/([a-z])\s+(?=\d)/g,'$1').split(/\s+/).map(normal);
+  return m.combos.some(c=>terms.every(t=>normal(m.model+' '+c.en+' '+c.inn).includes(t)));
 }
 
 /* 외장색 CSS 컬러 매핑 */
@@ -509,7 +545,7 @@ function yearBadges(m){
   return years.length>1 || m.unavailable?.length ? `<div class="year-badges">${years.map(y=>`<span class="year-badge">MY${y.slice(-2)}</span>`).join('')}</div>` : '';
 }
 function renderColorGroups(combos){
-  const extMap = {};
+  const extMap = {}, windows=new Map();
   combos.forEach(c=>{
     if(!extMap[c.en]) extMap[c.en]=[];
     let inn = c.inn
@@ -522,6 +558,7 @@ function renderColorGroups(combos){
       .replace(/^가죽[,.\s]\s*/,'')
       .replace(/,\s*AMG\s+가죽$/,'')
       .trim();
+    if(c.when)windows.set(c.en+'|'+inn,c.when);
     if(inn && !extMap[c.en].includes(inn)) extMap[c.en].push(inn);
   });
   const intOrder = s => {
@@ -540,8 +577,8 @@ function renderColorGroups(combos){
   return Object.keys(extMap).sort((a,b)=>extOrder(a)-extOrder(b)).map(ext=>{
     const ec=EXT_CLR[ext]||'#ccc';
     const tags=extMap[ext].map(inn=>{
-      const bg=INT_CLR[inn]||'#ccc';
-      return `<span class="int-tag"><span class="int-swatch" style="background:${bg}"></span>${inn}</span>`;
+      const bg=INT_CLR[inn]||'#ccc',when=windows.get(ext+'|'+inn);
+      return `<span class="int-tag"><span class="int-swatch" style="background:${bg}"></span>${inn}${when?'<small>1월 '+when+'</small>':''}</span>`;
     }).join('');
     return `<div class="ext-group"><div class="ext-head"><span class="ext-swatch" style="background:${ec}"></span><div class="ext-label">${ext}</div></div><div class="int-tags">${tags}</div></div>`;
   }).join('');
@@ -554,6 +591,7 @@ function renderYearGroups(m){
 }
 
 function render(){
+  document.querySelectorAll('.bd-shortcuts button').forEach(b=>b.setAttribute('aria-pressed',String(searchTerm===b.dataset.model&&currentCat==='ALL')));
   let h = '';
   const cats = currentCat==='ALL' ? Object.keys(CATEGORIES) : [currentCat];
   cats.forEach(cat=>{
@@ -562,7 +600,7 @@ function render(){
     if(!models.length) return;
     h += `<div class="cat-section"><div class="cat-header"><div class="cat-name">${cat}</div><div class="cat-cnt">${models.length}개 모델</div></div>`;
     models.forEach(m=>{
-      h += `<div class="model-card"><div class="model-head"><div class="model-name">${m.model}</div><div class="model-meta">${yearBadges(m)}${buildPddBadges(m.pdd_buckets)}<div class="arrow"></div></div></div><div class="combos"><div class="combos-inner">${buildPddSummary(m.pdd_buckets)}${renderYearGroups(m)}</div></div></div>`;
+      h += `<div class="model-card"><div class="model-head"><div class="model-name">${m.model}</div><div class="model-meta">${yearBadges(m)}${knownYears(m).some(y=>needsApply(m.model,y))?'<div class="pdd-badge bd-apply">계약 후 배정 신청</div>':showMonth?'<div class="pdd-badge bd-open">1월 출고 가능</div>':buildPddBadges(m.pdd_buckets)}<div class="arrow"></div></div></div><div class="combos"><div class="combos-inner">${buildPddSummary(m.pdd_buckets)}${renderYearGroups(m)}</div></div></div>`;
     });
     h += `</div>`;
   });
@@ -577,6 +615,11 @@ const totop = document.getElementById('totop');
 window.addEventListener('scroll',()=>totop.classList.toggle('show',window.scrollY>400));
 totop.onclick = ()=>window.scrollTo({top:0,behavior:'smooth'});
 
+document.querySelectorAll('.bd-shortcuts button').forEach(b=>b.onclick=()=>{
+  currentCat='ALL';document.getElementById('searchInput').value=searchTerm=b.dataset.model;
+  renderCats();render();
+  document.querySelector('#listing .model-card')?.classList.toggle('open',!!searchTerm);
+});
 const guideModel = new URLSearchParams(location.search).get('model');
 if(guideModel){ searchTerm = guideModel; document.getElementById('searchInput').value = guideModel; }
 document.getElementById('z-scope').onchange=()=>{currentCat='ALL';loadStock()};
@@ -585,6 +628,6 @@ document.addEventListener('DOMContentLoaded',loadStock);
 
 
 <div class="z-advisor"><div class="z-w"><img alt="한호만 차장" loading="lazy" src="assets/sclass/profile.jpg"/><div><p>HS효성더클래스 강남대로 전시장</p><h2>한호만 차장</h2><a href="tel:01021823479">010-2182-3479</a></div><div class="z-actions"><a class="z-btn z-context" href="BenzDream_Consult.html?model=">상담 신청</a><a class="z-btn z-light" href="https://pf.kakao.com/_UqxiIX/chat">카카오톡 상담</a></div></div></div><div class="z-bottom"><div class="z-w"><div><a aria-label="벤츠드림 홈" class="z-logo" href="index.html"><img alt="BenzDream" height="323" src="assets/guides/benzdream-wordmark.png" width="1740"/></a><strong>한호만 차장</strong>HS효성더클래스 강남대로 전시장<br/><a href="tel:01021823479">010-2182-3479</a></div>
-<div><a href="BenzDream_Models.html">차종별 가이드</a><a href="BenzDream_PriceAndPromotion_2026.html">가격·프로모션</a><a href="BenzDream_Stock.html">전국 재고</a><a href="index.html#reviews">실차 영상</a><a href="BenzDream_About.html">한호만 차장</a></div><div><a href="index.html#launches">신차 소식</a><a href="BenzDream_LeaseQuote.html">리스 계산기</a><a href="BenzDream_MOU_List.html">제휴사 조회</a><a href="BenzDream_ShinhanCards.html">카드 혜택</a><a href="BenzDream_MonthlyReport_latest.html">지난 구매 리포트</a><a href="index.html#faq">자주 묻는 질문</a><a href="BenzDream_Consult.html?purpose=drive">시승 문의</a></div><div><a href="BenzDream_Consult.html">견적 상담</a><a href="https://pf.kakao.com/_UqxiIX/chat">카카오톡</a><a href="https://youtube.com/@benzdream">YouTube</a><a href="https://blog.naver.com/benz_dream/">네이버 블로그</a><a href="BenzDream_ContentPolicy.html">콘텐츠 이용 안내</a></div>
+<div><a href="BenzDream_Models.html">차종별 가이드</a><a href="BenzDream_PriceAndPromotion_2026.html">가격·프로모션</a><a href="BenzDream_Stock.html">전국 재고</a><a href="index.html#reviews">실차 영상</a><a href="BenzDream_About.html">한호만 차장</a></div><div><a href="index.html#launches">신차 소식</a><a href="BenzDream_LeaseQuote.html">리스 계산기</a><a href="BenzDream_MOU_List.html">제휴사 조회</a><a href="BenzDream_ShinhanCards.html">카드 혜택</a><a href="index.html#faq">자주 묻는 질문</a><a href="BenzDream_Consult.html?purpose=drive">시승 문의</a></div><div><a href="BenzDream_Consult.html">견적 상담</a><a href="https://pf.kakao.com/_UqxiIX/chat">카카오톡</a><a href="https://youtube.com/@benzdream">YouTube</a><a href="https://blog.naver.com/benz_dream/">네이버 블로그</a><a href="BenzDream_ContentPolicy.html">콘텐츠 이용 안내</a></div>
 <small>© BenzDream 한호만　개인 영업사원 안내 사이트입니다. 사진과 국내 판매 사양은 다를 수 있습니다.</small></div></div>
 <div aria-label="상담 바로가기" class="z-dock"><a href="tel:01021823479"><svg viewbox="0 0 24 24"><path d="M5 3l4 1 1 5-2 2q1 3 5 5l2-2 5 1 1 4q-1 3-5 2Q5 18 3 7 2 4 5 3Z"></path></svg>전화</a><a class="z-talk" href="https://pf.kakao.com/_UqxiIX/chat"><svg viewbox="0 0 24 24"><path d="M6 18C-2 13 2 4 12 4S26 16 11 19L5 22Z"></path></svg>카카오톡</a><a class="z-context" href="BenzDream_Consult.html">상담 신청</a></div><script src="assets/salon/data.js?v=1"></script><script defer="" src="assets/salon/site.js?v=1"></script></body></html>

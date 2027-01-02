@@ -1,6 +1,6 @@
 (()=>{'use strict';
 const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('.global-nav');
-menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open)});
+if(menu&&nav)menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open)});
 document.querySelectorAll('[data-hero]').forEach(b=>b.addEventListener('click',()=>{const gls=b.dataset.hero==='gls';const i=document.querySelector('.hero-photo>img');i.src=`assets/gle-gls-my27/${gls?'gls':'gle'}-hero.jpg`;i.alt=gls?'신형 GLS의 전면과 측면':'신형 GLE SUV의 전면과 측면';document.querySelector('#hero-caption').textContent=gls?'THE NEW GLS':'THE NEW GLE';document.querySelectorAll('[data-hero]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))}));
 const data=JSON.parse(document.querySelector('#color-data').textContent);
 document.querySelectorAll('[data-color-group]').forEach(group=>{
