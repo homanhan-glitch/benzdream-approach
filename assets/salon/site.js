@@ -42,8 +42,9 @@ function query(key,t,plan=-1){
  const q=new URLSearchParams({model:key});if(t){q.set('trim',t.id);q.set('plan',plan)}return q.toString();
 }
 let stockFeed;
+const stockKey=n=>norm(n).replace(/mercedes|airmatic®?/g,'').replace(/é/g,'e').replace(/^(maybachs(?:580|680))4matic$/,'$1');
 function displayStock(box,t){
- const name=n=>norm(n).replace(/mercedes|airmatic®?/g,'').replace(/é/g,'e');
+ const name=stockKey;
  const y=t.year.replace('MY','20');
  const notice=t.apply?'이 모델은 계약 후 배정 신청이 필요합니다. 배정 여부와 일정은 별도 확인됩니다.':'실제 배정과 인도 일정은 계약 전에 다시 확인해 주세요.';
  box.innerHTML='<h3>전국 재고</h3><p></p><div class="z-sw"></div><p class="z-note"></p>';
@@ -77,7 +78,8 @@ function pack(key,t,choice,btns){
  const spec=$('.z-spec',p);
  for(const [k,v]of t.items||[]){const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=k;dd.textContent=v;$('dl',spec).append(dt,dd)}
  if(t.standard?.length){const d=document.createElement('details');d.innerHTML='<summary>기본 장비 더 보기</summary><p></p>';$('p',d).textContent=t.standard.join(' · ');spec.append(d)}
- if(!t.items?.length&&!t.standard?.length){const a=document.createElement('p');a.textContent='아래 모델별 상세 자료에서 연식과 적용 사양을 확인하세요. 세부 구성은 출고 차량별로 다를 수 있습니다.';spec.append(a)}
+ if(!t.items?.length&&!t.standard?.length){const a=document.createElement('p');a.textContent='이 트림은 상세 사양을 별도로 확인해 드립니다. 연식과 생산 시기에 따라 장비가 달라질 수 있습니다.';spec.append(a)}
+ if(t.ref||(!t.items?.length&&!t.standard?.length)){const a=document.createElement('a');a.className='z-btn z-light';a.href=t.ref||ask+query(key,t)+'&purpose=spec';a.textContent=t.ref?'해당 모델 상세 사양 보기':'이 트림 사양 문의';spec.append(a)}
  displayStock($('.z-stockbox',p),t);
  const plans=t.plans,way=$('#z-way'),more=$('#z-add'),check=$('input',more),fields=$('.z-fields',p),total=$('.z-total',p),results=$('.z-results',p);
  const cash=plans.findIndex(r=>/^현금( 구매)?$/.test(r[0])),lease=plans.findIndex(r=>/운용리스/.test(r[0]));
@@ -226,7 +228,9 @@ if($('#listing')&&$('#searchInput')){
  function connect(){
  for(const card of $$('#listing .model-card:not([data-linked])')){
   const name=$('.model-name',card)?.textContent.trim();if(!name)continue;
-  const match=keys.flatMap(k=>cars[k].trims.map(t=>[k,t])).filter(([k,t])=>norm(t.name)===norm(name));
+  const inJan=$('#z-scope')?.value==='jan'&&!$('#z-scope').parentElement.hidden;
+  const rows=window.BDDelivery?.rows?.filter(r=>stockKey(r[0])===stockKey(name))||[];
+  const match=keys.flatMap(k=>cars[k].trims.map(t=>[k,t])).filter(([k,t])=>stockKey(t.stockname)===stockKey(name)&&(!inJan||rows.some(r=>r[1]===t.year.replace('MY','20')&&r[2]===t.list)));
   const k=match[0]?.[0];if(!k||!match.every(m=>m[0]===k))continue;
   card.dataset.linked='1';let a=document.createElement('a');a.className='z-stock-link';a.textContent='이 모델 출고 상담';a.href=ask+query(k,match.length===1?match[0][1]:null)+'&purpose=stock';card.append(a);
  }}
