@@ -178,6 +178,9 @@
            offer.append(method,amount(o.price));part.append(offer);
          }
          const more=node('div','','bd-see');
+         const calc=node('a','내 조건으로 계산 →');
+         calc.href='#calc';calc.dataset.calculate=r.tr.id;
+         more.append(calc);
          const anchor=node('a','가격표에서 보기');anchor.href='#'+r.tr.id;more.append(anchor);
          const seen=new Set();
          for(const a of r.tr.querySelectorAll('a[href]')){
@@ -220,6 +223,116 @@
      };
    }
    renderBoard();fast.hidden=false;
+// The option and price are inseparable. Never stack exclusive plans.
+   const calc=document.querySelector('#calc');
+   if(calc){
+     const get=id=>calc.querySelector('#bs-'+id);
+     const group=get('family'), trim=get('trim'), methods=get('methods'), trade=get('trade'), extra=trade.querySelector('input');
+     const guides=new Map();
+     families.forEach((f,i)=>{
+       const keys=f.button.dataset.guides.split(' ');
+       f.items.forEach((r,j)=>guides.set(r.tr.id,keys[j]));
+       group.add(new Option(f.title,i));
+     });
+     const won=n=>n.toLocaleString('ko-KR')+'원';
+     const optionName=o=>o.label==='현금 + 지정 타 브랜드'?'현금 + 타 브랜드 보유':o.label;
+     let message='';
+     function line(label,value){
+       const pair=node('div','');
+       pair.append(node('dt',label),node('dd',value));
+       get('lines').append(pair);
+     }
+     function update(){
+       const r=byId.get(trim.value);
+       const o=r.offers[Number(methods.querySelector('input:checked')?.value)];
+       const known=o&&o.discount>0;
+       const conversion=['nov-model-28','nov-model-35','nov-model-36'].includes(r.tr.id)&&o?.label==='현금';
+       trade.hidden=!conversion;
+       if(!conversion)extra.checked=false;
+       const plus=extra.checked?Math.round(r.msrp*.07):0;
+       const year='20'+r.year.slice(2)+'년식';
+       get('chosen').textContent=year+(r.model?' · '+r.model:'');
+       get('name').textContent=r.name;
+       get('lines').replaceChildren();
+       line('권장 소비자가격',won(r.msrp));
+       if(known)line(optionName(o)+(o.rate?' '+o.rate+'%':''),'−'+won(o.discount));
+       if(plus)line('교체 혜택 1% + 1% + 5%','−'+won(plus));
+       const final=known?Math.floor((r.msrp-o.discount-plus)/10000)*10000:r.msrp;
+       const round=known&&r.msrp-o.discount-plus-final;
+       if(round)line('만원 미만 절삭','−'+won(round));
+       const term=known?'할인 후 차량가':'권장가 · 개별 견적';
+       get('term').textContent=term;
+       get('final').textContent=won(final);
+       const lines=[];
+       if(!known)lines.push('이 트림의 할인 여부와 금액은 별도로 확인해 드립니다.');
+       if(known&&!regular(o))lines.push('해당 보유·매각 자격을 충족한 경우의 예시입니다.');
+       if(known&&regular(o)&&o.label!=='현금')lines.push('해당 금융 상품 이용 시 적용되며, 이자와 수수료는 별도입니다.');
+       if(plus)lines.push('요건 충족 시 계산 예시입니다. 기존 E 300은 대상에서 제외됩니다.');
+       if(/electric|EQ[A-Z]/i.test(r.name))lines.push('전기차 보조금은 차감하지 않았습니다.');
+       lines.push('부가세 포함, 옵션·등록비·보험료 별도입니다.');
+       get('terms').textContent=lines.join(' ');
+       const key=guides.get(r.tr.id);
+       const choice=methods.querySelector('input:checked').value;
+       const query=new URLSearchParams({trim:r.tr.id,plan:choice});
+       if(plus)query.set('trade','1');
+       get('ask').href='BenzDream_Consult.html?model='+encodeURIComponent(key)+'&'+query;
+       const dock=document.querySelector('.bs-dock a:last-child');
+       if(dock)dock.href=get('ask').href;
+       get('guide').href=key==='glb-electric'?'MY26_GLB_X244.html':'BenzDream_Guide_'+key+'.html';
+       get('full').href='#'+r.tr.id;
+       const special=r.offers.some(op=>!regular(op));
+       const pointer=get('pointers');
+       pointer.replaceChildren(node('p',special?'구매 조건에서 한 가지만 선택하세요. 재구매와 타 브랜드 혜택은 함께 받을 수 없습니다.':'자격과 중복 적용이 확인되지 않은 할인은 계산에서 제외했습니다.'));
+       const info=node('a','재구매·매각·제휴 조건 보기 ↗');
+       info.href='#price-extras';pointer.append(info);
+       message=['벤츠드림 2027년 1월',year+' '+r.name+(r.model?' · '+r.model:''),...[...get('lines').children].map(d=>d.firstChild.textContent+' '+d.lastChild.textContent),term+' '+won(final),get('terms').textContent,'https://mb-hansdream.co.kr/BenzDream_PriceAndPromotion_2026.html?'+query+'#calc'].join('\n');
+       get('copied').textContent='';get('backup').hidden=true;
+     }
+     function setTrim(){
+       const r=byId.get(trim.value);
+       methods.replaceChildren();extra.checked=false;
+       const choices=r.offers.filter(o=>o.label!=='권장가 기준');
+       const list=choices.length&&choices.every(o=>!regular(o))?[null,...choices]:choices.length?choices:[null];
+       list.forEach((o,i)=>{
+         const tag=node('label',''),select=node('input','');
+         select.type='radio';select.name='bs-plan';select.value=o?r.offers.indexOf(o):-1;
+         select.checked=i===0;
+         tag.append(select,node('span',o?optionName(o)+(o.rate?' '+o.rate+'%':''):'권장가 기준'));
+         methods.append(tag);
+       });
+       update();
+     }
+     function selectFamily(id){
+       const chosen=families.findIndex(f=>f.items.some(r=>r.tr.id===id));
+       if(chosen>=0)group.value=String(chosen);
+       const f=families[Number(group.value)];
+       trim.replaceChildren(...f.items.map(r=>new Option(r.year+' · '+r.name,r.tr.id)));
+       if(chosen>=0)trim.value=id;
+       setTrim();
+     }
+     methods.onchange=update;extra.onchange=update;trim.onchange=setTrim;group.onchange=()=>selectFamily();
+     get('copy').onclick=async()=>{
+       try{await navigator.clipboard.writeText(message);get('copied').textContent='복사했습니다. 카카오톡에 붙여 넣어 주세요.'}
+       catch{const t=get('backup');t.value=message;t.hidden=false;t.select();get('copied').textContent='아래 내용을 길게 눌러 복사하세요.'}
+     };
+     panel.addEventListener('click',e=>{
+       const a=e.target.closest('[data-calculate]');
+       if(!a)return;
+       selectFamily(a.dataset.calculate);
+       requestAnimationFrame(()=>calc.scrollIntoView({block:'start'}));
+     });
+     const initial=new URLSearchParams(location.search).get('trim');
+     selectFamily(byId.has(initial)?initial:'nov-model-39');
+     if(initial===trim.value){
+       const param=new URLSearchParams(location.search);
+       const active=[...methods.querySelectorAll('input')].find(v=>v.value===param.get('plan'));
+       if(active){active.checked=true;update()}
+       if(!trade.hidden&&param.get('trade')==='1'){extra.checked=true;update()}
+     }
+     calc.hidden=false;
+     if(location.hash==='#calc')requestAnimationFrame(()=>calc.scrollIntoView({block:'start'}));
+   }
+
    if('IntersectionObserver' in window){
      const obs=new IntersectionObserver(([e])=>document.body.classList.toggle('bd-intro-active',e.isIntersecting));
      obs.observe(document.getElementById('bd-main'));
