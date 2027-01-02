@@ -347,3 +347,21 @@ body .spec-reference-picker,body .spec-reference-picker select{min-width:0;max-w
 body .spec-reference-picker{width:100%;flex-wrap:wrap}
 body .spec-reference-picker select{flex:1 1 220px;text-overflow:ellipsis}
 body .v-jump{position:relative;top:auto}
+
+#z-pack .z-fields{margin:16px 0 6px;grid-template-columns:1fr;gap:8px}
+#z-pack .z-fields label{display:flex;align-items:center;gap:12px;min-height:50px;padding:10px 12px;border-radius:6px;border:1px solid #d0d9dc;cursor:pointer;font-size:16px}
+#z-pack .z-fields label:has(:checked){background:#eaf6f7;border-color:#176568}
+#z-pack .z-fields input{width:20px;height:20px;accent-color:#125c65;flex:none;margin:0}
+#z-pack .z-fields b{margin-left:auto;color:#125c65}
+#z-pack .z-options{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+#z-pack .z-options>*{font-size:15px;min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:4px}
+#z-pack .z-options [hidden]{display:none}
+#z-pack .z-results>div{display:flex;flex-wrap:wrap;column-gap:8px}
+#z-pack .z-results b{white-space:nowrap}
+#z-pack .z-total strong{overflow-wrap:anywhere}
+#z-pack .z-total .z-btn{font-size:16px;white-space:normal;text-align:center;line-height:1.45;min-height:50px;padding:12px}
+#z-pack .z-est [hidden]{display:none!important}
+
+#z-pack .z-fields label{min-height:48px;padding-block:8px}
+#z-pack .z-fields input[type="checkbox"]{width:20px;height:20px;min-height:20px}
+body[data-view] .z-dock .z-context{line-height:1.45;text-align:center;white-space:normal;padding-inline:5px}

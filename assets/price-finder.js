@@ -313,7 +313,7 @@ const calc=document.querySelector('#calc');
        if(item)ask.set('plan',item.plans.findIndex(p=>o&&p[1]===o.price&&p[0].replace(/^현금 구매$/,'현금')===label));
        get('ask').href='BenzDream_Consult.html?model='+encodeURIComponent(key)+'&'+ask;
        const dock=document.querySelector('.bs-dock a:last-child');if(dock)dock.href=get('ask').href;
-       get('guide').href=key==='glb-electric'?'MY26_GLB_X244.html':'BenzDream_Guide_'+key+'.html';
+       get('guide').href=key==='glb-electric'?'MY26_GLB_X244.html':'BenzDream_Guide_'+key+'.html?'+query+'#z-selected';
        get('full').href='#'+r.tr.id;
        get('pointers').textContent='제휴와 매각을 함께 신청할 때에는 등록 명의와 증빙을 확인합니다.';
        message=['벤츠드림 2027년 1월',get('chosen').textContent+' '+r.name,...[...get('lines').children].map(d=>d.firstChild.textContent+' '+d.lastChild.textContent),term+' '+won(final),get('terms').textContent,get('help').textContent,'https://mb-hansdream.co.kr/BenzDream_PriceAndPromotion_2026.html?'+query+'#calc'].join('\n');
@@ -341,10 +341,7 @@ const calc=document.querySelector('#calc');
      }
      get('adds').onchange=e=>{
        const k=e.target.value,enabled=e.target.checked;
-       let remove=[];
-       if(enabled)remove=k==='conquest'?['returning','sale','upgrade']:k==='mou'?[]:['conquest'];
-       else remove=k==='returning'?['sale','upgrade']:k==='sale'?['upgrade']:[];
-       checked=checked.filter(x=>x!==k&&!remove.includes(x));if(enabled)checked.push(k);update();
+       checked=benefits.toggle(checked,k,enabled);update();
      };
      get('clear').onclick=()=>{checked=[];update();get('adds').querySelector('input')?.focus()};
      methods.onchange=()=>{checked=checked.filter(x=>x==='mou');update()};

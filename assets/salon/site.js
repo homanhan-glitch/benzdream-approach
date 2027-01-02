@@ -73,58 +73,62 @@ function displayStock(box,t){
  stockFeed.then(fill).catch(()=>{state.textContent='재고를 불러오지 못했습니다. 상담 시 확인해 드립니다.'})
 }
 function pack(key,t,choice,btns){
- const p=$('#z-pack');p.replaceChildren();if(!t||t.archive)return;
- p.innerHTML='<div class="z-spec z-panel"><h3>주요 사양</h3><dl></dl></div><div class="z-stockbox z-panel"></div><section class="z-est z-panel" id="z-est"><div><h3>내 조건으로 계산하기</h3><label>구매 방식<select id="z-way"></select></label><label id="z-add" hidden><input type="checkbox"> 기존 E 300 미만 벤츠를 인증중고차로 매각</label><p class="z-note" id="z-elig"></p><div class="z-fields"></div></div><div class="z-total"><span>예상 차량 가격</span><strong></strong><div class="z-results" aria-live="polite"></div><p class="z-note"></p><a class="z-btn">이 조건으로 상담 신청</a></div></section>';
+ const p=$('#z-pack');p.replaceChildren();if(!t||t.archive){const dock=$('.z-dock .z-context');if(dock)dock.textContent='상담 신청';return}
+ p.innerHTML='<div class="z-spec z-panel"><h3>주요 사양</h3><dl></dl></div><div class="z-stockbox z-panel"></div><section class="z-est z-panel" id="z-est"><div><h3>내게 해당하는 할인</h3><label>기본 구매 조건<select id="z-way"></select></label><div class="z-fields"></div><div class="z-options"><a id="z-mou" href="BenzDream_MOU_List.html">제휴 대상 확인 ↗</a><button type="button" hidden id="z-reset">선택 초기화</button></div><p class="z-note" id="z-elig"></p></div><div class="z-total"><span>예상 차량 가격</span><strong></strong><div class="z-results" aria-live="polite"></div><p class="z-note"></p><a class="z-btn">한호만 차장에게 견적 요청</a></div></section>';
  const spec=$('.z-spec',p);
  for(const [k,v]of t.items||[]){const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=k;dd.textContent=v;$('dl',spec).append(dt,dd)}
  if(t.standard?.length){const d=document.createElement('details');d.innerHTML='<summary>기본 장비 더 보기</summary><p></p>';$('p',d).textContent=t.standard.join(' · ');spec.append(d)}
  if(!t.items?.length&&!t.standard?.length){const a=document.createElement('p');a.textContent='이 트림은 상세 사양을 별도로 확인해 드립니다. 연식과 생산 시기에 따라 장비가 달라질 수 있습니다.';spec.append(a)}
  if(t.ref||(!t.items?.length&&!t.standard?.length)){const a=document.createElement('a');a.className='z-btn z-light';a.href=t.ref||ask+query(key,t)+'&purpose=spec';a.textContent=t.ref?'해당 모델 상세 사양 보기':'이 트림 사양 문의';spec.append(a)}
  displayStock($('.z-stockbox',p),t);
- const plans=t.plans,way=$('#z-way'),more=$('#z-add'),check=$('input',more),fields=$('.z-fields',p),total=$('.z-total',p),results=$('.z-results',p);
- const cash=plans.findIndex(r=>/^현금( 구매)?$/.test(r[0]));
- const modes=plans.map((r,i)=>[String(i),r[0]]);if(!modes.length)modes.push(['-1','권장가 기준']);
- if(cash>=0)modes.push(['card','신한카드 할부']);
- options(way,modes,String(choice));if(way.value==='-1'&&plans.length)way.selectedIndex=0;
- const field=(id,n,value,limit)=>'<label>'+n+'<input id="'+id+'" type="number" min="0" max="'+limit+'" step="1" inputmode="numeric" placeholder="직접 입력" value="'+value+'"></label>';
- const term=months=>'<label>이용 기간<select id="z-months">'+months.map(v=>'<option value="'+v+'" '+(v===48?'selected':'')+'>'+v+'개월</option>').join('')+'</select></label>';
- const card=()=>way.value==='card';
- function reset(keep=false){
-  more.hidden=!(/^nov-model-(28|35|36)$/.test(t.id)&&Number(way.value)===cash&&cash>=0);
-  check.checked=keep&&!more.hidden&&params.get('trade')==='1';
-  fields.innerHTML=card()?field('z-paid','선납액 (만 원)',Math.max(0,Math.ceil(plans[cash][1]/10000)-20000),Math.floor(plans[cash][1]/10000)-100)+term([12,24,36,48,60]):'';
-  compute()
+ const api=window.BDJan,way=$('#z-way'),fields=$('.z-fields',p),total=$('.z-total',p),results=$('.z-results',p);
+ const init=params.get('trim')===t.id;
+ const choices=api.plans(t);
+ let selected=init?api.getParams(params):[];
+ options(way,choices.map(o=>[String(o.index),o.title+(o.pct?' · '+o.pct+'%':o.price<t.list?' · '+won(t.list-o.price)+' 할인':'')]),String(choice));
+ way.parentElement.hidden=choices.length===1;
+ const num=n=>n.toLocaleString('ko-KR')+'원';
+ function update(renew=false){
+   const estimate=api.quote(t,way.value,selected),{plan,base,final,rounded,rates,extra,query:q}=estimate;
+   selected=extra.picks;
+   if(renew){
+     fields.replaceChildren();
+     for(const [k,rate] of Object.entries(rates)){
+       const item=document.createElement('label'),box=document.createElement('input'),title=document.createElement('span'),percent=document.createElement('b');
+       box.type='checkbox';box.name='extra-'+k;box.value=k;title.textContent=api.names[k];percent.textContent='+'+rate+'%';
+       item.append(box,title,percent);fields.append(item);
+     }
+     $('#z-mou',p).hidden=!rates.mou;
+   }
+   $$('input',fields).forEach(box=>box.checked=selected.includes(box.value));
+   $('#z-elig',p).textContent=api.conditions(t,estimate);
+   $('#z-reset',p).hidden=!selected.length;
+   results.replaceChildren();
+   const line=(a,b)=>{const r=document.createElement('div');r.innerHTML='<span></span><b></b>';r.firstChild.textContent=a;r.lastChild.textContent=b;results.append(r)};
+   line('권장소비자가격',num(t.list));
+   if(base)line(plan.title+(plan.pct?' '+plan.pct+'%':''),'−'+num(base));
+   extra.items.forEach(item=>line(item.name+' '+item.rate+'%','−'+num(item.won)));
+   if(rounded)line('만원 미만 절삭','−'+num(rounded));
+   $('strong',total).textContent=won(final);
+   $('span',total).textContent=base||extra.total?'할인 적용 예상가':'권장가 기준';
+   $('.z-note',total).textContent='2027년 1월 기준 · 부가세 포함. 자격 확인 후 적용되며 옵션·등록비·보험료 및 금융비용은 별도입니다.';
+   q.set('model',key);
+   const dock=$('.z-dock .z-context');
+   if(dock){dock.textContent=won(final)+' 견적 요청';dock.style.fontSize='13px'}
+
+   btns[0].href=price+q+'#calc';
+   for(const a of [btns[1],$('a',total),...$$('.z-context')])a.href=ask+q;
+   if(location.search.includes('trim=')&&params.get('trim')===t.id){
+     ['jan','trade','add','plan'].forEach(k=>q.has(k)?params.set(k,q.get(k)):params.delete(k));
+     history.replaceState(null,'','?'+params+location.hash);
+   }
  }
- const num=v=>Math.round(v).toLocaleString('ko-KR')+'원';
- function compute(){
-  const idx=card()?cash:Number(way.value),offer=plans[idx],extra=check.checked&&!more.hidden?Math.round(t.list*.07):0;
-  const base=(offer?.[1]||t.list);
-  const value=extra?Math.floor((t.list-Math.round(t.list*offer[2]/100)-extra)/10000)*10000:base;
-  const q=new URLSearchParams(query(key,t,idx));if(extra)q.set('trade','1');
-  const get=s=>Number($('#z-'+s,fields)?.value||0),months=get('months');
-  let text='',fine='차량 가격 기준입니다. 취득세·등록비·보험료와 금융 비용은 별도입니다.';
-  $('span',total).textContent=card()?'현금 구매 기준 차량가':'예상 차량 가격';
-  $('strong',total).textContent=won(value);results.replaceChildren();
-  const line=(a,b)=>{const r=document.createElement('div');r.innerHTML='<span></span><b></b>';r.firstChild.textContent=a;r.lastChild.textContent=b;results.append(r)};
-  if(value<t.list)line('권장가 대비 할인',num(t.list-value));
-  $('#z-elig').textContent=!more.hidden?'본인·배우자의 대상 차량을 3개월 이상 보유하고 동일 파트너사에 매각하는 경우의 예시입니다. 6년 미만·15만 km 미만, 기존 E 300 제외. 1월 내 대상 거래와 출고 요건을 모두 확인해야 합니다.':card()?'벤츠파이낸셜 전용 할인과 중복하지 않습니다. 할부 원금 100만~2억 원, 개인 한도와 승인 조건에 따라 달라집니다.':'선택한 한 가지 조건만 적용합니다. 자격과 중복 제한은 구매 조건 비교에서 확인하세요.';
-  if(extra)line('포함된 교체 혜택',num(extra));
-  const valid=$$('input',fields).every(a=>a.validity.valid);
-  if(card()){
-   const amount=value-get('paid')*10000,rate=({12:4.3,24:4.4,36:4.5,48:4.6,60:4.7})[months];
-   if(valid&&amount>=1e6&&amount<=2e8){
-    const cost=amount*(months+1)*rate/2400;
-    line(months+'개월 · 연 '+rate+'%',num(amount));line('월평균 납부 예상',num((amount+cost)/months));line('예상 수수료 합계',num(cost));line('선납 포함 예상 총액',num(value+cost));
-    text='신한카드 '+months+'개월, 선납 '+get('paid')+'만 원 조건도 확인 부탁드립니다.';
-   }else line('선납액을 확인하세요','원금 100만~2억 원');
-   fine='2027.1.2 신한카드 확인 금리. 원금균등, 매달 1년의 1/12로 계산한 비교 예시입니다. 실제 수수료는 결제일에 따라 일할 계산됩니다. 카드 혜택·등록비 별도.';
-  }
-  $('.z-note',total).textContent=fine;
-  btns[0].href=price+q+'#calc';if(text)q.set('calc',text);
-  for(const a of [btns[1],$('a',total),...$$('.z-context')])a.href=ask+q;
- }
- way.onchange=()=>reset(false);check.onchange=compute;fields.oninput=compute;reset(true)
+ way.onchange=()=>{selected=selected.filter(k=>k==='mou');update(true)};
+ fields.onchange=e=>{selected=api.toggle(selected,e.target.value,e.target.checked);update()};
+ $('#z-reset',p).onclick=()=>{selected=[];update();$('input',fields)?.focus()};
+ update(true);
 }
+
 
 function choose(container,key,full){
  const g=cars[key],ts=trims(g,full);
@@ -150,16 +154,16 @@ function choose(container,key,full){
   function money(n,val){let el=document.createElement('div');el.innerHTML='<span></span><strong></strong>';el.firstChild.textContent=n;el.lastChild.textContent=won(val);nums.append(el)}
   if(t)money(current?'권장소비자가격':'해당 연식 권장가',t.list);
   for(const [n,val]of plans)if(!/재구매|타 브랜드|권장가/.test(n)&&val!==t.list)money(n,val);
-  $('.z-fine',container).textContent=current?'1월 기준 · 개별 조건은 가격표에서 확인하세요. 금융 이자, 등록비와 보험료는 별도입니다.':'이전 연식 참고 자료입니다. 현재 주문 및 배정 가능 여부는 문의해 주세요.';
+  $('.z-fine',container).textContent=current?'1월 기준 · 아래에서 내게 맞는 할인을 선택하세요. 금융 이자, 등록비와 보험료는 별도입니다.':'이전 연식 참고 자료입니다. 현재 주문 및 배정 가능 여부는 문의해 주세요.';
   btns[0].href=!full?path:current?price+q+'#calc':'BenzDream_Models.html';
-  btns[0].textContent=!full?'상세 가이드':current?'구매 조건 비교':'다른 모델 보기';
+  btns[0].textContent=!full?'상세 가이드':current?'전체 가격표':'다른 모델 보기';
   btns[1].href=ask+q;
   if(full){$$('.z-context').forEach(a=>a.href=ask+q);for(const row of $$('.z-row'))row.setAttribute('aria-current',row.dataset.code===t?.id?'true':'false');if($('#z-pack'))pack(key,t,choice,btns)}
   const ex=$('.z-extras',container);ex.replaceChildren();
   if(current){const a=document.createElement('a');a.href=stock+encodeURIComponent(t.name.split(' 4MATIC')[0].replace(/ electric$/i,''));a.textContent='전국 재고 확인';ex.append(a)}
   const b=document.createElement('a');b.href=ask+q+'&purpose=drive';b.textContent='시승 문의';ex.append(b);
  }
- sel.onchange=()=>{if(full){params.set('trim',sel.value);params.delete('plan');params.delete('trade');history.replaceState(null,'','?'+params+'#z-selected')}update()};update();
+ sel.onchange=()=>{if(full){params.set('trim',sel.value);for(const k of ['plan','trade','jan','add'])params.delete(k);history.replaceState(null,'','?'+params+'#z-selected')}update()};update();
  if(full)for(const a of $$('.z-row'))a.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();sel.value=a.dataset.code;sel.onchange();$('#z-selected').scrollIntoView();sel.focus({preventScroll:true})};
 
  if(full&&native.length)new MutationObserver(()=>{
@@ -192,7 +196,7 @@ if($('#z-model')){
  function changeTrim(init){
   t=ts.find(x=>x.id===trim.value);
   const g=cars[model.value];if(g?.older)cover.src=t&&t.year!=='MY27'?g.older:g.pic;
-  options(method,[['-1','구매 방식 비교 상담'],...(t?.plans||[]).map((a,i)=>[i,a[0]])],init?params.get('plan'):'-1');
+  options(method,[['-1','구매 조건 상담'],...(t?.plans||[]).map((a,i)=>[i,a[0]])],init?params.get('plan'):'-1');
   method.disabled=!t?.plans.length;compose()
  }
  function compose(){
@@ -209,8 +213,11 @@ if($('#z-model')){
    const final=Math.floor((t.list-discount-plus.total)/10000)*10000;
    $('#z-caption').textContent=(offer?.[0]||'권장가')+' · '+extraNames+' 적용 예상가 '+won(final)+' · 자격 확인 필요';
   }
-  const calc=params.get('trim')===t?.id&&params.get('plan')===method.value&&/^(?:신한카드 (?:12|24|36|48|60)개월, 선납 \d{1,5}만 원 조건도 확인 부탁드립니다)\.$/.test(params.get('calc')||'')?' '+params.get('calc'):'';
-  const line='한호만 차장님, '+n+(t?.archive?' (이전 연식 참고)':'')+' '+intent+(offer?' '+offer[0]+' 조건을 확인해 주세요.':'')+(extraNames?' '+extraNames+' 적용 여부도 확인 부탁드립니다.':trade?' 인증중고차 매각 대상 여부도 확인 부탁드립니다.':'') +calc+(time.value?' 구매 희망 시기는 '+time.value+'입니다.':'');
+  if(plus && t && !t.archive && method.value===params.get("plan")){
+   const q=new URLSearchParams(query(model.value,t,method.value));if(plus.picks.length){q.set("jan","202701");q.set("add",plus.picks.join(","))}
+   $("#z-guide").href=g.href+"?"+q+"#z-est";
+  }
+  const line='한호만 차장님, '+n+(t?.archive?' (이전 연식 참고)':'')+' '+intent+(offer?' '+offer[0]+' 조건을 확인해 주세요.':'')+(extraNames?' '+extraNames+' 적용 여부도 확인 부탁드립니다.':trade?' 인증중고차 매각 대상 여부도 확인 부탁드립니다.':'') +(time.value?' 구매 희망 시기는 '+time.value+'입니다.':'');
   if(!previous||msg.value===previous)msg.value=line;
   else if(msg.value.startsWith(previous))msg.value=line+msg.value.slice(previous.length);
   else $('#z-copy').textContent='직접 수정한 문장은 유지했습니다. 전송 전에 선택한 조건을 확인해 주세요.';

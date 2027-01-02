@@ -43,3 +43,60 @@
  }
  window.BDJan={eligible,compute,hints,getParams,names};
 })();
+
+// One calculation for all customer pages. Plan indexes remain the public URL values.
+(() => {
+  'use strict';
+  const benefits = window.BDJan;
+  function plans(t) {
+    const options = t.plans.map(([title, price, pct], index) => ({
+      index, title: title.replace(/^현금 구매$/, '현금'), price, pct: Number(pct) || 0
+    })).filter(p => p.title !== '권장가 기준');
+    if (!options.length || options.every(p => /재구매|타 브랜드/.test(p.title)) ||
+        t.plans.some(p => p[0] === '권장가 기준')) {
+      options.unshift({index:-1, title:'권장가 기준', price:t.list, pct:0});
+    }
+    return options;
+  }
+  function toggle(picks, key, on) {
+    const excluded = on ? key === 'conquest' ? ['returning','sale','upgrade'] :
+      key === 'mou' ? [] : ['conquest'] : key === 'returning' ? ['sale','upgrade'] :
+      key === 'sale' ? ['upgrade'] : [];
+    const next = picks.filter(k => k !== key && !excluded.includes(k));
+    if (on) next.push(key);
+    return next;
+  }
+  function quote(t, chosen, requested = []) {
+    const options = plans(t);
+    const plan = options.find(p => String(p.index) === String(chosen)) || options[0];
+    const args = [t.id,t.year,t.list,plan.title];
+    const rates = benefits.eligible(...args);
+    const extra = benefits.compute(...args,requested);
+    const base = plan.pct ? Math.round(t.list * plan.pct / 100) : t.list - plan.price;
+    const raw = t.list - base - extra.total;
+    const final = Math.floor(raw / 10000) * 10000;
+    const query = new URLSearchParams({trim:t.id,plan:plan.index});
+    if (extra.picks.length) {
+      query.set('jan','202701');
+      query.set('add',extra.picks.join(','));
+      if (extra.picks.includes('upgrade')) query.set('trade','1');
+    }
+    return {options,plan,rates,extra,base,final,rounded:raw-final,query};
+  }
+  function conditions(t, result) {
+    const {rates,extra,plan} = result;
+    const has = k => extra.picks.includes(k);
+    const notes = [];
+    if (rates.returning && rates.conquest) notes.push('벤츠 재구매와 타 브랜드 보유 중 한 가지만 적용됩니다.');
+    if (rates.mou) notes.push(has('mou') ? '제휴사 임직원·회원 자격과 등록 명의를 확인하고 등록 후 180일 보유해야 합니다. 법인 고정 할인과 중복되지 않습니다.' : 'MOU 제휴는 협약을 맺은 기업의 임직원과 단체 회원이 대상입니다.');
+    if (has('returning')) notes.push('구매월 기준 최근 3개월 이내에 벤츠 차량을 보유한 이력이 필요합니다.');
+    if (has('conquest') || /타 브랜드/.test(plan.title)) notes.push('구매월 1일까지 대상 차량을 보유해야 합니다. '+(/^V 300/.test(t.name)?'알파드·시에나·렉서스 LM·카니발이 대상입니다.':(rates.conquest>1 || /지정 타 브랜드/.test(plan.title)?'롤스로이스·벤틀리·':'')+'BMW(MINI 제외)·아우디·제네시스·볼보·포르쉐·랜드로버·렉서스가 대상입니다.'));
+    if (has('sale')) notes.push('3개월 이상 보유한 차령 6년 미만, 15만 km 미만 차량을 동일 판매사의 인증중고차로 매각하는 조건입니다.');
+    if (rates.upgrade) notes.push('E 300 교체는 지정 하위 차종 매각 시 재구매와 매각을 포함해 총 7%입니다. 기존 E 300은 제외됩니다.');
+    if (/특별 매각/.test(plan.title)) notes.push('지정 차종 재구매 6%와 특별 매각 3%에 제휴 2%를 적용하면 최대 11%입니다.');
+    if (!Object.keys(rates).length) notes.push('추가 혜택은 차량별로 확인해 드립니다.');
+    if (/electric|EQ[A-Z]/i.test(t.name)) notes.push('전기차 보조금은 반영하지 않았습니다.');
+    return notes.join(' ');
+  }
+  Object.assign(benefits,{plans,toggle,quote,conditions});
+})();
