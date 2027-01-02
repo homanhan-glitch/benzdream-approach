@@ -82,32 +82,32 @@ function pack(key,t,choice,btns){
  if(t.ref||(!t.items?.length&&!t.standard?.length)){const a=document.createElement('a');a.className='z-btn z-light';a.href=t.ref||ask+query(key,t)+'&purpose=spec';a.textContent=t.ref?'해당 모델 상세 사양 보기':'이 트림 사양 문의';spec.append(a)}
  displayStock($('.z-stockbox',p),t);
  const plans=t.plans,way=$('#z-way'),more=$('#z-add'),check=$('input',more),fields=$('.z-fields',p),total=$('.z-total',p),results=$('.z-results',p);
- const cash=plans.findIndex(r=>/^현금( 구매)?$/.test(r[0])),lease=plans.findIndex(r=>/운용리스/.test(r[0]));
+ const cash=plans.findIndex(r=>/^현금( 구매)?$/.test(r[0]));
  const modes=plans.map((r,i)=>[String(i),r[0]]);if(!modes.length)modes.push(['-1','권장가 기준']);
- if(cash>=0)modes.push(['card','신한카드 할부']);modes.push(['lease','운용리스 비교']);
+ if(cash>=0)modes.push(['card','신한카드 할부']);
  options(way,modes,String(choice));if(way.value==='-1'&&plans.length)way.selectedIndex=0;
  const field=(id,n,value,limit)=>'<label>'+n+'<input id="'+id+'" type="number" min="0" max="'+limit+'" step="1" inputmode="numeric" placeholder="직접 입력" value="'+value+'"></label>';
  const term=months=>'<label>이용 기간<select id="z-months">'+months.map(v=>'<option value="'+v+'" '+(v===48?'selected':'')+'>'+v+'개월</option>').join('')+'</select></label>';
- const card=()=>way.value==='card',leasing=()=>way.value==='lease';
+ const card=()=>way.value==='card';
  function reset(keep=false){
   more.hidden=!(/^nov-model-(28|35|36)$/.test(t.id)&&Number(way.value)===cash&&cash>=0);
   check.checked=keep&&!more.hidden&&params.get('trade')==='1';
-  fields.innerHTML=card()?field('z-paid','선납액 (만 원)',Math.max(0,Math.ceil(plans[cash][1]/10000)-20000),Math.floor(plans[cash][1]/10000)-100)+term([12,24,36,48,60]):leasing()?term([36,48,60])+'<label>연간 약정거리<select id="z-km"><option>1만 km</option><option selected>2만 km</option><option>3만 km</option></select></label>'+field('z-dep','반환 보증금 (만 원)',0,99999)+field('z-pre','선납금 (만 원)',0,99999)+field('z-auto','오토멤버스 월액 (원)','',99999999)+field('z-mbf','벤츠파이낸셜 월액 (원)','',99999999)+field('z-buyout','동일 만기 인수가 (만 원)','',99999):'';
+  fields.innerHTML=card()?field('z-paid','선납액 (만 원)',Math.max(0,Math.ceil(plans[cash][1]/10000)-20000),Math.floor(plans[cash][1]/10000)-100)+term([12,24,36,48,60]):'';
   compute()
  }
  const num=v=>Math.round(v).toLocaleString('ko-KR')+'원';
  function compute(){
-  const idx=card()?cash:leasing()?lease:Number(way.value),offer=plans[idx],extra=check.checked&&!more.hidden?Math.round(t.list*.07):0;
-  const base=leasing()&&idx<0?t.list:(offer?.[1]||t.list);
+  const idx=card()?cash:Number(way.value),offer=plans[idx],extra=check.checked&&!more.hidden?Math.round(t.list*.07):0;
+  const base=(offer?.[1]||t.list);
   const value=extra?Math.floor((t.list-Math.round(t.list*offer[2]/100)-extra)/10000)*10000:base;
   const q=new URLSearchParams(query(key,t,idx));if(extra)q.set('trade','1');
   const get=s=>Number($('#z-'+s,fields)?.value||0),months=get('months');
   let text='',fine='차량 가격 기준입니다. 취득세·등록비·보험료와 금융 비용은 별도입니다.';
-  $('span',total).textContent=leasing()?'비교 기준 차량가':card()?'현금 구매 기준 차량가':'예상 차량 가격';
+  $('span',total).textContent=card()?'현금 구매 기준 차량가':'예상 차량 가격';
   $('strong',total).textContent=won(value);results.replaceChildren();
   const line=(a,b)=>{const r=document.createElement('div');r.innerHTML='<span></span><b></b>';r.firstChild.textContent=a;r.lastChild.textContent=b;results.append(r)};
   if(value<t.list)line('권장가 대비 할인',num(t.list-value));
-  $('#z-elig').textContent=!more.hidden?'본인·배우자의 대상 차량을 3개월 이상 보유하고 동일 파트너사에 매각하는 경우의 예시입니다. 6년 미만·15만 km 미만, 기존 E 300 제외. 1월 내 대상 거래와 출고 요건을 모두 확인해야 합니다.':leasing()?'같은 기간·거리·보증금·선납금 기준 견적서의 월액을 입력하세요. 조건을 바꾸면 새 견적서가 필요합니다.':card()?'벤츠파이낸셜 전용 할인과 중복하지 않습니다. 할부 원금 100만~2억 원, 개인 한도와 승인 조건에 따라 달라집니다.':'선택한 한 가지 조건만 적용합니다. 자격과 중복 제한은 구매 조건 비교에서 확인하세요.';
+  $('#z-elig').textContent=!more.hidden?'본인·배우자의 대상 차량을 3개월 이상 보유하고 동일 파트너사에 매각하는 경우의 예시입니다. 6년 미만·15만 km 미만, 기존 E 300 제외. 1월 내 대상 거래와 출고 요건을 모두 확인해야 합니다.':card()?'벤츠파이낸셜 전용 할인과 중복하지 않습니다. 할부 원금 100만~2억 원, 개인 한도와 승인 조건에 따라 달라집니다.':'선택한 한 가지 조건만 적용합니다. 자격과 중복 제한은 구매 조건 비교에서 확인하세요.';
   if(extra)line('포함된 교체 혜택',num(extra));
   const valid=$$('input',fields).every(a=>a.validity.valid);
   if(card()){
@@ -119,23 +119,11 @@ function pack(key,t,choice,btns){
    }else line('선납액을 확인하세요','원금 100만~2억 원');
    fine='2027.1.2 신한카드 확인 금리. 원금균등, 매달 1년의 1/12로 계산한 비교 예시입니다. 실제 수수료는 결제일에 따라 일할 계산됩니다. 카드 혜택·등록비 별도.';
   }
-  if(leasing()){
-   const dep=get('dep'),pre=get('pre'),buy=get('buyout');let cnt=0;
-   for(const [id,n]of [['auto','오토멤버스'],['mbf','벤츠파이낸셜']]){
-    const m=get(id);if(!m||!valid)continue;cnt++;
-    const cost=pre*1e4+m*months;
-    line(n+' 반납 시',num(cost));if(buy)line(n+' 인수 시',num(cost+buy*1e4));
-   }
-   if(!cnt)line('월 납입액',valid?'동일 조건 견적 요청 가능':'입력값 확인 필요');
-   if(cnt===2)line('기간 전체 차액',num(Math.abs(get('auto')-get('mbf'))*months));
-   fine='월 납입액은 금융사 확인 후 안내합니다. 보증금 전액 반환 가정, 선납금 포함. 인수 취득세·수수료·초과 주행료 등 별도입니다.';
-   if(valid)text='운용리스 '+months+'개월, 연 '+$('#z-km').value.replace(' km',' 킬로미터')+', 보증금 '+dep+'만 원, 선납금 '+pre+'만 원 비교 부탁드립니다.';
-  }
   $('.z-note',total).textContent=fine;
   btns[0].href=price+q+'#calc';if(text)q.set('calc',text);
   for(const a of [btns[1],$('a',total),...$$('.z-context')])a.href=ask+q;
  }
- way.onchange=()=>reset(false);check.onchange=compute;fields.oninput=e=>{if(leasing()&&!['z-auto','z-mbf','z-buyout'].includes(e.target.id))for(const a of $$('#z-auto,#z-mbf,#z-buyout',fields))a.value='';compute()};reset(true)
+ way.onchange=()=>reset(false);check.onchange=compute;fields.oninput=compute;reset(true)
 }
 
 function choose(container,key,full){
@@ -221,7 +209,7 @@ if($('#z-model')){
    const final=Math.floor((t.list-discount-plus.total)/10000)*10000;
    $('#z-caption').textContent=(offer?.[0]||'권장가')+' · '+extraNames+' 적용 예상가 '+won(final)+' · 자격 확인 필요';
   }
-  const calc=params.get('trim')===t?.id&&params.get('plan')===method.value&&/^(?:신한카드 (?:12|24|36|48|60)개월, 선납 \d{1,5}만 원 조건도 확인 부탁드립니다|운용리스 (?:36|48|60)개월, 연 [123]만 킬로미터, 보증금 \d{1,5}만 원, 선납금 \d{1,5}만 원 비교 부탁드립니다)\.$/.test(params.get('calc')||'')?' '+params.get('calc'):'';
+  const calc=params.get('trim')===t?.id&&params.get('plan')===method.value&&/^(?:신한카드 (?:12|24|36|48|60)개월, 선납 \d{1,5}만 원 조건도 확인 부탁드립니다)\.$/.test(params.get('calc')||'')?' '+params.get('calc'):'';
   const line='한호만 차장님, '+n+(t?.archive?' (이전 연식 참고)':'')+' '+intent+(offer?' '+offer[0]+' 조건을 확인해 주세요.':'')+(extraNames?' '+extraNames+' 적용 여부도 확인 부탁드립니다.':trade?' 인증중고차 매각 대상 여부도 확인 부탁드립니다.':'') +calc+(time.value?' 구매 희망 시기는 '+time.value+'입니다.':'');
   if(!previous||msg.value===previous)msg.value=line;
   else if(msg.value.startsWith(previous))msg.value=line+msg.value.slice(previous.length);
