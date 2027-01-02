@@ -213,8 +213,16 @@ if($('#z-model')){
   $('#z-guide').href=g?g.href+'?'+query(model.value,t,method.value):'BenzDream_Models.html';
   $('#z-summary').textContent=n;$('#z-caption').textContent=trade?'인증중고차 매각 조건 확인 요청':offer?offer[0]+' 기준 차량가 '+won(offer[1])+' · 적용 조건 별도 확인':t&&!t.archive?'권장소비자가격 '+won(t.list):'한호만 차장에게 직접 문의하세요.';
   const intent={quote:'구매 견적을 받고 싶습니다.',stock:'배정 가능한 색상과 출고 일정이 궁금합니다.',drive:'시승 가능한 날짜를 알려주세요.',spec:'트림별 기본 사양 차이가 궁금합니다.'}[$('.z-purpose input:checked').value];
+  const plus=window.BDJan&&t&&!t.archive&&params.get('trim')===t.id&&params.get('plan')===method.value
+    ?window.BDJan.compute(t.id,t.year,t.list,(offer?.[0]||'').replace(/^현금 구매$/,'현금'),window.BDJan.getParams(params)):null;
+  const extraNames=plus?.items.map(o=>o.name+' '+o.rate+'%').join(' · ');
+  if(extraNames){
+   const discount=offer?.[2]?Math.round(t.list*offer[2]/100):t.list-(offer?.[1]||t.list);
+   const final=Math.floor((t.list-discount-plus.total)/10000)*10000;
+   $('#z-caption').textContent=(offer?.[0]||'권장가')+' · '+extraNames+' 적용 예상가 '+won(final)+' · 자격 확인 필요';
+  }
   const calc=params.get('trim')===t?.id&&params.get('plan')===method.value&&/^(?:신한카드 (?:12|24|36|48|60)개월, 선납 \d{1,5}만 원 조건도 확인 부탁드립니다|운용리스 (?:36|48|60)개월, 연 [123]만 킬로미터, 보증금 \d{1,5}만 원, 선납금 \d{1,5}만 원 비교 부탁드립니다)\.$/.test(params.get('calc')||'')?' '+params.get('calc'):'';
-  const line='한호만 차장님, '+n+(t?.archive?' (이전 연식 참고)':'')+' '+intent+(offer?' '+offer[0]+' 조건을 확인해 주세요.':'')+(trade?' 인증중고차 매각 대상 여부도 확인 부탁드립니다.':'') +calc+(time.value?' 구매 희망 시기는 '+time.value+'입니다.':'');
+  const line='한호만 차장님, '+n+(t?.archive?' (이전 연식 참고)':'')+' '+intent+(offer?' '+offer[0]+' 조건을 확인해 주세요.':'')+(extraNames?' '+extraNames+' 적용 여부도 확인 부탁드립니다.':trade?' 인증중고차 매각 대상 여부도 확인 부탁드립니다.':'') +calc+(time.value?' 구매 희망 시기는 '+time.value+'입니다.':'');
   if(!previous||msg.value===previous)msg.value=line;
   else if(msg.value.startsWith(previous))msg.value=line+msg.value.slice(previous.length);
   else $('#z-copy').textContent='직접 수정한 문장은 유지했습니다. 전송 전에 선택한 조건을 확인해 주세요.';

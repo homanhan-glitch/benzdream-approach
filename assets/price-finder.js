@@ -106,6 +106,14 @@
  const fast=document.getElementById('bd-fast'),panel=document.getElementById('bd-panel');
  if(fast&&panel&&typeof panel.showModal==='function'){
    const byId=new Map(rows.filter(r=>!r.extra).map(r=>[r.tr.id,r]));
+     function perks(r){
+       const summary=window.BDJan.hints(r.tr.id,r.year,r.msrp);
+       if(!summary)return null;
+       const button=node('button',summary+'  →','bd-perks');
+       button.type='button';button.dataset.calculate=r.tr.id;
+       button.setAttribute('aria-label',r.name+' 추가 혜택 계산 '+summary);
+       return button;
+     }
    const families=[...fast.querySelectorAll('.bd-choice')].map(button=>({
      button,title:button.textContent,items:button.dataset.trims.split(' ').map(id=>byId.get(id)).filter(Boolean)
    }));
@@ -177,6 +185,7 @@
            method.append(node('b',o.label),node('small',(o.rate?o.rate+'% · ':'')+money(o.discount)+' 할인'));
            offer.append(method,amount(o.price));part.append(offer);
          }
+         const perk=perks(r);if(perk)part.append(perk);
          const more=node('div','','bd-see');
          const calc=node('a','내 조건으로 계산 →');
          calc.href='#calc';calc.dataset.calculate=r.tr.id;
@@ -224,81 +233,101 @@
    }
    renderBoard();fast.hidden=false;
 // The option and price are inseparable. Never stack exclusive plans.
-   const calc=document.querySelector('#calc');
+const calc=document.querySelector('#calc');
    if(calc){
      const get=id=>calc.querySelector('#bs-'+id);
-     const group=get('family'), trim=get('trim'), methods=get('methods'), trade=get('trade'), extra=trade.querySelector('input');
-     const guides=new Map();
+     const group=get('family'),trim=get('trim'),methods=get('methods'),benefits=window.BDJan;
+     const guides=new Map(),won=n=>n.toLocaleString('ko-KR')+'원';
      families.forEach((f,i)=>{
        const keys=f.button.dataset.guides.split(' ');
        f.items.forEach((r,j)=>guides.set(r.tr.id,keys[j]));
        group.add(new Option(f.title,i));
      });
-     const won=n=>n.toLocaleString('ko-KR')+'원';
+     for(const r of byId.values()){
+       const button=perks(r);
+       if(button)r.tr.querySelector('.bd-terms')?.append(button);
+     }
      const optionName=o=>o.label==='현금 + 지정 타 브랜드'?'현금 + 타 브랜드 보유':o.label;
-     let message='';
-     function line(label,value){
-       const pair=node('div','');
-       pair.append(node('dt',label),node('dd',value));
-       get('lines').append(pair);
+     let message='',checked=[],view='';
+     function line(label,value,add=false){
+       const pair=node('div','',add?'bd-extra-cost':'');
+       pair.append(node('dt',label),node('dd',value));get('lines').append(pair);
      }
      function update(){
-       const r=byId.get(trim.value);
-       const o=r.offers[Number(methods.querySelector('input:checked')?.value)];
-       const known=o&&o.discount>0;
-       const conversion=['nov-model-28','nov-model-35','nov-model-36'].includes(r.tr.id)&&o?.label==='현금';
-       trade.hidden=!conversion;
-       if(!conversion)extra.checked=false;
-       const plus=extra.checked?Math.round(r.msrp*.07):0;
-       const year='20'+r.year.slice(2)+'년식';
-       get('chosen').textContent=year+(r.model?' · '+r.model:'');
-       get('name').textContent=r.name;
-       get('lines').replaceChildren();
+       const r=byId.get(trim.value),choice=Number(methods.querySelector('input:checked').value);
+       const o=r.offers[choice],known=o&&o.discount>0,label=o?.label||'';
+       const args=[r.tr.id,r.year,r.msrp,label],rates=benefits.eligible(...args);
+       const result=benefits.compute(...args,checked);
+       checked=result.picks;
+       const key=guides.get(r.tr.id), tag=r.tr.id+'-'+choice;
+       if(tag!==view){
+         view=tag;get('adds').replaceChildren();
+         for(const [id,pct] of Object.entries(rates)){
+           const item=node('label',''), box=node('input',''),body=node('span',(id==='mou'&&/특별 매각/.test(label)?'MOU·대상 플릿':benefits.names[id])+' ');
+           box.type='checkbox';box.value=id;box.name='extra-'+id;
+           body.append(node('strong','+'+pct+'%'),node('small','−'+won(Math.round(r.msrp*pct/100))));
+           item.append(box,body);get('adds').append(item);
+         }
+       }
+       get('adds').querySelectorAll('input').forEach(box=>box.checked=checked.includes(box.value));
+       get('clear').hidden=!checked.length;
+       get('gain').textContent=checked.length?'+'+result.pct+'%':'';
+       const notes=[];
+       if(rates.returning&&rates.conquest)notes.push('재구매와 타 브랜드 보유는 하나만 선택하세요.');
+       if(rates.mou)notes.push('MOU는 제휴사 임직원·회원 대상입니다.');
+       if(!Object.keys(rates).length)notes.push(/렌트|리스/.test(label)?'리스·렌트 전용 조건은 추가 할인과 별도로 확인합니다.':'이 트림은 추가 혜택을 개별 확인합니다.');
+       if(checked.includes('mou'))notes.push('협약과 등록 명의 확인, 등록 후 180일 보유가 필요합니다. 법인 고정 할인은 합산하지 않습니다.');
+       if(checked.includes('returning'))notes.push('구매월 기준 최근 3개월 내 벤츠 보유 이력이 필요합니다.');
+       if(checked.includes('conquest'))notes.push('구매월 1일까지 보유해야 합니다. '+(r.name.startsWith('V 300')?'알파드·시에나·렉서스 LM·카니발 대상입니다.':'대상은 '+(rates.conquest>1?'롤스로이스·벤틀리·':'')+'BMW(MINI 제외)·아우디·제네시스·볼보·포르쉐·랜드로버·렉서스입니다.'));
+       if(rates.upgrade)notes.push('E 300 교체는 지정 하위 차종을 매각할 때 재구매·매각 포함 총 7%입니다.');
+       if(checked.includes('sale'))notes.push('보유 3개월 이상, 차령 6년 미만, 15만 km 미만, 동일 판매사 인증중고차 매각 기준입니다.');
+       if(/특별 매각/.test(label))notes.push('지정 차종 재구매 6%와 특별 매각 3%에 제휴 2%까지 충족하면 최대 11%입니다.');
+       if(checked.includes('upgrade'))notes.push('기존 E 300은 제외되며 행사 기간 내 신규 계약과 판매 완료가 필요합니다.');
+       get('help').textContent=notes.join(' ');
+       get('chosen').textContent='20'+r.year.slice(2)+'년식'+(r.model?' · '+r.model:'');
+       get('name').textContent=r.name;get('lines').replaceChildren();
        line('권장 소비자가격',won(r.msrp));
        if(known)line(optionName(o)+(o.rate?' '+o.rate+'%':''),'−'+won(o.discount));
-       if(plus)line('교체 혜택 1% + 1% + 5%','−'+won(plus));
-       const final=known?Math.floor((r.msrp-o.discount-plus)/10000)*10000:r.msrp;
-       const round=known&&r.msrp-o.discount-plus-final;
-       if(round)line('만원 미만 절삭','−'+won(round));
-       const term=known?'할인 후 차량가':'권장가 · 개별 견적';
-       get('term').textContent=term;
-       get('final').textContent=won(final);
+       result.items.forEach(x=>line(x.name+' +'+x.rate+'%','−'+won(x.won),true));
+       const saved=(known?o.discount:0)+result.total, raw=r.msrp-saved;
+       const final=Math.floor(raw/10000)*10000;
+       if(raw!==final)line('만원 미만 절삭','−'+won(raw-final));
+       const term=saved?(checked.length?'추가 혜택 적용 예상가':'할인 후 차량가'):'권장가 · 개별 견적';
+       const pct=Number(o?.rate||0)+result.pct;
+       const fixed=known&&!Number(o.rate);
+       get('now').hidden=!result.total;
+       get('now').replaceChildren(node('span',fixed?'예상 차량가':'총 '+pct+'% 적용 시'),node('b',won(final)));
+       get('term').textContent=term+(result.total&&!fixed?' · '+pct+'%':'');get('final').textContent=won(final);
        const lines=[];
-       if(!known)lines.push('이 트림의 할인 여부와 금액은 별도로 확인해 드립니다.');
-       if(known&&!regular(o))lines.push('해당 보유·매각 자격을 충족한 경우의 예시입니다.');
-       if(known&&regular(o)&&o.label!=='현금')lines.push('해당 금융 상품 이용 시 적용되며, 이자와 수수료는 별도입니다.');
-       if(plus)lines.push('요건 충족 시 계산 예시입니다. 기존 E 300은 대상에서 제외됩니다.');
+       if(!saved)lines.push('구매 조건을 확인해 드립니다.');
+       if(known&&regular(o)&&label!=='현금')lines.push('해당 금융 상품 이용 시 적용되며, 이자와 수수료는 별도입니다.');
+       if(checked.length||(known&&!regular(o)))lines.push('대상 및 중복 적용 요건 충족 시 예시입니다.');
        if(/electric|EQ[A-Z]/i.test(r.name))lines.push('전기차 보조금은 차감하지 않았습니다.');
        lines.push('부가세 포함, 옵션·등록비·보험료 별도입니다.');
        get('terms').textContent=lines.join(' ');
-       const key=guides.get(r.tr.id);
-       const choice=methods.querySelector('input:checked').value;
        const query=new URLSearchParams({trim:r.tr.id,plan:choice});
-       if(plus)query.set('trade','1');
-       get('ask').href='BenzDream_Consult.html?model='+encodeURIComponent(key)+'&'+query;
-       document.querySelectorAll('.z-context').forEach(a=>a.href=get('ask').href);const dock=document.querySelector('.bs-dock a:last-child');
-       if(dock)dock.href=get('ask').href;
+       if(checked.length){query.set('jan','202701');query.set('add',checked.join(','))}
+       if(checked.includes('upgrade'))query.set('trade','1');
+       const ask=new URLSearchParams(query);
+       const item=window.BDCars?.[key]?.trims.find(v=>v.id===r.tr.id);
+       if(item)ask.set('plan',item.plans.findIndex(p=>o&&p[1]===o.price&&p[0].replace(/^현금 구매$/,'현금')===label));
+       get('ask').href='BenzDream_Consult.html?model='+encodeURIComponent(key)+'&'+ask;
+       const dock=document.querySelector('.bs-dock a:last-child');if(dock)dock.href=get('ask').href;
        get('guide').href=key==='glb-electric'?'MY26_GLB_X244.html':'BenzDream_Guide_'+key+'.html';
-       get('guide').href+='?'+query;get('full').href='#'+r.tr.id;
-       const special=r.offers.some(op=>!regular(op));
-       const pointer=get('pointers');
-       pointer.replaceChildren(node('p',special?'구매 조건에서 한 가지만 선택하세요. 재구매와 타 브랜드 혜택은 함께 받을 수 없습니다.':'자격과 중복 적용이 확인되지 않은 할인은 계산에서 제외했습니다.'));
-       const info=node('a','재구매·매각·제휴 조건 보기 ↗');
-       info.href='#price-extras';pointer.append(info);
-       message=['벤츠드림 2027년 1월',year+' '+r.name+(r.model?' · '+r.model:''),...[...get('lines').children].map(d=>d.firstChild.textContent+' '+d.lastChild.textContent),term+' '+won(final),get('terms').textContent,'https://mb-hansdream.co.kr/BenzDream_PriceAndPromotion_2026.html?'+query+'#calc'].join('\n');
+       get('full').href='#'+r.tr.id;
+       get('pointers').textContent='제휴와 매각을 함께 신청할 때에는 등록 명의와 증빙을 확인합니다.';
+       message=['벤츠드림 2027년 1월',get('chosen').textContent+' '+r.name,...[...get('lines').children].map(d=>d.firstChild.textContent+' '+d.lastChild.textContent),term+' '+won(final),get('terms').textContent,get('help').textContent,'https://mb-hansdream.co.kr/BenzDream_PriceAndPromotion_2026.html?'+query+'#calc'].join('\n');
        get('copied').textContent='';get('backup').hidden=true;
      }
      function setTrim(){
        const r=byId.get(trim.value);
-       methods.replaceChildren();extra.checked=false;
+       methods.replaceChildren();checked=[];
        const choices=r.offers.filter(o=>o.label!=='권장가 기준');
-       const list=choices.length&&choices.every(o=>!regular(o))?[null,...choices]:choices.length?choices:[null];
+       const list=choices.length&&choices.every(o=>!regular(o))||r.offers.some(o=>o.label==='권장가 기준')?[null,...choices]:choices.length?choices:[null];
        list.forEach((o,i)=>{
          const tag=node('label',''),select=node('input','');
-         select.type='radio';select.name='bs-plan';select.value=o?r.offers.indexOf(o):-1;
-         select.checked=i===0;
-         tag.append(select,node('span',o?optionName(o)+(o.rate?' '+o.rate+'%':''):'권장가 기준'));
-         methods.append(tag);
+         select.type='radio';select.name='bs-plan';select.value=o?r.offers.indexOf(o):-1;select.checked=i===0;
+         tag.append(select,node('span',o?optionName(o)+(o.rate?' '+o.rate+'%':''):'권장가 기준'));methods.append(tag);
        });
        update();
      }
@@ -310,29 +339,35 @@
        if(chosen>=0)trim.value=id;
        setTrim();
      }
-     methods.onchange=update;extra.onchange=update;trim.onchange=setTrim;group.onchange=()=>selectFamily();
+     get('adds').onchange=e=>{
+       const k=e.target.value,enabled=e.target.checked;
+       let remove=[];
+       if(enabled)remove=k==='conquest'?['returning','sale','upgrade']:k==='mou'?[]:['conquest'];
+       else remove=k==='returning'?['sale','upgrade']:k==='sale'?['upgrade']:[];
+       checked=checked.filter(x=>x!==k&&!remove.includes(x));if(enabled)checked.push(k);update();
+     };
+     get('clear').onclick=()=>{checked=[];update();get('adds').querySelector('input')?.focus()};
+     methods.onchange=()=>{checked=checked.filter(x=>x==='mou');update()};
+     trim.onchange=setTrim;group.onchange=()=>selectFamily();
      get('copy').onclick=async()=>{
        try{await navigator.clipboard.writeText(message);get('copied').textContent='복사했습니다. 카카오톡에 붙여 넣어 주세요.'}
        catch{const t=get('backup');t.value=message;t.hidden=false;t.select();get('copied').textContent='아래 내용을 길게 눌러 복사하세요.'}
      };
-     panel.addEventListener('click',e=>{
-       const a=e.target.closest('[data-calculate]');
-       if(!a)return;
+     document.addEventListener('click',e=>{
+       const a=e.target.closest('[data-calculate]');if(!a)return;
+       e.preventDefault();if(panel.open)panel.close();
        selectFamily(a.dataset.calculate);
-       requestAnimationFrame(()=>calc.scrollIntoView({block:'start'}));
+       requestAnimationFrame(()=>{calc.scrollIntoView({block:'start'});trim.focus({preventScroll:true})});
      });
-     const initial=new URLSearchParams(location.search).get('trim');
+     const param=new URLSearchParams(location.search),initial=param.get('trim');
      selectFamily(byId.has(initial)?initial:'nov-model-39');
      if(initial===trim.value){
-       const param=new URLSearchParams(location.search);
        const active=[...methods.querySelectorAll('input')].find(v=>v.value===param.get('plan'));
-       if(active){active.checked=true;update()}
-       if(!trade.hidden&&param.get('trade')==='1'){extra.checked=true;update()}
+       if(active){active.checked=true;checked=benefits.getParams(param);update()}
      }
      calc.hidden=false;
      if(location.hash==='#calc')requestAnimationFrame(()=>calc.scrollIntoView({block:'start'}));
    }
-
    if('IntersectionObserver' in window){
      const obs=new IntersectionObserver(([e])=>document.body.classList.toggle('bd-intro-active',e.isIntersecting));
      obs.observe(document.getElementById('bd-main'));

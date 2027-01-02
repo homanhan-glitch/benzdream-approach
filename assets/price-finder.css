@@ -243,3 +243,27 @@ body.bd-intro-active #price-class-jump{display:none!important}
  #bd-main #bd-fast,#bd-main #bd-finder,#bd-main #bd-fastlinks{padding-inline:0}
  #bd-main #bd-fastlinks{justify-content:space-between}
 }
+#calc .add-box{margin:19px 0 10px;border:0;border-top:1px solid #d8deda;padding:13px 0 0;min-width:0}
+#calc .add-top{display:flex;align-items:center;justify-content:space-between;gap:9px;margin-bottom:9px;line-height:1.4;font-size:16px;color:#172420;font-weight:730}
+#calc #bs-clear{border:0;background:transparent;padding:5px;color:#52605e;font:inherit;font-size:13px;font-weight:550;text-decoration:underline;text-underline-offset:3px}
+#calc .add-top em{font-style:normal;color:#08705f;margin-left:7px;font-variant-numeric:tabular-nums}
+#calc .add-list{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+#calc .add-list label{box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:9px;border:1px solid #d3d9d7;background:#fff;color:#253331;padding:10px 12px;line-height:1.4;min-width:0;border-radius:9px}
+#calc .add-list input{width:17px;height:17px;appearance:auto;position:static;opacity:1;accent-color:#076653;margin:0;flex-shrink:0}
+#calc .add-list span{display:block;font-size:14px;font-weight:650;word-break:keep-all}
+#calc .add-list strong{font-size:15px;color:#006754;font-weight:750}
+#calc .add-list small{display:block;color:#50635d;font-size:12px;font-variant-numeric:tabular-nums;font-weight:530}
+#calc .add-list label:has(:checked){background:#ecf8f3;border-color:#05745e}
+#calc #bs-help{margin:10px 0 0;font-size:13px;line-height:1.65;color:#515d5b;word-break:keep-all}
+#calc .add-verify{display:flex;gap:16px;flex-wrap:wrap;margin-top:8px}
+#calc .add-verify a{color:#075b50;font-size:13px;font-weight:660;text-decoration:underline;text-underline-offset:3px}
+#calc .add-box[hidden],#calc #bs-clear[hidden]{display:none!important}
+#calc #bs-lines .bd-extra-cost dd,#calc #bs-lines .bd-extra-cost dt{color:#036451}
+#calc #bs-lines dd{white-space:nowrap}
+#bd-panel .bd-trim-card .bd-perks,.price-model .bd-terms .bd-perks{display:block;text-align:left;white-space:normal;background:transparent;border:0;padding:7px 0 0;margin-top:5px;color:#076353;font:inherit;font-size:13px;line-height:1.55;font-weight:650;cursor:pointer;word-break:keep-all}
+#bd-panel .bd-trim-card .bd-perks:hover,.price-model .bd-terms .bd-perks:hover{text-decoration:underline}
+@media(max-width:520px){#calc .add-list label{padding:9px 7px;gap:6px}#calc .add-list span{font-size:13px}#calc .add-list strong{font-size:14px}}
+@media(max-width:365px){#calc .add-list{grid-template-columns:1fr}#calc .add-list small{display:inline-block;margin-left:6px}}
+
+#calc #bs-now{display:none}
+@media(max-width:780px){#calc #bs-now:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:6px;background:#102c29;color:white;margin:10px 0;border-radius:8px;padding:12px;font-size:13px}#calc #bs-now b{font-size:18px;letter-spacing:-.04em;color:#befaea}}
