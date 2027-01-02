@@ -150,7 +150,7 @@
     groups.forEach(g=>Object.entries(g.colors||{}).forEach(([key,value])=>{match.colors[key]=(match.colors[key]||0)+Number(value?.available === true)}));
     $('stock-value').textContent=age>1?'최신 재고 재확인':match?'색상 조합 확인':'개별 재고 확인';
     $('stock-note').textContent=`${stock.date} 공개 재고 기준. ${age>1?'지난 자료이므로 현재 출고 가능 여부를 확인해 주세요. ':''}${match?'선택 연식의 색상 조합입니다. 배정·출고 가능 여부는 별도 확인이 필요합니다.':'일치 항목이 없더라도 재고가 없다는 뜻은 아닙니다.'}`;
-    if(match)Object.entries(match.colors||{}).filter(([,v])=>Number(typeof v==='number'?v:v?.total)>0).slice(0,8).forEach(([name])=>{const span=document.createElement('span');span.textContent=name.replace('|',' / ');$('stock-colors').append(span)});
+    if(match)Object.entries(match.colors||{}).filter(([,v])=>v?.available===true||Number(typeof v==='number'?v:v?.total)>0).slice(0,8).forEach(([name])=>{const span=document.createElement('span');span.textContent=name.replace('|',' / ');$('stock-colors').append(span)});
   }
   function selectTrim(id,send=true){
     selected=vehicle.trims.find(t=>t.id===id)||vehicle.trims[0];

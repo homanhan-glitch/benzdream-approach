@@ -276,10 +276,10 @@
        const query=new URLSearchParams({trim:r.tr.id,plan:choice});
        if(plus)query.set('trade','1');
        get('ask').href='BenzDream_Consult.html?model='+encodeURIComponent(key)+'&'+query;
-       const dock=document.querySelector('.bs-dock a:last-child');
+       document.querySelectorAll('.z-context').forEach(a=>a.href=get('ask').href);const dock=document.querySelector('.bs-dock a:last-child');
        if(dock)dock.href=get('ask').href;
        get('guide').href=key==='glb-electric'?'MY26_GLB_X244.html':'BenzDream_Guide_'+key+'.html';
-       get('full').href='#'+r.tr.id;
+       get('guide').href+='?'+query;get('full').href='#'+r.tr.id;
        const special=r.offers.some(op=>!regular(op));
        const pointer=get('pointers');
        pointer.replaceChildren(node('p',special?'구매 조건에서 한 가지만 선택하세요. 재구매와 타 브랜드 혜택은 함께 받을 수 없습니다.':'자격과 중복 적용이 확인되지 않은 할인은 계산에서 제외했습니다.'));
